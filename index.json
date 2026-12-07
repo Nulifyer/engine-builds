@@ -2,9 +2,72 @@
   {
     "assets": [
       {
-        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
-        "name": "moss-tts-cuda-linux-x64.tar.gz",
-        "size": 650053528
+        "digest": "sha256:38598b95652c1999ff3c36cc1dd858a71c3549375f0b411579285b85f517a1bf",
+        "name": "acestep-rocm-linux-x64.tar.gz",
+        "size": 132766618
+      },
+      {
+        "digest": "sha256:fc9c4e4b6c9a31cf4844d1e05ee56bd68655fb3f70b8fe65049a5926a09672ff",
+        "name": "acestep-vulkan-linux-x64.tar.gz",
+        "size": 14530999
+      },
+      {
+        "digest": "sha256:2f06f56d5fb0ab1a5eaa59f02133d5b9f83205cb4d36db11cc66fa2367c2d33d",
+        "name": "acestep-cuda-linux-x64.tar.gz",
+        "size": 633239878
+      },
+      {
+        "digest": "sha256:ac0a233f5189f6247ad63bd0583c24162d09e8debce9745aac217b8b7aa20402",
+        "name": "SHA256SUMS",
+        "size": 290
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/acestep.cpp-v0.1.2",
+    "prerelease": false,
+    "published_at": "2026-12-07T17:02:19Z",
+    "tag_name": "acestep.cpp-v0.1.2"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:128ec2abd7364186ca9b079855f3f4564d7589cef88ee0f62c380c644b4be884",
+        "name": "trellis-rocm-linux-x64.tar.gz",
+        "size": 194792838
+      },
+      {
+        "digest": "sha256:f7faf6bded2a7556d658f95e426638203aa440f53facf80ba717754b0eb4be2a",
+        "name": "SHA256SUMS",
+        "size": 388
+      },
+      {
+        "digest": "sha256:8c2ed7f76ab9f09d3e24dae82b1a52a75d308e853bdfd289e26d57b1f422f33b",
+        "name": "trellis-vulkan-linux-x64.tar.gz",
+        "size": 16128213
+      },
+      {
+        "digest": "sha256:5257d222a7a4becb9a125aa80b24328f91da22987777d86b312bad4ab237edae",
+        "name": "trellis-cuda-linux-x64.tar.gz",
+        "size": 715328705
+      },
+      {
+        "digest": "sha256:00e7e459284af23bb529794d2fadffacb5905cd6400f2db43380c0f99f727656",
+        "name": "trellis-cuda12-linux-x64.tar.gz",
+        "size": 675920748
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/trellis.cpp-v0.8.1",
+    "prerelease": false,
+    "published_at": "2026-12-07T17:02:12Z",
+    "tag_name": "trellis.cpp-v0.8.1"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
+        "name": "SHA256SUMS",
+        "size": 293
       },
       {
         "digest": "sha256:0126df034ea8d18cb895ef39e639bf36a29c7a024a87ab9eaeadf1126ccfe80d",
@@ -17,9 +80,9 @@
         "size": 17810759
       },
       {
-        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
-        "name": "SHA256SUMS",
-        "size": 293
+        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
+        "name": "moss-tts-cuda-linux-x64.tar.gz",
+        "size": 650053528
       }
     ],
     "draft": false,
@@ -31,14 +94,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:6aa77ef4886f9ef24bc88cc1207ad2ae5d530a7dfa7679930c926dd76197b87e",
-        "name": "SHA256SUMS",
-        "size": 299
-      },
-      {
         "digest": "sha256:ac3875c6bba8cf0753708e749bdb606006ac6e001f7d78649ede78c5e96bd36a",
         "name": "thinksound-cuda-linux-x64.tar.gz",
         "size": 648136275
+      },
+      {
+        "digest": "sha256:6aa77ef4886f9ef24bc88cc1207ad2ae5d530a7dfa7679930c926dd76197b87e",
+        "name": "SHA256SUMS",
+        "size": 299
       },
       {
         "digest": "sha256:46379f969b4c097a357a0717077c41272eb3290494bd2acec08ce6591a2d778a",
@@ -60,14 +123,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:55a8bde25623109393f16a9eebd6fff257fc28a53f2b16edd52346dc0b20ad82",
-        "name": "ort-server-0.4.0-linux-arm64.tar.gz",
-        "size": 11863258
-      },
-      {
         "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
         "name": "ort-server-0.4.0-linux-x64.tar.gz",
         "size": 13038564
+      },
+      {
+        "digest": "sha256:55a8bde25623109393f16a9eebd6fff257fc28a53f2b16edd52346dc0b20ad82",
+        "name": "ort-server-0.4.0-linux-arm64.tar.gz",
+        "size": 11863258
       },
       {
         "digest": "sha256:c41553a2b956a20a273c5ce97eacc3a46043ffa4c4494270711b4be80a6319ca",
@@ -84,14 +147,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:7dc102345a7b6fd2ac58a4296101996521970857e634353f78bf1861fdc1c996",
-        "name": "kokoros-linux-x86_64.tar.gz",
-        "size": 21310353
-      },
-      {
         "digest": "sha256:61608ed3fd24f50d189387d072336d9a48e5d0b0798d691d3779e328fe592a52",
         "name": "SHA256SUMS",
         "size": 94
+      },
+      {
+        "digest": "sha256:7dc102345a7b6fd2ac58a4296101996521970857e634353f78bf1861fdc1c996",
+        "name": "kokoros-linux-x86_64.tar.gz",
+        "size": 21310353
       }
     ],
     "draft": false,
@@ -141,14 +204,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:21d1657317cc81e4503cc6aaf44d75b627bdbf75cb847484fa8049c8d915d9d5",
-        "name": "moonshine-server-moonshine0.1.5-linux-x64.tar.gz",
-        "size": 63011055
-      },
-      {
         "digest": "sha256:973422abfde2a78853baef5b096bcc3cb2e7775df87ab8cbc602e4954c437dac",
         "name": "SHA256SUMS",
         "size": 115
+      },
+      {
+        "digest": "sha256:21d1657317cc81e4503cc6aaf44d75b627bdbf75cb847484fa8049c8d915d9d5",
+        "name": "moonshine-server-moonshine0.1.5-linux-x64.tar.gz",
+        "size": 63011055
       }
     ],
     "draft": false,
@@ -165,14 +228,14 @@
         "size": 50608062
       },
       {
-        "digest": "sha256:144fb36c1228bb27e73b5e37e284b50582e306df3b11666b51e84ddc3506bbd7",
-        "name": "HRX_fastflowlm_1.0.14_linux.tar.gz",
-        "size": 32393606
-      },
-      {
         "digest": "sha256:ddba6258b4b93b4d08b213524b269a3556310e58e76be0ea46ceaf641509132b",
         "name": "SHA256SUMS",
         "size": 198
+      },
+      {
+        "digest": "sha256:144fb36c1228bb27e73b5e37e284b50582e306df3b11666b51e84ddc3506bbd7",
+        "name": "HRX_fastflowlm_1.0.14_linux.tar.gz",
+        "size": 32393606
       }
     ],
     "draft": false,
