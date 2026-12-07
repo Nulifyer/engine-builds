@@ -5,8 +5,8 @@
 #
 #   build-cmake.sh <cpu|vulkan|cuda|rocm> <tag> <source> [target]
 #
-# target is the CUDA architecture for cuda (sm_120) and the gfx target for rocm (gfx1151,
-# or a family such as gfx110X). The engine is described by environment variables:
+# target is the CUDA architecture for cuda (sm_120), the gfx target for rocm (gfx1151, or a
+# family such as gfx110X), and an optional name for a cpu or vulkan variant (avx512). The engine is described by environment variables:
 #   NAME        asset prefix, such as llama
 #   TARGETS     CMake targets to build, space separated
 #   BINARIES    files under the build's bin directory to ship, space separated
@@ -14,6 +14,7 @@
 #   COMMON_FLAGS and CPU_FLAGS, VULKAN_FLAGS, CUDA_FLAGS, ROCM_FLAGS
 #               extra CMake arguments; {target} becomes the target, {arch} the CUDA
 #               architecture number (120) and {gpus} the gfx list (gfx1100;gfx1101;...)
+#   VARIANT_FLAGS  extra CMake arguments for this variant alone
 #   LICENSES    license files in the source tree to ship, space separated
 # ROCm builds need ROCM_PATH (an extracted TheRock tarball); CUDA builds need CUDA_PATH.
 set -euo pipefail
@@ -25,7 +26,7 @@ target=${4:-}
 : "${NAME:?}" "${TARGETS:?}" "${BINARIES:?}"
 
 case "$kind" in
-    cpu | vulkan) variant="$kind-x86_64" ;;
+    cpu | vulkan) variant="$kind-${target:-x86_64}" ;;
     cuda | rocm)
         [ -n "$target" ] || { echo "$kind needs a target" >&2; exit 2; }
         variant="$kind-$target"
@@ -68,6 +69,7 @@ case "$kind" in
         eval "flags+=($(expand "${ROCM_FLAGS:-}"))"
         ;;
 esac
+eval "flags+=($(expand "${VARIANT_FLAGS:-}"))"
 
 build=$(mktemp -d)
 echo "cmake ${flags[*]}"

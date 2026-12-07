@@ -3,6 +3,6 @@
   "title": "ORT server",
   "tag_pattern": "^[0-9]+\\.[0-9.]+$",
   "copy": [
-    "^ort-server-[0-9.]+-linux-x64\\.tar\\.gz$"
+    "^ort-server-[0-9.]+-linux-(x64|arm64)\\.tar\\.gz$"
   ]
 }
