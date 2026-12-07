@@ -2,6 +2,105 @@
   {
     "assets": [
       {
+        "digest": "sha256:483eedf322246109ecab99aabd5d09c684f669b0eb7c1761fc67c6bc1551ea70",
+        "name": "SHA256SUMS",
+        "size": 1803
+      },
+      {
+        "digest": "sha256:6675032670f7d45de970b62f293f266ff9784d03364379556abaa53416c7b8ee",
+        "name": "whisper-v1.9.6-linux-cpu-x86_64.tar.gz",
+        "size": 8263738
+      },
+      {
+        "digest": "sha256:ad13c7d83e1990665fa48d27f34f8386ef476ab4dfb5f295e5f3477a141dd85a",
+        "name": "whisper-v1.9.6-linux-cuda-sm_100.tar.gz",
+        "size": 434856110
+      },
+      {
+        "digest": "sha256:5a58a2bdf9ac54c7ab4c6125805e02215ed217451e13d6a13b27f74916cc5dfa",
+        "name": "whisper-v1.9.6-linux-cuda-sm_120.tar.gz",
+        "size": 434687419
+      },
+      {
+        "digest": "sha256:c3db542e42675573732a3acd7f397d680873112f65e5982efe4cf5b9fe1c1292",
+        "name": "whisper-v1.9.6-linux-cuda-sm_121.tar.gz",
+        "size": 434670646
+      },
+      {
+        "digest": "sha256:e7bb302349544f5f4fcb1f0875d8e31bf41b8fdba03c97022af7ade85d7b7cb0",
+        "name": "whisper-v1.9.6-linux-cuda-sm_75.tar.gz",
+        "size": 432356490
+      },
+      {
+        "digest": "sha256:0b9485932b96fbebfeee293f6c675e68a72d2a3cbc0e51cf00b0dff8956c04ff",
+        "name": "whisper-v1.9.6-linux-cuda-sm_80.tar.gz",
+        "size": 432092531
+      },
+      {
+        "digest": "sha256:74cc9b93cfbf5431f22a390b457cbf30c2a72514c08041b81ec0bcb2de2ec7cb",
+        "name": "whisper-v1.9.6-linux-cuda-sm_86.tar.gz",
+        "size": 430968944
+      },
+      {
+        "digest": "sha256:9eb71f126c6211a741d70fd01c20765e39f5bef29ff03f11088723334c73de33",
+        "name": "whisper-v1.9.6-linux-cuda-sm_89.tar.gz",
+        "size": 431096588
+      },
+      {
+        "digest": "sha256:792e865113e85e1fe955eada8108e1d5e88d0806623d112ee4b0fbd42b90bd47",
+        "name": "whisper-v1.9.6-linux-cuda-sm_90.tar.gz",
+        "size": 432561267
+      },
+      {
+        "digest": "sha256:2912bb02f5e2c2d918156437d0bd02430b0d57aa05ecf7cf63ad5b1caead0fd1",
+        "name": "whisper-v1.9.6-linux-rocm-gfx103X.tar.gz",
+        "size": 321192911
+      },
+      {
+        "digest": "sha256:6665f98e07ccadc238e5561cb928eaa74bbde0f390c45f1eef8e2227305f25e7",
+        "name": "whisper-v1.9.6-linux-rocm-gfx110X.tar.gz",
+        "size": 291099959
+      },
+      {
+        "digest": "sha256:04f31ace90b5e381999e5dee5e73238dcc765d23b12f26e819254c0cf2c98f26",
+        "name": "whisper-v1.9.6-linux-rocm-gfx1150.tar.gz",
+        "size": 165021721
+      },
+      {
+        "digest": "sha256:68503fde7503ed9f0fdc81d969b647a47c39c98cb00513de74b3013c7f023b43",
+        "name": "whisper-v1.9.6-linux-rocm-gfx1151.tar.gz",
+        "size": 168687521
+      },
+      {
+        "digest": "sha256:7d974d20c4cb0a06bf2b2f7182a394ef035fd87f7e0117350377f1837dc93dcf",
+        "name": "whisper-v1.9.6-linux-rocm-gfx120X.tar.gz",
+        "size": 592779467
+      },
+      {
+        "digest": "sha256:ce838aa96419147598b24d3b2632755a8cbb432aa89aad5460cb581385f9799a",
+        "name": "whisper-v1.9.6-linux-rocm-gfx908.tar.gz",
+        "size": 168514110
+      },
+      {
+        "digest": "sha256:ede3a13c6cd14d9b770dbc93943e35be2c6c4304fca3eb29f0bee6763e7d7a34",
+        "name": "whisper-v1.9.6-linux-rocm-gfx90a.tar.gz",
+        "size": 283850639
+      },
+      {
+        "digest": "sha256:f822d430290c50de13af0a37fed90fc55d753cbf76b0fce05f15680f90796bee",
+        "name": "whisper-v1.9.6-linux-vulkan-x86_64.tar.gz",
+        "size": 18759039
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/whisper.cpp-v1.9.6",
+    "prerelease": false,
+    "published_at": "2026-12-07T18:26:27Z",
+    "tag_name": "whisper.cpp-v1.9.6"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:7fc9ba213d93dabd4f5d353f684e01c4f8fb0818978e29a8fd42760ed9bb09c0",
         "name": "llama-b13046-bin-ubuntu-vulkan-x64.tar.gz",
         "size": 36596231
