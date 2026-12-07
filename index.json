@@ -2,6 +2,35 @@
   {
     "assets": [
       {
+        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
+        "name": "moss-tts-cuda-linux-x64.tar.gz",
+        "size": 650053528
+      },
+      {
+        "digest": "sha256:0126df034ea8d18cb895ef39e639bf36a29c7a024a87ab9eaeadf1126ccfe80d",
+        "name": "moss-tts-rocm-linux-x64.tar.gz",
+        "size": 44067054
+      },
+      {
+        "digest": "sha256:1288a22295451d0e5d8bd707ef79ea324e1c7b5f1cd9bfbdab2167a388fe3af7",
+        "name": "moss-tts-vulkan-linux-x64.tar.gz",
+        "size": 17810759
+      },
+      {
+        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
+        "name": "SHA256SUMS",
+        "size": 293
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/openmoss-v0.3.0",
+    "prerelease": false,
+    "published_at": "2026-12-07T17:00:15Z",
+    "tag_name": "openmoss-v0.3.0"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:6aa77ef4886f9ef24bc88cc1207ad2ae5d530a7dfa7679930c926dd76197b87e",
         "name": "SHA256SUMS",
         "size": 299
