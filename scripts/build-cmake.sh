@@ -123,6 +123,25 @@ if [ -n "$bundle_root" ]; then
                 cp -rL "$ROCM_PATH/lib/$database/library" "$stage/$database/"
             fi
         done
+        # Libraries split by kpack (rocBLAS, rocSOLVER, hipBLASLt) find their device code in
+        # .kpack/<name>_<gfx>.kpack beside them, the second path their .rocm_kpack_ref lists.
+        for file in "$stage"/*.so*; do
+            readelf -p .rocm_kpack_ref "$file" 2>/dev/null \
+                | grep -ao '\.kpack/[A-Za-z0-9_]*@GFXARCH@\.kpack' || true
+        done | sort -u | while read -r pattern; do
+            found=0
+            for gpu in ${gpus//;/ }; do
+                archive="$ROCM_PATH/${pattern//@GFXARCH@/$gpu}"
+                if [ -f "$archive" ]; then
+                    mkdir -p "$stage/.kpack"
+                    cp -L "$archive" "$stage/.kpack/"
+                    found=1
+                else
+                    echo "no $archive" >&2
+                fi
+            done
+            [ "$found" = 1 ] || { echo "no device code for $pattern" >&2; exit 1; }
+        done
     fi
 fi
 

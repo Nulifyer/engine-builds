@@ -94,7 +94,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: true
-      max-parallel: 8
+      max-parallel: 16
       matrix:
         include: ${{ fromJson(needs.resolve.outputs.variants) }}
     env:
