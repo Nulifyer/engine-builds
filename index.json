@@ -2,6 +2,30 @@
   {
     "assets": [
       {
+        "digest": "sha256:5b72ad4292e7348d6aa7170c26527aa5a5ea87a49557dd19290fadd4fbf3291c",
+        "name": "fastflowlm_1.0.14_linux.tar.gz",
+        "size": 50608062
+      },
+      {
+        "digest": "sha256:144fb36c1228bb27e73b5e37e284b50582e306df3b11666b51e84ddc3506bbd7",
+        "name": "HRX_fastflowlm_1.0.14_linux.tar.gz",
+        "size": 32393606
+      },
+      {
+        "digest": "sha256:ddba6258b4b93b4d08b213524b269a3556310e58e76be0ea46ceaf641509132b",
+        "name": "SHA256SUMS",
+        "size": 198
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/fastflowlm-v1.0.14",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:46:50Z",
+    "tag_name": "fastflowlm-v1.0.14"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
         "name": "ort-server-0.4.0-linux-x64.tar.gz",
         "size": 13038564
