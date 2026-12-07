@@ -1,0 +1,234 @@
+name: Engine release
+# Builds or copies one upstream release of an engine described by engines/<engine>.json and
+# publishes it as the release <engine>-<upstream tag>, then refreshes index.json.
+on:
+  workflow_dispatch:
+    inputs:
+      engine:
+        description: Engine config name, such as llama.cpp
+        required: true
+      tag:
+        description: Upstream tag (default the newest matching release)
+        required: false
+  workflow_call:
+    inputs:
+      engine:
+        type: string
+        required: true
+      tag:
+        type: string
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: engine-${{ inputs.engine }}
+env:
+  ROCM_TARBALLS: https://stable.repo.amd.com/rocm/core/tarball
+jobs:
+  resolve:
+    runs-on: ubuntu-24.04
+    outputs:
+      config: ${{ steps.config.outputs.config }}
+      tag: ${{ steps.tag.outputs.tag }}
+      release: ${{ steps.tag.outputs.release }}
+      publish: ${{ steps.tag.outputs.publish }}
+      variants: ${{ steps.config.outputs.variants }}
+      copy: ${{ steps.config.outputs.copy }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the engine config
+        id: config
+        env:
+          ENGINE: ${{ inputs.engine }}
+        run: |
+          [[ "$ENGINE" =~ ^[A-Za-z0-9._-]+$ ]] && [ -f "engines/$ENGINE.json" ]
+          echo "config=$(jq -c . "engines/$ENGINE.json")" >> "$GITHUB_OUTPUT"
+          echo "variants=$(jq -c '.build.variants // []' "engines/$ENGINE.json")" >> "$GITHUB_OUTPUT"
+          echo "copy=$(jq -c '.copy // []' "engines/$ENGINE.json")" >> "$GITHUB_OUTPUT"
+      - name: Resolve the upstream release
+        id: tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ENGINE: ${{ inputs.engine }}
+          TAG: ${{ inputs.tag }}
+          CONFIG: ${{ steps.config.outputs.config }}
+        run: |
+          upstream=$(jq -r .upstream <<<"$CONFIG")
+          pattern=$(jq -r '.tag_pattern // "."' <<<"$CONFIG")
+          if [ -z "$TAG" ]; then
+            TAG=$(gh api "repos/$upstream/releases?per_page=30" \
+              | jq -r --arg p "$pattern" '[.[] | select(.draft | not) | .tag_name | select(test($p))][0] // empty')
+          fi
+          [ -n "$TAG" ] || { echo "no $upstream release matches $pattern" >&2; exit 1; }
+          [[ "$TAG" =~ ^[A-Za-z0-9._-]+$ ]]
+          release="$ENGINE-$TAG"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "release=$release" >> "$GITHUB_OUTPUT"
+          if gh release view "$release" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "$release is already released."
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: resolve
+    if: needs.resolve.outputs.publish == 'true' && needs.resolve.outputs.variants != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: true
+      max-parallel: 8
+      matrix:
+        include: ${{ fromJson(needs.resolve.outputs.variants) }}
+    env:
+      CONFIG: ${{ needs.resolve.outputs.config }}
+      TAG: ${{ needs.resolve.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: engine-builds
+      - name: Free disk space
+        if: matrix.kind == 'rocm' || matrix.kind == 'cuda'
+        run: |
+          sudo rm -rf /usr/local/lib/android /opt/ghc /usr/local/share/boost /usr/share/dotnet \
+            /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/share/swift
+          df -h /
+      - name: Install build tools
+        run: |
+          packages="build-essential cmake ninja-build patchelf file git $(jq -r '.build.packages // ""' <<<"$CONFIG")"
+          [ "${{ matrix.kind }}" = vulkan ] && packages="$packages libvulkan-dev glslc spirv-headers"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq $packages
+      - name: Install CUDA
+        if: matrix.kind == 'cuda'
+        run: |
+          v=$(jq -r '.build.cuda_version // "13-5"' <<<"$CONFIG")
+          curl --fail --location --retry 3 -o /tmp/keyring.deb \
+            https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-keyring_1.1-1_all.deb
+          sudo dpkg -i /tmp/keyring.deb
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends cuda-nvcc-$v cuda-cudart-dev-$v \
+            libcublas-dev-$v cuda-nvrtc-dev-$v cuda-driver-dev-$v cuda-nvml-dev-$v cuda-profiler-api-$v
+          echo "CUDA_PATH=/usr/local/cuda-${v/-/.}" >> "$GITHUB_ENV"
+          echo "/usr/local/cuda-${v/-/.}/bin" >> "$GITHUB_PATH"
+      - name: Install ROCm
+        if: matrix.kind == 'rocm'
+        run: |
+          version=$(jq -r '.build.rocm_version // "10.2.0"' <<<"$CONFIG")
+          case "${{ matrix.target }}" in
+            gfx103X | gfx110X | gfx120X) tarball="${{ matrix.target }}-all" ;;
+            *) tarball="${{ matrix.target }}" ;;
+          esac
+          sudo mkdir -p /opt/rocm
+          curl --fail --location --retry 3 "$ROCM_TARBALLS/therock-dist-linux-$tarball-$version.tar.gz" \
+            | sudo tar -xzf - -C /opt/rocm
+          echo "ROCM_PATH=/opt/rocm" >> "$GITHUB_ENV"
+          echo "HIP_PATH=/opt/rocm" >> "$GITHUB_ENV"
+          echo "HIP_PLATFORM=amd" >> "$GITHUB_ENV"
+          echo "/opt/rocm/bin:/opt/rocm/llvm/bin" >> "$GITHUB_PATH"
+      - name: Fetch the upstream source
+        run: |
+          upstream=$(jq -r .upstream <<<"$CONFIG")
+          git -c advice.detachedHead=false clone --quiet --depth 1 --branch "$TAG" "https://github.com/$upstream" src
+          if [ "$(jq -r '.build.submodules // false' <<<"$CONFIG")" = true ]; then
+            git -C src submodule update --quiet --init --recursive --depth 1
+          fi
+      - name: Build
+        run: |
+          get() { jq -r ".build.$1 // \"\"" <<<"$CONFIG"; }
+          export NAME=$(get name) TARGETS=$(get targets) BINARIES=$(get binaries) LICENSES=$(get licenses)
+          export COMMON_FLAGS=$(get common_flags) CPU_FLAGS=$(get cpu_flags) VULKAN_FLAGS=$(get vulkan_flags)
+          export CUDA_FLAGS=$(get cuda_flags) ROCM_FLAGS=$(get rocm_flags) ARCH="${{ matrix.arch }}"
+          engine-builds/scripts/build-cmake.sh "${{ matrix.kind }}" "$TAG" src "${{ matrix.target }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: build-${{ matrix.kind }}-${{ matrix.target || 'x86_64' }}
+          path: '*.tar.gz'
+          compression-level: 0
+          retention-days: 2
+
+  copy:
+    needs: resolve
+    if: needs.resolve.outputs.publish == 'true' && needs.resolve.outputs.copy != '[]'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the upstream assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CONFIG: ${{ needs.resolve.outputs.config }}
+          TAG: ${{ needs.resolve.outputs.tag }}
+        run: |
+          mkdir out && cd out
+          mapfile -t patterns < <(jq -r '.copy[]' <<<"$CONFIG")
+          ../scripts/copy-assets.sh "$(jq -r .upstream <<<"$CONFIG")" "$TAG" "${patterns[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: copy
+          path: out/*
+          compression-level: 0
+          retention-days: 2
+
+  publish:
+    needs: [resolve, build, copy]
+    if: >-
+      always() && needs.resolve.outputs.publish == 'true'
+      && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: assets
+          merge-multiple: true
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CONFIG: ${{ needs.resolve.outputs.config }}
+          TAG: ${{ needs.resolve.outputs.tag }}
+          RELEASE: ${{ needs.resolve.outputs.release }}
+        run: |
+          cd assets
+          ls | grep -q . || { echo "nothing to publish" >&2; exit 1; }
+          sha256sum -- * > SHA256SUMS
+          cat SHA256SUMS
+          upstream=$(jq -r .upstream <<<"$CONFIG")
+          title=$(jq -r .title <<<"$CONFIG")
+          how="Built unchanged from the upstream source for Linux x86-64."
+          [ "$(jq -r '.build.variants // [] | length' <<<"$CONFIG")" = 0 ] && how="Upstream's release files, copied unmodified."
+          [ "$(jq -r '.copy // [] | length' <<<"$CONFIG")" != 0 ] && [ "$(jq -r '.build.variants // [] | length' <<<"$CONFIG")" != 0 ] \
+            && how="Built unchanged from the upstream source for Linux x86-64, beside upstream's own release files."
+          notes=$(printf '%s\n\n%s\n\n%s\n' \
+            "[$title $TAG](https://github.com/$upstream/releases/tag/$TAG). $how" \
+            "CUDA builds bundle the CUDA libraries they use (the NVIDIA driver comes from the host); ROCm builds bundle their ROCm libraries. Each built archive carries the licenses it needs." \
+            "Juiced installs and updates $title from these releases.")
+          gh release create "$RELEASE" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "$title $TAG" --notes "$notes" -- *
+
+  index:
+    needs: [resolve, publish]
+    if: always() && needs.publish.result == 'success'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh index.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: ${{ needs.resolve.outputs.release }}
+        run: |
+          # The index branch holds only index.json; concurrent runs retry and regenerate.
+          cp -r scripts engines "$RUNNER_TEMP/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            (cd "$RUNNER_TEMP" && scripts/index.sh "$GITHUB_REPOSITORY" index.json)
+            git fetch --quiet origin +refs/heads/index:refs/remotes/origin/index
+            git checkout --quiet -B index origin/index
+            cp "$RUNNER_TEMP/index.json" index.json
+            git add index.json
+            git diff --cached --quiet && exit 0
+            git commit --quiet -m "index: $RELEASE"
+            git push --quiet origin index && exit 0
+            sleep $((attempt * 7))
+          done
+          exit 1

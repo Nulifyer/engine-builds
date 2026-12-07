@@ -1,0 +1,36 @@
+{
+  "upstream": "ggml-org/llama.cpp",
+  "title": "llama.cpp",
+  "tag_pattern": "^b[0-9]+$",
+  "copy": [
+    "^llama-b[0-9]+-bin-ubuntu-x64\\.tar\\.gz$",
+    "^llama-b[0-9]+-bin-ubuntu-vulkan-x64\\.tar\\.gz$"
+  ],
+  "build": {
+    "name": "llama",
+    "targets": "llama-server llama-cli llama-fit-params llama-bench llama-quantize",
+    "binaries": "llama-server llama-cli llama-fit-params llama-bench llama-quantize",
+    "packages": "libssl-dev",
+    "licenses": "LICENSE",
+    "common_flags": "-DGGML_BACKEND_DL=ON -DGGML_NATIVE=OFF -DGGML_CPU_ALL_VARIANTS=ON -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_TOOLS=ON -DLLAMA_BUILD_SERVER=ON -DGGML_RPC=ON",
+    "cuda_flags": "-DGGML_CUDA=ON -DGGML_CUDA_NCCL=OFF -DCMAKE_CUDA_ARCHITECTURES={arch}",
+    "rocm_flags": "-DGGML_HIP=ON '-DGPU_TARGETS={gpus}'",
+    "variants": [
+      {"kind": "cuda", "target": "sm_75", "arch": "75-real"},
+      {"kind": "cuda", "target": "sm_80", "arch": "80-real"},
+      {"kind": "cuda", "target": "sm_86", "arch": "86-real"},
+      {"kind": "cuda", "target": "sm_89", "arch": "89-real"},
+      {"kind": "cuda", "target": "sm_90", "arch": "90-real"},
+      {"kind": "cuda", "target": "sm_100", "arch": "100a-real"},
+      {"kind": "cuda", "target": "sm_120", "arch": "120a-real"},
+      {"kind": "cuda", "target": "sm_121", "arch": "121a-real"},
+      {"kind": "rocm", "target": "gfx103X"},
+      {"kind": "rocm", "target": "gfx110X"},
+      {"kind": "rocm", "target": "gfx1150"},
+      {"kind": "rocm", "target": "gfx1151"},
+      {"kind": "rocm", "target": "gfx120X"},
+      {"kind": "rocm", "target": "gfx908"},
+      {"kind": "rocm", "target": "gfx90a"}
+    ]
+  }
+}
