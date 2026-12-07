@@ -2,6 +2,25 @@
   {
     "assets": [
       {
+        "digest": "sha256:917d2b009aaa9f3e42e04ef94e19d93b73f922600c606105872ea6c37f0c2181",
+        "name": "ds4-b0012-linux-rocm-gfx1151-x64.tar.gz",
+        "size": 188407611
+      },
+      {
+        "digest": "sha256:3e3994f71714745c90092d83a96f95b2acb29e4501e8fc7f870ebec196b4835b",
+        "name": "SHA256SUMS",
+        "size": 106
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ds4-b0012",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:48:14Z",
+    "tag_name": "ds4-b0012"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:1f66510c79f99d080ae94827e9c4138a724d3c919bbb25b378bc619299bf879f",
         "name": "llama-hrx-b148-bin-manylinux-hrx-x64.tar.gz",
         "size": 38773185
