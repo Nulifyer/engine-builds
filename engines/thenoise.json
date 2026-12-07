@@ -1,0 +1,8 @@
+{
+  "upstream": "lemonade-sdk/thenoise",
+  "title": "TheNoise",
+  "tag_pattern": "^thenoise-[0-9.]+-rocm[0-9.]+$",
+  "copy": [
+    "^thenoise-[0-9.]+-rocm[0-9.]+-gfx115[0-9]-x64\\.tar\\.gz$"
+  ]
+}

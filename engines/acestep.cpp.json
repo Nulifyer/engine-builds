@@ -1,0 +1,8 @@
+{
+  "upstream": "pwilkin/acestep.cpp",
+  "title": "acestep.cpp",
+  "tag_pattern": "^v[0-9.]+$",
+  "copy": [
+    "^acestep-(cuda|rocm|vulkan)-linux-x64\\.tar\\.gz$"
+  ]
+}

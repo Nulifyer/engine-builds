@@ -1,0 +1,8 @@
+{
+  "upstream": "lemonade-sdk/Kokoros",
+  "title": "Kokoros",
+  "tag_pattern": "^b[0-9]+$",
+  "copy": [
+    "^kokoros-linux-x86_64\\.tar\\.gz$"
+  ]
+}

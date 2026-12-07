@@ -1,0 +1,8 @@
+{
+  "upstream": "lemonade-sdk/ds4-rocm",
+  "title": "ds4",
+  "tag_pattern": "^b[0-9]+$",
+  "copy": [
+    "^ds4-b[0-9]+-linux-rocm-gfx[0-9A-Za-z]+-x64\\.tar\\.gz$"
+  ]
+}

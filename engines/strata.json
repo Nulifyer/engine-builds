@@ -1,0 +1,10 @@
+{
+  "upstream": "Niko1221/Strata",
+  "title": "Strata",
+  "tag_pattern": "^v[0-9.]+$",
+  "copy_from_earlier": true,
+  "copy": [
+    "^strata-engine-[0-9.]+-linux-x86_64-(cuda-cuda1[0-9]|hip-[a-z0-9]+|sycl)\\.tar\\.gz$",
+    "^strata-control-[0-9.]+-linux-x86_64\\.tar\\.gz$"
+  ]
+}

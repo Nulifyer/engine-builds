@@ -1,0 +1,8 @@
+{
+  "upstream": "mudler/parakeet.cpp",
+  "title": "parakeet.cpp",
+  "tag_pattern": "^v[0-9.]+$",
+  "copy": [
+    "^parakeet-v[0-9.]+-bin-linux-(cpu|cuda|cuda12|vulkan)-x64\\.tar\\.gz$"
+  ]
+}

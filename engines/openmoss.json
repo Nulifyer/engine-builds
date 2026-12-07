@@ -1,0 +1,8 @@
+{
+  "upstream": "pwilkin/openmoss",
+  "title": "OpenMOSS TTS",
+  "tag_pattern": "^v[0-9.]+$",
+  "copy": [
+    "^moss-tts-(cuda|rocm|vulkan)-linux-x64\\.tar\\.gz$"
+  ]
+}

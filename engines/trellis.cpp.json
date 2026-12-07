@@ -1,0 +1,8 @@
+{
+  "upstream": "pwilkin/trellis.cpp",
+  "title": "trellis.cpp",
+  "tag_pattern": "^v[0-9.]+$",
+  "copy": [
+    "^trellis-(cuda|cuda12|rocm|vulkan)-linux-x64\\.tar\\.gz$"
+  ]
+}

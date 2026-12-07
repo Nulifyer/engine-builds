@@ -3,9 +3,10 @@
 #
 #   copy-assets.sh <owner/repo> <tag> <regex>...
 #
-# For each regex, the assets that match it come from the newest release at or before <tag>
-# that has one, so a component published on an earlier release (as Strata does) still
-# comes along. Each download is checked against the digest GitHub records for it.
+# For each regex, the assets that match it come from release <tag>. With EARLIER=1 they come
+# from the newest release at or before <tag> that has one, so a component published on an
+# earlier release (as Strata's are) still comes along. Each download is checked against the
+# digest GitHub records for it.
 set -euo pipefail
 
 upstream=$1
@@ -18,8 +19,9 @@ start=$(jq -r --arg tag "$tag" 'map(.tag) | index($tag) // empty' <<<"$releases"
 [ -n "$start" ] || { echo "upstream release $tag is not among the newest 60" >&2; exit 1; }
 
 for pattern in "$@"; do
-    found=$(jq -c --argjson start "$start" --arg pattern "$pattern" \
-        '.[$start:] | map(.assets | map(select(.name | test($pattern)))) | map(select(length > 0)) | .[0] // empty' \
+    found=$(jq -c --argjson start "$start" --argjson end "$([ "${EARLIER:-0}" = 1 ] && echo null || echo "$((start + 1))")" \
+        --arg pattern "$pattern" \
+        '.[$start:$end] | map(.assets | map(select(.name | test($pattern)))) | map(select(length > 0)) | .[0] // empty' \
         <<<"$releases")
     [ -n "$found" ] || { echo "no upstream asset matches $pattern" >&2; exit 1; }
     jq -c '.[]' <<<"$found" | while read -r asset; do

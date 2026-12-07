@@ -1,0 +1,8 @@
+{
+  "upstream": "ROCm/ggml-staging-automation",
+  "title": "llama.cpp HRX",
+  "tag_pattern": "^hrx-b[0-9]+$",
+  "copy": [
+    "^llama-hrx-b[0-9]+-bin-manylinux-hrx-x64\\.tar\\.gz$"
+  ]
+}

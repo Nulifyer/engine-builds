@@ -1,0 +1,9 @@
+{
+  "upstream": "ROCm/FastFlowLM",
+  "title": "FastFlowLM",
+  "tag_pattern": "^v[0-9.]+$",
+  "copy": [
+    "^fastflowlm_[0-9.]+_linux\\.tar\\.gz$",
+    "^HRX_fastflowlm_[0-9.]+_linux\\.tar\\.gz$"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "upstream": "lemonade-sdk/moonshine-server-rocm",
+  "title": "Moonshine server",
+  "tag_pattern": "^moonshine[0-9.]+$",
+  "copy": [
+    "^moonshine-server-moonshine[0-9.]+-linux-x64\\.tar\\.gz$"
+  ]
+}
