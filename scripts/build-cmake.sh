@@ -13,7 +13,8 @@
 #   ARCH        the CUDA architecture string, such as 120a-real (default the number in target)
 #   COMMON_FLAGS and CPU_FLAGS, VULKAN_FLAGS, CUDA_FLAGS, ROCM_FLAGS
 #               extra CMake arguments; {target} becomes the target, {arch} the CUDA
-#               architecture number (120) and {gpus} the gfx list (gfx1100;gfx1101;...)
+#               architecture number (120), {gpus} the gfx list (gfx1100;gfx1101;...) and
+#               {number} the tag's trailing number (13046 for b13046)
 #   VARIANT_FLAGS  extra CMake arguments for this variant alone
 #   LICENSES    license files in the source tree to ship, space separated
 # ROCm builds need ROCM_PATH (an extracted TheRock tarball); CUDA builds need CUDA_PATH.
@@ -42,7 +43,13 @@ case "$target" in
     *) gpus="$target" ;;
 esac
 arch=${ARCH:-${target#sm_}}
-expand() { local value=${1//\{target\}/$target}; value=${value//\{arch\}/$arch}; echo "${value//\{gpus\}/$gpus}"; }
+number=${tag##*[!0-9]}
+expand() {
+    local value=${1//\{target\}/$target}
+    value=${value//\{arch\}/$arch}
+    value=${value//\{number\}/$number}
+    echo "${value//\{gpus\}/$gpus}"
+}
 
 flags=(-G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON)
 eval "flags+=($(expand "${COMMON_FLAGS:-}"))"

@@ -56,8 +56,12 @@ the index groups releases by tag prefix.
 }
 ```
 
-In the flags, `{target}` becomes the variant's target, `{arch}` the CUDA architecture and
-`{gpus}` the list of gfx targets in a ROCm family such as `gfx110X`.
+In the flags, `{target}` becomes the variant's target, `{arch}` the CUDA architecture,
+`{gpus}` the list of gfx targets in a ROCm family such as `gfx110X`, and `{number}` the
+trailing number of the upstream tag. A variant's own `flags` apply to it alone.
+
+An upstream that publishes no releases sets `"branch": "main"` instead of `tag_pattern`.
+Its branch head is built and tagged `b<commit count>`.
 
 ## Licenses
 
