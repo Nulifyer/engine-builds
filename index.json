@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "assets": [
+      {
+        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
+        "name": "ort-server-0.4.0-linux-x64.tar.gz",
+        "size": 13038564
+      },
+      {
+        "digest": "sha256:30af66a8284f600f4c1538dddf1a511f900c398b33d63c9ac186bdc8aae5b508",
+        "name": "SHA256SUMS",
+        "size": 100
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ort-server-0.4.0",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:46:28Z",
+    "tag_name": "ort-server-0.4.0"
+  }
+]
