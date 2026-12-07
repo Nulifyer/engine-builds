@@ -2,6 +2,44 @@
   {
     "assets": [
       {
+        "digest": "sha256:1f66510c79f99d080ae94827e9c4138a724d3c919bbb25b378bc619299bf879f",
+        "name": "llama-hrx-b148-bin-manylinux-hrx-x64.tar.gz",
+        "size": 38773185
+      },
+      {
+        "digest": "sha256:388f5e31c03d689ff17b36515ddaeeacb8ad7ed51e7fa03b8354a3141f990c76",
+        "name": "SHA256SUMS",
+        "size": 110
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/llama-hrx-hrx-b148",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:47:52Z",
+    "tag_name": "llama-hrx-hrx-b148"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:21d1657317cc81e4503cc6aaf44d75b627bdbf75cb847484fa8049c8d915d9d5",
+        "name": "moonshine-server-moonshine0.1.5-linux-x64.tar.gz",
+        "size": 63011055
+      },
+      {
+        "digest": "sha256:973422abfde2a78853baef5b096bcc3cb2e7775df87ab8cbc602e4954c437dac",
+        "name": "SHA256SUMS",
+        "size": 115
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/moonshine-server-moonshine0.1.5",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:47:41Z",
+    "tag_name": "moonshine-server-moonshine0.1.5"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:5b72ad4292e7348d6aa7170c26527aa5a5ea87a49557dd19290fadd4fbf3291c",
         "name": "fastflowlm_1.0.14_linux.tar.gz",
         "size": 50608062
