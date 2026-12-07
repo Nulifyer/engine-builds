@@ -2,6 +2,75 @@
   {
     "assets": [
       {
+        "digest": "sha256:2f183435f97e0d97d7d9fe6c5f75691870c5b3ae8e6f7440ce8651c490e0d649",
+        "name": "SHA256SUMS",
+        "size": 1150
+      },
+      {
+        "digest": "sha256:8be92728bffae583e0be9fe3ca597b5d586477bbec80005b845c8b6b204bd9cc",
+        "name": "strata-control-0.1.75.0-linux-x86_64.tar.gz",
+        "size": 96526237
+      },
+      {
+        "digest": "sha256:9ca0214ba8cceaee94bdd5377e2b718e8993cbcb34ee16a6867c6a8e03a83f7a",
+        "name": "strata-control-0.1.75.1-linux-x86_64.tar.gz",
+        "size": 96533076
+      },
+      {
+        "digest": "sha256:f642c09664d6fc4fb8cfea597d933537c5cfc0626ac410881b36f1399ae4998b",
+        "name": "strata-control-0.1.75.2-linux-x86_64.tar.gz",
+        "size": 96533474
+      },
+      {
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
+      },
+      {
+        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 612551028
+      },
+      {
+        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
+        "size": 271278018
+      },
+      {
+        "digest": "sha256:c1f8a2871c185d1dec88277ce48fff89ec87e4d2e2157b3b2a9acf93a73d679e",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 191964205
+      },
+      {
+        "digest": "sha256:710a34c254cd4e0e27b00650b4e54617ab3787726b68f5ac8f85af8c14e7b7ef",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 277724395
+      },
+      {
+        "digest": "sha256:845192cb9234cdaec65449daa37a48cb52b50ef92862e47a73f1167d86d9e1b8",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 639127054
+      },
+      {
+        "digest": "sha256:753c8b052b244387c746947045c07a2d773f33614039d4f63ca831910d4da013",
+        "name": "strata-engine-0.1.73-linux-x86_64-sycl.tar.gz",
+        "size": 189347826
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/strata-v0.2.28",
+    "prerelease": false,
+    "published_at": "2026-12-07T17:02:53Z",
+    "tag_name": "strata-v0.2.28"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:2f06f56d5fb0ab1a5eaa59f02133d5b9f83205cb4d36db11cc66fa2367c2d33d",
+        "name": "acestep-cuda-linux-x64.tar.gz",
+        "size": 633239878
+      },
+      {
         "digest": "sha256:38598b95652c1999ff3c36cc1dd858a71c3549375f0b411579285b85f517a1bf",
         "name": "acestep-rocm-linux-x64.tar.gz",
         "size": 132766618
@@ -10,11 +79,6 @@
         "digest": "sha256:fc9c4e4b6c9a31cf4844d1e05ee56bd68655fb3f70b8fe65049a5926a09672ff",
         "name": "acestep-vulkan-linux-x64.tar.gz",
         "size": 14530999
-      },
-      {
-        "digest": "sha256:2f06f56d5fb0ab1a5eaa59f02133d5b9f83205cb4d36db11cc66fa2367c2d33d",
-        "name": "acestep-cuda-linux-x64.tar.gz",
-        "size": 633239878
       },
       {
         "digest": "sha256:ac0a233f5189f6247ad63bd0583c24162d09e8debce9745aac217b8b7aa20402",
@@ -31,19 +95,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:128ec2abd7364186ca9b079855f3f4564d7589cef88ee0f62c380c644b4be884",
-        "name": "trellis-rocm-linux-x64.tar.gz",
-        "size": 194792838
-      },
-      {
         "digest": "sha256:f7faf6bded2a7556d658f95e426638203aa440f53facf80ba717754b0eb4be2a",
         "name": "SHA256SUMS",
         "size": 388
-      },
-      {
-        "digest": "sha256:8c2ed7f76ab9f09d3e24dae82b1a52a75d308e853bdfd289e26d57b1f422f33b",
-        "name": "trellis-vulkan-linux-x64.tar.gz",
-        "size": 16128213
       },
       {
         "digest": "sha256:5257d222a7a4becb9a125aa80b24328f91da22987777d86b312bad4ab237edae",
@@ -54,6 +108,16 @@
         "digest": "sha256:00e7e459284af23bb529794d2fadffacb5905cd6400f2db43380c0f99f727656",
         "name": "trellis-cuda12-linux-x64.tar.gz",
         "size": 675920748
+      },
+      {
+        "digest": "sha256:128ec2abd7364186ca9b079855f3f4564d7589cef88ee0f62c380c644b4be884",
+        "name": "trellis-rocm-linux-x64.tar.gz",
+        "size": 194792838
+      },
+      {
+        "digest": "sha256:8c2ed7f76ab9f09d3e24dae82b1a52a75d308e853bdfd289e26d57b1f422f33b",
+        "name": "trellis-vulkan-linux-x64.tar.gz",
+        "size": 16128213
       }
     ],
     "draft": false,
@@ -65,9 +129,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
-        "name": "SHA256SUMS",
-        "size": 293
+        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
+        "name": "moss-tts-cuda-linux-x64.tar.gz",
+        "size": 650053528
       },
       {
         "digest": "sha256:0126df034ea8d18cb895ef39e639bf36a29c7a024a87ab9eaeadf1126ccfe80d",
@@ -80,9 +144,9 @@
         "size": 17810759
       },
       {
-        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
-        "name": "moss-tts-cuda-linux-x64.tar.gz",
-        "size": 650053528
+        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
+        "name": "SHA256SUMS",
+        "size": 293
       }
     ],
     "draft": false,
@@ -94,14 +158,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:ac3875c6bba8cf0753708e749bdb606006ac6e001f7d78649ede78c5e96bd36a",
-        "name": "thinksound-cuda-linux-x64.tar.gz",
-        "size": 648136275
-      },
-      {
         "digest": "sha256:6aa77ef4886f9ef24bc88cc1207ad2ae5d530a7dfa7679930c926dd76197b87e",
         "name": "SHA256SUMS",
         "size": 299
+      },
+      {
+        "digest": "sha256:ac3875c6bba8cf0753708e749bdb606006ac6e001f7d78649ede78c5e96bd36a",
+        "name": "thinksound-cuda-linux-x64.tar.gz",
+        "size": 648136275
       },
       {
         "digest": "sha256:46379f969b4c097a357a0717077c41272eb3290494bd2acec08ce6591a2d778a",
@@ -123,14 +187,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
-        "name": "ort-server-0.4.0-linux-x64.tar.gz",
-        "size": 13038564
-      },
-      {
         "digest": "sha256:55a8bde25623109393f16a9eebd6fff257fc28a53f2b16edd52346dc0b20ad82",
         "name": "ort-server-0.4.0-linux-arm64.tar.gz",
         "size": 11863258
+      },
+      {
+        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
+        "name": "ort-server-0.4.0-linux-x64.tar.gz",
+        "size": 13038564
       },
       {
         "digest": "sha256:c41553a2b956a20a273c5ce97eacc3a46043ffa4c4494270711b4be80a6319ca",
@@ -147,14 +211,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:61608ed3fd24f50d189387d072336d9a48e5d0b0798d691d3779e328fe592a52",
-        "name": "SHA256SUMS",
-        "size": 94
-      },
-      {
         "digest": "sha256:7dc102345a7b6fd2ac58a4296101996521970857e634353f78bf1861fdc1c996",
         "name": "kokoros-linux-x86_64.tar.gz",
         "size": 21310353
+      },
+      {
+        "digest": "sha256:61608ed3fd24f50d189387d072336d9a48e5d0b0798d691d3779e328fe592a52",
+        "name": "SHA256SUMS",
+        "size": 94
       }
     ],
     "draft": false,
@@ -204,14 +268,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:973422abfde2a78853baef5b096bcc3cb2e7775df87ab8cbc602e4954c437dac",
-        "name": "SHA256SUMS",
-        "size": 115
-      },
-      {
         "digest": "sha256:21d1657317cc81e4503cc6aaf44d75b627bdbf75cb847484fa8049c8d915d9d5",
         "name": "moonshine-server-moonshine0.1.5-linux-x64.tar.gz",
         "size": 63011055
+      },
+      {
+        "digest": "sha256:973422abfde2a78853baef5b096bcc3cb2e7775df87ab8cbc602e4954c437dac",
+        "name": "SHA256SUMS",
+        "size": 115
       }
     ],
     "draft": false,
@@ -228,14 +292,14 @@
         "size": 50608062
       },
       {
-        "digest": "sha256:ddba6258b4b93b4d08b213524b269a3556310e58e76be0ea46ceaf641509132b",
-        "name": "SHA256SUMS",
-        "size": 198
-      },
-      {
         "digest": "sha256:144fb36c1228bb27e73b5e37e284b50582e306df3b11666b51e84ddc3506bbd7",
         "name": "HRX_fastflowlm_1.0.14_linux.tar.gz",
         "size": 32393606
+      },
+      {
+        "digest": "sha256:ddba6258b4b93b4d08b213524b269a3556310e58e76be0ea46ceaf641509132b",
+        "name": "SHA256SUMS",
+        "size": 198
       }
     ],
     "draft": false,
