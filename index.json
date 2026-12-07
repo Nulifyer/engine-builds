@@ -2,6 +2,35 @@
   {
     "assets": [
       {
+        "digest": "sha256:6aa77ef4886f9ef24bc88cc1207ad2ae5d530a7dfa7679930c926dd76197b87e",
+        "name": "SHA256SUMS",
+        "size": 299
+      },
+      {
+        "digest": "sha256:ac3875c6bba8cf0753708e749bdb606006ac6e001f7d78649ede78c5e96bd36a",
+        "name": "thinksound-cuda-linux-x64.tar.gz",
+        "size": 648136275
+      },
+      {
+        "digest": "sha256:46379f969b4c097a357a0717077c41272eb3290494bd2acec08ce6591a2d778a",
+        "name": "thinksound-rocm-linux-x64.tar.gz",
+        "size": 118403046
+      },
+      {
+        "digest": "sha256:913cb141ff0bcde488474fbba9e911437e2cbf58dd12a0a41251dbe4fa69e61f",
+        "name": "thinksound-vulkan-linux-x64.tar.gz",
+        "size": 23779860
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/thinksound.cpp-v0.1.2",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:58:46Z",
+    "tag_name": "thinksound.cpp-v0.1.2"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:55a8bde25623109393f16a9eebd6fff257fc28a53f2b16edd52346dc0b20ad82",
         "name": "ort-server-0.4.0-linux-arm64.tar.gz",
         "size": 11863258
