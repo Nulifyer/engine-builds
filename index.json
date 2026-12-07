@@ -2,6 +2,30 @@
   {
     "assets": [
       {
+        "digest": "sha256:55a8bde25623109393f16a9eebd6fff257fc28a53f2b16edd52346dc0b20ad82",
+        "name": "ort-server-0.4.0-linux-arm64.tar.gz",
+        "size": 11863258
+      },
+      {
+        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
+        "name": "ort-server-0.4.0-linux-x64.tar.gz",
+        "size": 13038564
+      },
+      {
+        "digest": "sha256:c41553a2b956a20a273c5ce97eacc3a46043ffa4c4494270711b4be80a6319ca",
+        "name": "SHA256SUMS",
+        "size": 202
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ort-server-0.4.0",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:51:23Z",
+    "tag_name": "ort-server-0.4.0"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:7dc102345a7b6fd2ac58a4296101996521970857e634353f78bf1861fdc1c996",
         "name": "kokoros-linux-x86_64.tar.gz",
         "size": 21310353
