@@ -2,6 +2,25 @@
   {
     "assets": [
       {
+        "digest": "sha256:7dc102345a7b6fd2ac58a4296101996521970857e634353f78bf1861fdc1c996",
+        "name": "kokoros-linux-x86_64.tar.gz",
+        "size": 21310353
+      },
+      {
+        "digest": "sha256:61608ed3fd24f50d189387d072336d9a48e5d0b0798d691d3779e328fe592a52",
+        "name": "SHA256SUMS",
+        "size": 94
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/kokoros-b21",
+    "prerelease": false,
+    "published_at": "2026-12-07T16:48:53Z",
+    "tag_name": "kokoros-b21"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:917d2b009aaa9f3e42e04ef94e19d93b73f922600c606105872ea6c37f0c2181",
         "name": "ds4-b0012-linux-rocm-gfx1151-x64.tar.gz",
         "size": 188407611
@@ -79,24 +98,5 @@
     "prerelease": false,
     "published_at": "2026-12-07T16:46:50Z",
     "tag_name": "fastflowlm-v1.0.14"
-  },
-  {
-    "assets": [
-      {
-        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
-        "name": "ort-server-0.4.0-linux-x64.tar.gz",
-        "size": 13038564
-      },
-      {
-        "digest": "sha256:30af66a8284f600f4c1538dddf1a511f900c398b33d63c9ac186bdc8aae5b508",
-        "name": "SHA256SUMS",
-        "size": 100
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ort-server-0.4.0",
-    "prerelease": false,
-    "published_at": "2026-12-07T16:46:28Z",
-    "tag_name": "ort-server-0.4.0"
   }
 ]
