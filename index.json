@@ -2,6 +2,224 @@
   {
     "assets": [
       {
+        "digest": "sha256:fbad51e2449eb57a88d9b9b325e371220776a153ff3429efc7f482658bdf69f0",
+        "name": "llama-b13077-linux-cuda-sm_75.tar.gz",
+        "size": 448370250
+      },
+      {
+        "digest": "sha256:d915bf7d0695a76d675324986635c2764da7e26c35df9fdada5341757427ff38",
+        "name": "llama-b13077-linux-cuda-sm_80.tar.gz",
+        "size": 448017346
+      },
+      {
+        "digest": "sha256:81af83530281fdbbc6bf85646d82c11518158ea620b0b6a8f4439596fc600bf8",
+        "name": "llama-b13077-linux-cuda-sm_86.tar.gz",
+        "size": 446139705
+      },
+      {
+        "digest": "sha256:c6f59de1ea3ba9b0d15fc65267969a52ec671d8f5b96ec00ce93346f19aeb09f",
+        "name": "llama-b13077-linux-cuda-sm_89.tar.gz",
+        "size": 446280359
+      },
+      {
+        "digest": "sha256:6bef1057d2e54ce2f12fbd4fa13c6219e2701d50386e19b0cc4bd02f104fccc5",
+        "name": "llama-b13077-linux-cuda-sm_90.tar.gz",
+        "size": 448383475
+      },
+      {
+        "digest": "sha256:44be0fcd3914c50f7b05362b3a459dbfed1363e3fdfa91895431bf4df146302c",
+        "name": "llama-b13077-linux-rocm-gfx110X.tar.gz",
+        "size": 308239231
+      },
+      {
+        "digest": "sha256:a94dc388f9df4c2e012dabae9ec94ba7350d91f086b301fb18095e340e1fac9f",
+        "name": "llama-b13077-linux-rocm-gfx1150.tar.gz",
+        "size": 177949805
+      },
+      {
+        "digest": "sha256:2926b67898f56a9b3a609349f9ea54d992cc2d831e7b9527cdd2045f4c980c33",
+        "name": "llama-b13077-linux-rocm-gfx120X.tar.gz",
+        "size": 607717960
+      },
+      {
+        "digest": "sha256:a126c4aa5817316ee31fcd3afa95a527b3112d0700682d083f49b13408a393a3",
+        "name": "llama-b13077-linux-rocm-gfx908.tar.gz",
+        "size": 179967466
+      },
+      {
+        "digest": "sha256:0e83587c5bfa4bee3764a2cd04c306c31c3055b247bff59c989c18a5d1b0edab",
+        "name": "llama-b13077-linux-rocm-gfx90a.tar.gz",
+        "size": 295298054
+      },
+      {
+        "digest": "sha256:51ede62fb2d18277e4a7c5db70a0933974f85a47e8986c18c05833b49a5638aa",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx1151.tar.gz",
+        "size": 189076197
+      },
+      {
+        "digest": "sha256:0430187e06047acc4e963fae5ff7d8123fc9432b6424bf9dbb727161927222ab",
+        "name": "SHA256SUMS",
+        "size": 2081
+      },
+      {
+        "digest": "sha256:211d41214fe31399e2e84acf320ce56c974bf5eb5c000853a5e55165f6c9bc82",
+        "name": "strata-control-0.1.77-linux-x86_64.tar.gz",
+        "size": 96666553
+      },
+      {
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
+      },
+      {
+        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 612551028
+      },
+      {
+        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
+        "size": 271278018
+      },
+      {
+        "digest": "sha256:c1f8a2871c185d1dec88277ce48fff89ec87e4d2e2157b3b2a9acf93a73d679e",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 191964205
+      },
+      {
+        "digest": "sha256:710a34c254cd4e0e27b00650b4e54617ab3787726b68f5ac8f85af8c14e7b7ef",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 277724395
+      },
+      {
+        "digest": "sha256:845192cb9234cdaec65449daa37a48cb52b50ef92862e47a73f1167d86d9e1b8",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 639127054
+      },
+      {
+        "digest": "sha256:753c8b052b244387c746947045c07a2d773f33614039d4f63ca831910d4da013",
+        "name": "strata-engine-0.1.73-linux-x86_64-sycl.tar.gz",
+        "size": 189347826
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/strata-v0.2.29",
+    "prerelease": false,
+    "published_at": "2026-12-08T16:15:23Z",
+    "tag_name": "strata-v0.2.29"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:fbad51e2449eb57a88d9b9b325e371220776a153ff3429efc7f482658bdf69f0",
+        "name": "llama-b13077-linux-cuda-sm_75.tar.gz",
+        "size": 448370250
+      },
+      {
+        "digest": "sha256:d915bf7d0695a76d675324986635c2764da7e26c35df9fdada5341757427ff38",
+        "name": "llama-b13077-linux-cuda-sm_80.tar.gz",
+        "size": 448017346
+      },
+      {
+        "digest": "sha256:81af83530281fdbbc6bf85646d82c11518158ea620b0b6a8f4439596fc600bf8",
+        "name": "llama-b13077-linux-cuda-sm_86.tar.gz",
+        "size": 446139705
+      },
+      {
+        "digest": "sha256:c6f59de1ea3ba9b0d15fc65267969a52ec671d8f5b96ec00ce93346f19aeb09f",
+        "name": "llama-b13077-linux-cuda-sm_89.tar.gz",
+        "size": 446280359
+      },
+      {
+        "digest": "sha256:6bef1057d2e54ce2f12fbd4fa13c6219e2701d50386e19b0cc4bd02f104fccc5",
+        "name": "llama-b13077-linux-cuda-sm_90.tar.gz",
+        "size": 448383475
+      },
+      {
+        "digest": "sha256:44be0fcd3914c50f7b05362b3a459dbfed1363e3fdfa91895431bf4df146302c",
+        "name": "llama-b13077-linux-rocm-gfx110X.tar.gz",
+        "size": 308239231
+      },
+      {
+        "digest": "sha256:a94dc388f9df4c2e012dabae9ec94ba7350d91f086b301fb18095e340e1fac9f",
+        "name": "llama-b13077-linux-rocm-gfx1150.tar.gz",
+        "size": 177949805
+      },
+      {
+        "digest": "sha256:2926b67898f56a9b3a609349f9ea54d992cc2d831e7b9527cdd2045f4c980c33",
+        "name": "llama-b13077-linux-rocm-gfx120X.tar.gz",
+        "size": 607717960
+      },
+      {
+        "digest": "sha256:a126c4aa5817316ee31fcd3afa95a527b3112d0700682d083f49b13408a393a3",
+        "name": "llama-b13077-linux-rocm-gfx908.tar.gz",
+        "size": 179967466
+      },
+      {
+        "digest": "sha256:0e83587c5bfa4bee3764a2cd04c306c31c3055b247bff59c989c18a5d1b0edab",
+        "name": "llama-b13077-linux-rocm-gfx90a.tar.gz",
+        "size": 295298054
+      },
+      {
+        "digest": "sha256:51ede62fb2d18277e4a7c5db70a0933974f85a47e8986c18c05833b49a5638aa",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx1151.tar.gz",
+        "size": 189076197
+      },
+      {
+        "digest": "sha256:0430187e06047acc4e963fae5ff7d8123fc9432b6424bf9dbb727161927222ab",
+        "name": "SHA256SUMS",
+        "size": 2081
+      },
+      {
+        "digest": "sha256:211d41214fe31399e2e84acf320ce56c974bf5eb5c000853a5e55165f6c9bc82",
+        "name": "strata-control-0.1.77-linux-x86_64.tar.gz",
+        "size": 96666553
+      },
+      {
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
+      },
+      {
+        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 612551028
+      },
+      {
+        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
+        "size": 271278018
+      },
+      {
+        "digest": "sha256:c1f8a2871c185d1dec88277ce48fff89ec87e4d2e2157b3b2a9acf93a73d679e",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 191964205
+      },
+      {
+        "digest": "sha256:710a34c254cd4e0e27b00650b4e54617ab3787726b68f5ac8f85af8c14e7b7ef",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 277724395
+      },
+      {
+        "digest": "sha256:845192cb9234cdaec65449daa37a48cb52b50ef92862e47a73f1167d86d9e1b8",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 639127054
+      },
+      {
+        "digest": "sha256:753c8b052b244387c746947045c07a2d773f33614039d4f63ca831910d4da013",
+        "name": "strata-engine-0.1.73-linux-x86_64-sycl.tar.gz",
+        "size": 189347826
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/fastflowlm-v1.0.15",
+    "prerelease": false,
+    "published_at": "2026-12-08T16:13:11Z",
+    "tag_name": "fastflowlm-v1.0.15"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:0686e38848cc17abe84f304259e893b7fd07c2780713a7a6f186d1e90cd0dc3b",
         "name": "ik-llama-b5389-linux-cpu-avx2.tar.gz",
         "size": 18199677
