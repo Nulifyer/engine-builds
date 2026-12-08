@@ -2,6 +2,145 @@
   {
     "assets": [
       {
+        "digest": "sha256:1577e8c95017b72af8dbfa7f5946b012a6c9edfcd87548fff0ef637eae2a39f7",
+        "name": "llama-b13077-linux-cuda-sm_120.tar.gz",
+        "size": 450548147
+      },
+      {
+        "digest": "sha256:f73acf053b7b41f41a11960011622071021c8165e56121aae7f51291891791d8",
+        "name": "sd-master-1204-682da3a-linux-cpu-x86_64.tar.gz",
+        "size": 28585754
+      },
+      {
+        "digest": "sha256:cebe71b993c97c1ca5f3a32c2c62792f848b2f4a598dc655a4acef718a9b4729",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_100.tar.gz",
+        "size": 458230521
+      },
+      {
+        "digest": "sha256:711267c8b2a468473ad36aef7a7209f0ca0bfd72aa22a967ca8cf2b4c1ba8c82",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_121.tar.gz",
+        "size": 457882285
+      },
+      {
+        "digest": "sha256:b958ff7fc30bbefd3eca0f560da1b29bf4a75ed61f7d8649d6dfc4d2b0a87d6a",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_75.tar.gz",
+        "size": 455237495
+      },
+      {
+        "digest": "sha256:fc8078579c26324bf99268870f8663c946598110db751ee83fe176995e045482",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_80.tar.gz",
+        "size": 455181460
+      },
+      {
+        "digest": "sha256:a7c748eb0ffd45e5af5d721c344e20a829dff7ec76396b261d5ba9edf2188ea8",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_86.tar.gz",
+        "size": 453976746
+      },
+      {
+        "digest": "sha256:7c0470f46756fa9a2a9304a2d4f19297ace65ee30d4cf3adf8f02f365c7a4d8a",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_89.tar.gz",
+        "size": 454247113
+      },
+      {
+        "digest": "sha256:da0744904ca05f11521a8537de61019793ad78b58a7d2127e8432e6b4883d8f5",
+        "name": "sd-master-1204-682da3a-linux-cuda-sm_90.tar.gz",
+        "size": 455675850
+      },
+      {
+        "digest": "sha256:0953ec90ceabad48487895c49d103e278cdb5fe641ffbd7d6127b027d7866743",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx103X.tar.gz",
+        "size": 342768903
+      },
+      {
+        "digest": "sha256:5bc56423ab42f887b1a19680105c96a1d0d7dbdc192ff6a386efb952cf7ebda2",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx110X.tar.gz",
+        "size": 312550219
+      },
+      {
+        "digest": "sha256:3f6f0b20e7063a824470b21ceb9ef46291a629d9b7ad1d87bbd8457846499d3f",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx1150.tar.gz",
+        "size": 185431080
+      },
+      {
+        "digest": "sha256:51ede62fb2d18277e4a7c5db70a0933974f85a47e8986c18c05833b49a5638aa",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx1151.tar.gz",
+        "size": 189076197
+      },
+      {
+        "digest": "sha256:b4200f7a86c6fdf455d468ef9154abee56a9b82bad778ce6f64ba802b13a3d64",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx120X.tar.gz",
+        "size": 613684797
+      },
+      {
+        "digest": "sha256:58de320dbf67e315247e120e0677dbfd0192624b2f8ac21ec5f45586a168b63a",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx908.tar.gz",
+        "size": 188811313
+      },
+      {
+        "digest": "sha256:3cc326d383c66778b2dcb809d9e4853d1b98f9e193a36c356b3f9b7b2cb42de5",
+        "name": "sd-master-1204-682da3a-linux-rocm-gfx90a.tar.gz",
+        "size": 304149368
+      },
+      {
+        "digest": "sha256:da99655047166ee2028bcd2faea8c0dd22a170b9db87576ebeb90821bbff9f66",
+        "name": "sd-master-1204-682da3a-linux-vulkan-x86_64.tar.gz",
+        "size": 39201368
+      },
+      {
+        "digest": "sha256:196ad5b791a6cde3a29d445b8c489dbf3be91fbb56b45376fd0c39279e36ed9e",
+        "name": "SHA256SUMS",
+        "size": 2857
+      },
+      {
+        "digest": "sha256:211d41214fe31399e2e84acf320ce56c974bf5eb5c000853a5e55165f6c9bc82",
+        "name": "strata-control-0.1.77-linux-x86_64.tar.gz",
+        "size": 96666553
+      },
+      {
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
+      },
+      {
+        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 612551028
+      },
+      {
+        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
+        "size": 271278018
+      },
+      {
+        "digest": "sha256:c1f8a2871c185d1dec88277ce48fff89ec87e4d2e2157b3b2a9acf93a73d679e",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 191964205
+      },
+      {
+        "digest": "sha256:710a34c254cd4e0e27b00650b4e54617ab3787726b68f5ac8f85af8c14e7b7ef",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 277724395
+      },
+      {
+        "digest": "sha256:845192cb9234cdaec65449daa37a48cb52b50ef92862e47a73f1167d86d9e1b8",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 639127054
+      },
+      {
+        "digest": "sha256:753c8b052b244387c746947045c07a2d773f33614039d4f63ca831910d4da013",
+        "name": "strata-engine-0.1.73-linux-x86_64-sycl.tar.gz",
+        "size": 189347826
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1204-682da3a",
+    "prerelease": false,
+    "published_at": "2026-12-08T16:59:54Z",
+    "tag_name": "stable-diffusion.cpp-master-1204-682da3a"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:67c469796b2eebfe1aa6df6c561b228a63d9c2f6a6d1f79280de9c077283c94b",
         "name": "llama-b13077-linux-cuda-sm_100.tar.gz",
         "size": 450530664
