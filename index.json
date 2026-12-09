@@ -12,6 +12,130 @@
         "size": 19407224
       },
       {
+        "digest": "sha256:9d1de61607e63f17377cf0fa522f132b8282064f2e113b90526227a02ab7146c",
+        "name": "ik-llama-b5395-linux-cuda-sm_100.tar.gz",
+        "size": 745038564
+      },
+      {
+        "digest": "sha256:047035d8960011765529e681f247b38cf65d7acd0bc6a3412210ab6a8f06e4c9",
+        "name": "ik-llama-b5395-linux-cuda-sm_120.tar.gz",
+        "size": 739877477
+      },
+      {
+        "digest": "sha256:20c95459249eb806828cc809d60d9d6a15ac92e37897a17bfb86b7d76f7e9cd1",
+        "name": "ik-llama-b5395-linux-cuda-sm_121.tar.gz",
+        "size": 739892331
+      },
+      {
+        "digest": "sha256:42b164fde53b96aa1b65dfc33119fb98a9fb22a23414528bdcf76ca77a558aaa",
+        "name": "ik-llama-b5395-linux-cuda-sm_86.tar.gz",
+        "size": 696607926
+      },
+      {
+        "digest": "sha256:a9a7fb4ff449cf8d70c678f4d63dd03f7e53b756ca4a93e32f11d27c0ac2772b",
+        "name": "llama-b13104-linux-rocm-gfx120X.tar.gz",
+        "size": 607823307
+      },
+      {
+        "digest": "sha256:f5feced8885905a64ec75effdb467d5e1758472131fbafa80a79869c1d2c4640",
+        "name": "sd-master-1213-4e1f8e1-linux-cpu-x86_64.tar.gz",
+        "size": 28695333
+      },
+      {
+        "digest": "sha256:98e44e7d15815d54cb33fa213eef461c1ccce3d40f7e6304b7586ed0a00a709b",
+        "name": "sd-master-1213-4e1f8e1-linux-cuda-sm_75.tar.gz",
+        "size": 455348334
+      },
+      {
+        "digest": "sha256:4e49c7899b0b2c5bea9ef5b9af2e569ee72d5ec972845342045953f80c1af44e",
+        "name": "sd-master-1213-4e1f8e1-linux-cuda-sm_80.tar.gz",
+        "size": 455292417
+      },
+      {
+        "digest": "sha256:7f29c1539e10687fc0f575253ca32f86d7e81daf8ae76ceb88797c6290c88cef",
+        "name": "sd-master-1213-4e1f8e1-linux-cuda-sm_89.tar.gz",
+        "size": 454361213
+      },
+      {
+        "digest": "sha256:d6254350f8a3f50d8e623e2d0bc3fd8da9ad18dd191912f16ecf45ea9d18d586",
+        "name": "sd-master-1213-4e1f8e1-linux-cuda-sm_90.tar.gz",
+        "size": 455785237
+      },
+      {
+        "digest": "sha256:3a30994c4b0969ca8b8fb402b1b2ae7e2bbd850f91cf37eba95c6e0926eaa938",
+        "name": "sd-master-1213-4e1f8e1-linux-rocm-gfx103X.tar.gz",
+        "size": 342878695
+      },
+      {
+        "digest": "sha256:3d1ad3756ef3006458ac6c5d18fcb81347dc906ac18d96bdf16f7d300113e889",
+        "name": "sd-master-1213-4e1f8e1-linux-rocm-gfx110X.tar.gz",
+        "size": 312664879
+      },
+      {
+        "digest": "sha256:a5d05bad40bd06b6fa35956a8dcff12fa2f20f20b0461bbdf3f8bf0cc70dd562",
+        "name": "sd-master-1213-4e1f8e1-linux-rocm-gfx1150.tar.gz",
+        "size": 185540874
+      },
+      {
+        "digest": "sha256:07f64590db0f240a006e13ef070dc54af3e8dacb75d4a294908dc7caf07bc370",
+        "name": "sd-master-1213-4e1f8e1-linux-rocm-gfx1151.tar.gz",
+        "size": 189193806
+      },
+      {
+        "digest": "sha256:1396fccdf66880d7bf44003bd4ca84f6496cf45f771fbf50ccf4601402ef4b0b",
+        "name": "sd-master-1213-4e1f8e1-linux-rocm-gfx908.tar.gz",
+        "size": 188923299
+      },
+      {
+        "digest": "sha256:02faafc8a37a73a802e2fed4201b9708afe2e0fa9b1f618ebc3ffe1402f464ec",
+        "name": "sd-master-1213-4e1f8e1-linux-rocm-gfx90a.tar.gz",
+        "size": 304260143
+      },
+      {
+        "digest": "sha256:be21b19a5ab3c1af0a52f574d7c3529b3ece83fff737a9c3e0911d0c80abc7d6",
+        "name": "sd-master-1213-4e1f8e1-linux-vulkan-x86_64.tar.gz",
+        "size": 39314046
+      },
+      {
+        "digest": "sha256:0a0f61b353a9bb09ca40d05a27985413493cc86bfa5b8f499ec9ec58ab3d2612",
+        "name": "SHA256SUMS",
+        "size": 2441
+      },
+      {
+        "digest": "sha256:c74af18187036729088f3ffc7f4c8b3bafaf2ed8b4dee5321e81dc54e71dbd01",
+        "name": "thenoise-0.19.1-rocm10.3.0-gfx1150-x64.tar.gz",
+        "size": 1761297422
+      },
+      {
+        "digest": "sha256:a3b22f43260dbc1cf30955b467e263584bb2b5d1d059483d154f09a616a6f0a6",
+        "name": "thenoise-0.19.1-rocm10.3.0-gfx1151-x64.tar.gz",
+        "size": 1784007429
+      },
+      {
+        "digest": "sha256:770c2a5c4dd1ed1ff5ae533593075a62873952e84dd966a00086f687cec77633",
+        "name": "thenoise-0.19.1-rocm10.3.0-gfx1152-x64.tar.gz",
+        "size": 1759071187
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1213-4e1f8e1",
+    "prerelease": false,
+    "published_at": "2026-12-09T19:35:43Z",
+    "tag_name": "stable-diffusion.cpp-master-1213-4e1f8e1"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:99006af9d76fb9652f58c17ba73ced6f86ea784d092ff5c3ac8e05a002d91ba9",
+        "name": "ik-llama-b5395-linux-cpu-avx2.tar.gz",
+        "size": 18209228
+      },
+      {
+        "digest": "sha256:8aa321ef85247bbcea060fab5e96415f6da42ca5d8299a4625b4b26d5fadea96",
+        "name": "ik-llama-b5395-linux-cpu-avx512.tar.gz",
+        "size": 19407224
+      },
+      {
         "digest": "sha256:047035d8960011765529e681f247b38cf65d7acd0bc6a3412210ab6a8f06e4c9",
         "name": "ik-llama-b5395-linux-cuda-sm_120.tar.gz",
         "size": 739877477
