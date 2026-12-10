@@ -12,6 +12,120 @@
         "size": 19545812
       },
       {
+        "digest": "sha256:87a982841b4b4b753fc34e1c78d1bed71f09bbac23c9b75a1e828fd659229ca0",
+        "name": "ik-llama-b5407-linux-cuda-sm_100.tar.gz",
+        "size": 753950196
+      },
+      {
+        "digest": "sha256:2bfecf59581227adeaa774fb258de5208b4f3f8fff0365511c59bc743b8c8e61",
+        "name": "ik-llama-b5407-linux-cuda-sm_120.tar.gz",
+        "size": 748829981
+      },
+      {
+        "digest": "sha256:72ca6b236be9ea8dc88167e76f7fc6dd2e5c30fa77b0d396c59c4087926c5a84",
+        "name": "ik-llama-b5407-linux-cuda-sm_121.tar.gz",
+        "size": 748856130
+      },
+      {
+        "digest": "sha256:c0291e52693ecef684b0b1dd3bc5c103f868b87bd76d07394a96069beb87cdd0",
+        "name": "ik-llama-b5407-linux-cuda-sm_75.tar.gz",
+        "size": 725330951
+      },
+      {
+        "digest": "sha256:c7ad02d0e001a7c7de10c4c6659070e42779988cb28c1f305f4107c2ed79451e",
+        "name": "ik-llama-b5407-linux-cuda-sm_80.tar.gz",
+        "size": 718082544
+      },
+      {
+        "digest": "sha256:9b99c2f2353f852bc69966fa6717cf101ba378d0ad5aeb72c3479fe641e7809a",
+        "name": "ik-llama-b5407-linux-cuda-sm_86.tar.gz",
+        "size": 704015213
+      },
+      {
+        "digest": "sha256:722122d535224a0e0816f508fa90481ef7236e1f22e0cd501cb41be0e55aab55",
+        "name": "ik-llama-b5407-linux-cuda-sm_89.tar.gz",
+        "size": 703576266
+      },
+      {
+        "digest": "sha256:64ba20b7248bb8aa4bc63c14421454f790166a6e31efd765a6f894d3a17f4ec6",
+        "name": "ik-llama-b5407-linux-cuda-sm_90.tar.gz",
+        "size": 716925251
+      },
+      {
+        "digest": "sha256:b1eaf737c0479fbc5c2d9ec0289bb14c219212f743e310a39a3b1ad5822a6697",
+        "name": "llama-b13146-linux-rocm-gfx103X.tar.gz",
+        "size": 336749407
+      },
+      {
+        "digest": "sha256:6029f55c0fad8ebf06cb09f3fae59936fbb3a70a27f7b7626d577b996b32e811",
+        "name": "llama-b13146-linux-rocm-gfx110X.tar.gz",
+        "size": 308418483
+      },
+      {
+        "digest": "sha256:7331b7f84a27e00151b0e1c9ed2bcce73a1daa8dac14766cb7c9c13fcc59d260",
+        "name": "llama-b13146-linux-rocm-gfx1150.tar.gz",
+        "size": 178090352
+      },
+      {
+        "digest": "sha256:9fa19900f47538940695fe58dbd01e72da48a445c1f2e6e767a9ae56f6770e85",
+        "name": "llama-b13146-linux-rocm-gfx1151.tar.gz",
+        "size": 181767135
+      },
+      {
+        "digest": "sha256:b23b281d1f091f49be12d45388d36d7fa87e3a2bee79c50866a06cf4c4e20a69",
+        "name": "llama-b13146-linux-rocm-gfx120X.tar.gz",
+        "size": 607883180
+      },
+      {
+        "digest": "sha256:6ff456c1bdb7107fece8d1c2780f0d0450c8ea106b4267785086607b4b9651e0",
+        "name": "llama-b13146-linux-rocm-gfx908.tar.gz",
+        "size": 180119250
+      },
+      {
+        "digest": "sha256:44cc3c77cda824aaee1575d119a9602bce9822f34d995664741111d508cea2ad",
+        "name": "llama-b13146-linux-rocm-gfx90a.tar.gz",
+        "size": 295444247
+      },
+      {
+        "digest": "sha256:b5a4a1a74197c0f33a1103f390a9015c91903058a5a72080e17ee475cb191c6c",
+        "name": "SHA256SUMS",
+        "size": 2120
+      },
+      {
+        "digest": "sha256:75bd0a39f3146829963ef63eaf678b62b42a2c5356ef01d0782f47abc304ec0e",
+        "name": "thenoise-0.20.0-rocm10.3.0-gfx1150-x64.tar.gz",
+        "size": 1761356558
+      },
+      {
+        "digest": "sha256:3492e7342d2e97723a76296ff23072865b347657caf14e12e3440130df66ed48",
+        "name": "thenoise-0.20.0-rocm10.3.0-gfx1151-x64.tar.gz",
+        "size": 1784044413
+      },
+      {
+        "digest": "sha256:04284e41b93f58646675ed4a42c509d35f92e74599c899661bd06529e9869eb5",
+        "name": "thenoise-0.20.0-rocm10.3.0-gfx1152-x64.tar.gz",
+        "size": 1759127119
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ik_llama.cpp-b5407",
+    "prerelease": false,
+    "published_at": "2026-12-10T21:40:42Z",
+    "tag_name": "ik_llama.cpp-b5407"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:868c78e1f93892a88e253ffe69ef45f7d1d8efcea9dd501bb79a51d9f22e59c1",
+        "name": "ik-llama-b5407-linux-cpu-avx2.tar.gz",
+        "size": 18462054
+      },
+      {
+        "digest": "sha256:03d5d3119c3b957d267b3b465c25a5c4c621f97cf4894425590068ab7847e9d6",
+        "name": "ik-llama-b5407-linux-cpu-avx512.tar.gz",
+        "size": 19545812
+      },
+      {
         "digest": "sha256:b57779a38a011b9559a023ed279532258635c79ff2691e5f7549ceaafade5de1",
         "name": "llama-b13146-linux-cuda-sm_100.tar.gz",
         "size": 450702016
