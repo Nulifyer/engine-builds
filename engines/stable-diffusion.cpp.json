@@ -11,7 +11,7 @@
     "common_flags": "-DSD_BUILD_SHARED_LIBS=ON -DSD_BUILD_SHARED_GGML_LIB=ON -DGGML_NATIVE=OFF -DGGML_BACKEND_DL=ON -DGGML_CPU_ALL_VARIANTS=ON -DSD_SERVER_BUILD_FRONTEND=OFF -DSD_OPENSSL=OFF",
     "vulkan_flags": "-DSD_VULKAN=ON",
     "cuda_flags": "-DSD_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES={arch}",
-    "rocm_flags": "-DSD_HIPBLAS=ON '-DGPU_TARGETS={gpus}'",
+    "rocm_flags": "-DSD_HIPBLAS=ON '-DGPU_TARGETS={gpus}' -DCMAKE_CXX_FLAGS=-fconstexpr-steps=33554432",
     "variants": [
       {
         "kind": "cpu"
