@@ -115,9 +115,9 @@ jobs:
         run: |
           packages="build-essential cmake ninja-build patchelf file git $(jq -r '.build.packages // ""' <<<"$CONFIG")"
           [ "${{ matrix.kind }}" = vulkan ] && packages="$packages libvulkan-dev glslc spirv-headers"
-          # The runner image's Microsoft repository, which no build uses, intermittently answers
+          # The runner image's Microsoft repositories, which no build uses, intermittently answer
           # 403 and fails apt-get update.
-          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.* /etc/apt/sources.list.d/azure-cli.*
           sudo apt-get update -qq
           sudo apt-get install -y -qq $packages
       - name: Install CUDA
