@@ -2,6 +2,105 @@
   {
     "assets": [
       {
+        "digest": "sha256:1f142a1550884d9a9a08c71c4e2a24452b7ee75b590c773df2a73c890a163c51",
+        "name": "sd-master-1221-9e2415c-linux-cpu-x86_64.tar.gz",
+        "size": 28774766
+      },
+      {
+        "digest": "sha256:7900bf64bb48e08776e57f65c3c99b43e57d0691edcad8782aaefb723604c98d",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_100.tar.gz",
+        "size": 458926907
+      },
+      {
+        "digest": "sha256:bce9cce90a5aaccab43785fac89a7434f91a327cdf831f92fa4b62376abb8782",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_120.tar.gz",
+        "size": 458569944
+      },
+      {
+        "digest": "sha256:454f3979746919fde76d77cba1f9d558db460f2e5ffea44d5be4afc32140a896",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_121.tar.gz",
+        "size": 458534683
+      },
+      {
+        "digest": "sha256:1f4489c89e094acc03e3baf318a81553d9ee4a2c91aeebcda8419ca83730a1e0",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_75.tar.gz",
+        "size": 455721358
+      },
+      {
+        "digest": "sha256:4fe14de406252a8852b0911189e50e72e715f4d7cef7ee8ab540032760538bbe",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_80.tar.gz",
+        "size": 455664926
+      },
+      {
+        "digest": "sha256:e47608d49768407a9137acc71aca6ab4817b984d0d38d8f91483b0faeb0090c7",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_86.tar.gz",
+        "size": 454455614
+      },
+      {
+        "digest": "sha256:b60552905f10a2f77713ded79e36b7235214e3ad1d66e954f1174958f4f682e0",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_89.tar.gz",
+        "size": 454803918
+      },
+      {
+        "digest": "sha256:c09e72b58b7a04ad0253bbe011571e9aec66fa99f46eb85ab2341ddedeea0b69",
+        "name": "sd-master-1221-9e2415c-linux-cuda-sm_90.tar.gz",
+        "size": 456262491
+      },
+      {
+        "digest": "sha256:8ea49ecf4fd4cb6d9fd977cd03df51c7cf41e19103e5dab245ccd40ae0350bed",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx103X.tar.gz",
+        "size": 342981680
+      },
+      {
+        "digest": "sha256:7f796a49f3a77743c1d96026825ec24442bf16e88014c74d00da8c606981b5ab",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx110X.tar.gz",
+        "size": 312773349
+      },
+      {
+        "digest": "sha256:e57813983292a82730dc56e6a12e7dbb8856cf565b9f9d9f10b5e6c2c0aa12d7",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx1150.tar.gz",
+        "size": 185647056
+      },
+      {
+        "digest": "sha256:f4a1e5e6e1562f0506213063f0f4259ecad0ab6793c203ba78bca45a49175c80",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx1151.tar.gz",
+        "size": 189299728
+      },
+      {
+        "digest": "sha256:5cd8db7a74bda35248bf912ddcbc504697ea76d5b70dbf0b336b4d71fca7a8d5",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx120X.tar.gz",
+        "size": 613905807
+      },
+      {
+        "digest": "sha256:8269a2baf2ecefafb54abc0ed1c949fdb9a06841ea2b93afb165d6421f115bf6",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx908.tar.gz",
+        "size": 189028655
+      },
+      {
+        "digest": "sha256:b54c7ca93ce1e253823528851a3a07574ba8acbcf9b25b429b3a30af026eacef",
+        "name": "sd-master-1221-9e2415c-linux-rocm-gfx90a.tar.gz",
+        "size": 304364195
+      },
+      {
+        "digest": "sha256:9cc79954675385d40624015430dbe4bee997bc050df76f133d333179f0c00cf9",
+        "name": "sd-master-1221-9e2415c-linux-vulkan-x86_64.tar.gz",
+        "size": 39393333
+      },
+      {
+        "digest": "sha256:8c34c2da11daad37696b512e0bf073a22e4adb27ad43b6b4879d80344067d840",
+        "name": "SHA256SUMS",
+        "size": 1939
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1221-9e2415c",
+    "prerelease": false,
+    "published_at": "2026-12-11T18:27:06Z",
+    "tag_name": "stable-diffusion.cpp-master-1221-9e2415c"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:40d8cf0cec62ade947131f2a90c7ea28947f23cedf9733125e0b08de7ed7d20a",
         "name": "ik-llama-b5413-linux-cpu-avx2.tar.gz",
         "size": 18650923
