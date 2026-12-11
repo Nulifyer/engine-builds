@@ -166,7 +166,7 @@ jobs:
           engine-builds/scripts/build-cmake.sh "${{ matrix.kind }}" "$TAG" src "${{ matrix.target }}"
       - uses: actions/upload-artifact@v4
         with:
-          name: build-${{ matrix.kind }}-${{ matrix.target || 'x86_64' }}
+          name: ${{ inputs.engine }}--build-${{ matrix.kind }}-${{ matrix.target || 'x86_64' }}
           path: '*.tar.gz'
           compression-level: 0
           retention-days: 2
@@ -191,7 +191,7 @@ jobs:
             ../scripts/copy-assets.sh "$(jq -r .upstream <<<"$CONFIG")" "$TAG" "${patterns[@]}"
       - uses: actions/upload-artifact@v4
         with:
-          name: copy
+          name: ${{ inputs.engine }}--copy
           path: out/*
           compression-level: 0
           retention-days: 2
@@ -203,9 +203,12 @@ jobs:
       && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
     runs-on: ubuntu-24.04
     steps:
+      # Daily calls this workflow once per engine inside one run, and artifacts belong to the
+      # run, so each engine names its artifacts after itself and publishes only those.
       - uses: actions/download-artifact@v4
         with:
           path: assets
+          pattern: ${{ inputs.engine }}--*
           merge-multiple: true
       - name: Publish
         env:
