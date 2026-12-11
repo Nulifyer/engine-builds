@@ -2,6 +2,65 @@
   {
     "assets": [
       {
+        "digest": "sha256:e174f46abd298b40513553d096f60f122cf6aaed66cae7dadf02ea512d0804ca",
+        "name": "SHA256SUMS",
+        "size": 1036
+      },
+      {
+        "digest": "sha256:211d41214fe31399e2e84acf320ce56c974bf5eb5c000853a5e55165f6c9bc82",
+        "name": "strata-control-0.1.77-linux-x86_64.tar.gz",
+        "size": 96666553
+      },
+      {
+        "digest": "sha256:5b240a63b304ef15f5d02eb7997ff4a3a58aaa01675b412de74243d9f169eaa8",
+        "name": "strata-control-0.1.78-linux-x86_64.tar.gz",
+        "size": 96682154
+      },
+      {
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
+      },
+      {
+        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 612551028
+      },
+      {
+        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
+        "size": 271278018
+      },
+      {
+        "digest": "sha256:c1f8a2871c185d1dec88277ce48fff89ec87e4d2e2157b3b2a9acf93a73d679e",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 191964205
+      },
+      {
+        "digest": "sha256:710a34c254cd4e0e27b00650b4e54617ab3787726b68f5ac8f85af8c14e7b7ef",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 277724395
+      },
+      {
+        "digest": "sha256:845192cb9234cdaec65449daa37a48cb52b50ef92862e47a73f1167d86d9e1b8",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 639127054
+      },
+      {
+        "digest": "sha256:753c8b052b244387c746947045c07a2d773f33614039d4f63ca831910d4da013",
+        "name": "strata-engine-0.1.73-linux-x86_64-sycl.tar.gz",
+        "size": 189347826
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/strata-v0.2.29",
+    "prerelease": false,
+    "published_at": "2026-12-11T15:35:35Z",
+    "tag_name": "strata-v0.2.29"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:681d44c17b9f82ce086e5c85fab00bb6f0c8bc6bcd0dec29e8b040db92bcf6bb",
         "name": "fastflowlm_1.0.15_linux.tar.gz",
         "size": 56884274
