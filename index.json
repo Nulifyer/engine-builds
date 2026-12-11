@@ -2,6 +2,105 @@
   {
     "assets": [
       {
+        "digest": "sha256:44de3783d032a43d76476ebd37d1669886bc3f2223b9d3768a32025686f235a9",
+        "name": "sd-master-1226-8dfbec8-linux-cpu-x86_64.tar.gz",
+        "size": 28820820
+      },
+      {
+        "digest": "sha256:4b6276f04b27cf734a2ae9f96e7d54b0ee20391ce54a43f4e873571e7ed3ee74",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_100.tar.gz",
+        "size": 458976959
+      },
+      {
+        "digest": "sha256:667ca47b1cb15a7b723e7dae64d54db972687e313d5dd3bd80d32d867cb5960f",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_120.tar.gz",
+        "size": 458618874
+      },
+      {
+        "digest": "sha256:dffb19eb27203ba0db8dc635b4d6ac3c027a72f7b7a2ebb7a13f4262b774624d",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_121.tar.gz",
+        "size": 458577594
+      },
+      {
+        "digest": "sha256:9d2d282a2d2d6c704727f26f4ab243ee76f84dd7482cb701360b1bce6382e5f5",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_75.tar.gz",
+        "size": 455769502
+      },
+      {
+        "digest": "sha256:05bf43b394448d31a8f501ee0009474c82b36bed5a6805a0c509e5e481f28d08",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_80.tar.gz",
+        "size": 455707119
+      },
+      {
+        "digest": "sha256:6bd5c713ec1f3aca4d1ba9496959a060296ec029bd9b8e4d2b84c2ee6d1ee436",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_86.tar.gz",
+        "size": 454500156
+      },
+      {
+        "digest": "sha256:4cc074fed506448ef8727aca0dc237b677fe5471dc7a20199de549ec68d26fbd",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_89.tar.gz",
+        "size": 454848423
+      },
+      {
+        "digest": "sha256:a73ee56d4b5b8e0d43280cacd92991aec2d6de40f1693a5bc37bd97d5f9c7064",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_90.tar.gz",
+        "size": 456306088
+      },
+      {
+        "digest": "sha256:902e3b3c6fc2b16f3dc61cdbb138013abf6246949c4946b9c2c3aad46dd028ca",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx103X.tar.gz",
+        "size": 342998126
+      },
+      {
+        "digest": "sha256:2e3c148e155498b9162a194627ee194dd093d930bb448f35e09aaece114e8266",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx110X.tar.gz",
+        "size": 312789919
+      },
+      {
+        "digest": "sha256:28ed334d0b15e7182d0283b606e894c808ea1961d147303bb7065be8175ecef0",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx1150.tar.gz",
+        "size": 185667868
+      },
+      {
+        "digest": "sha256:e6c3c1692f904f9fe126575bf2338c962283e5f6b592a2ef49c75bb7d9d42276",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx1151.tar.gz",
+        "size": 189316774
+      },
+      {
+        "digest": "sha256:c8f2f611b9a4dfb73dad350c998e7d467c1ae369a6c5ba57309266b49904f350",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx120X.tar.gz",
+        "size": 613915264
+      },
+      {
+        "digest": "sha256:e2faf8dc1c021f017772db111235392c2b2dd2ac394f4d3c7a5ce448b96248f6",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx908.tar.gz",
+        "size": 189050327
+      },
+      {
+        "digest": "sha256:a695c91083e97fec4c24113731c4ff47ce08f4a27c94df67cb56990e4c9828f3",
+        "name": "sd-master-1226-8dfbec8-linux-rocm-gfx90a.tar.gz",
+        "size": 304382616
+      },
+      {
+        "digest": "sha256:7bd39166db7fe69abe6dc9e8471fa156f0f36723d92e69e0a2a7f2a9a406b749",
+        "name": "sd-master-1226-8dfbec8-linux-vulkan-x86_64.tar.gz",
+        "size": 39437379
+      },
+      {
+        "digest": "sha256:1f6f07e27f2d7601665455057e3693cdab308f7080d4096497fad134a06ddebb",
+        "name": "SHA256SUMS",
+        "size": 1939
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1226-8dfbec8",
+    "prerelease": false,
+    "published_at": "2026-12-11T22:01:29Z",
+    "tag_name": "stable-diffusion.cpp-master-1226-8dfbec8"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:1f142a1550884d9a9a08c71c4e2a24452b7ee75b590c773df2a73c890a163c51",
         "name": "sd-master-1221-9e2415c-linux-cpu-x86_64.tar.gz",
         "size": 28774766
