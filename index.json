@@ -2,6 +2,105 @@
   {
     "assets": [
       {
+        "digest": "sha256:abd0928a45879b9fe736cda7aadd94759972980cbdb1efac039921027ec49da7",
+        "name": "sd-master-1236-da52b0f-linux-cpu-x86_64.tar.gz",
+        "size": 28839997
+      },
+      {
+        "digest": "sha256:8eb5ee2c378401f99194a653b4245cc71eaf464cdab9248547a8100781202b20",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_100.tar.gz",
+        "size": 459141526
+      },
+      {
+        "digest": "sha256:536147f34c07ea1216fa9e608d459a374e530ae24dbe15ad3c9c309d1387dd81",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_120.tar.gz",
+        "size": 458783525
+      },
+      {
+        "digest": "sha256:38d0b277e1441b7bfc85fcb2111d5d88b1975e9114d9ef545947fecd72bc33ef",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_121.tar.gz",
+        "size": 458741583
+      },
+      {
+        "digest": "sha256:01263c3d87e051c1a4f927ecdd11b03a8a3943b4157deaf7ab66c0d75da29b7a",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_75.tar.gz",
+        "size": 455900142
+      },
+      {
+        "digest": "sha256:7529f392ce3263f1b6feb6619a0fbc52fcf91163d8c5b81dae6c70c2a08b4b0f",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_80.tar.gz",
+        "size": 455855483
+      },
+      {
+        "digest": "sha256:13c9105e7072d8fc2df03adafdbf656981612fdce83c05c545adf51c6363bded",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_86.tar.gz",
+        "size": 454644740
+      },
+      {
+        "digest": "sha256:a2f5b9fecffb4e569148688d77aef39e26785c252065f7e621183c7542c0c37a",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_89.tar.gz",
+        "size": 454992821
+      },
+      {
+        "digest": "sha256:6e890073d891fdc7c819f33e92140bc7e792d3d1a6f90b597fde3674d58d0752",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_90.tar.gz",
+        "size": 456459210
+      },
+      {
+        "digest": "sha256:06ba70d8915ef258cf17fe0dfa4fb3152144414990a33aa6e9d67d6ede64b9a4",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx103X.tar.gz",
+        "size": 343017818
+      },
+      {
+        "digest": "sha256:e6608d5378dee6f32b627ba397253f9eee799d5d5671f6f5abe177321d2da7c0",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx110X.tar.gz",
+        "size": 312802935
+      },
+      {
+        "digest": "sha256:c7933e4cf79b8f778df1c4a0518db59d7ab451a4caa3b0220a83e3fc2e375538",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx1150.tar.gz",
+        "size": 185681456
+      },
+      {
+        "digest": "sha256:7376c60d47a4439416aa1ec72f256d098cdf3c8ab7008656c5192a8829da55f5",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx1151.tar.gz",
+        "size": 189327451
+      },
+      {
+        "digest": "sha256:7ac8d678306c55bab29bf64d483dda1d788b911212cf3705d3c4906672488c6e",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx120X.tar.gz",
+        "size": 613938057
+      },
+      {
+        "digest": "sha256:ea05011e158a1b7e9bcbc14dcb001eee5f1530a93445822eb28a46d33891a1f4",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx908.tar.gz",
+        "size": 189058673
+      },
+      {
+        "digest": "sha256:d8ad2ab5e5af5473c9b98529920b600f62c15fc647fdec63d725c00bb73b57cb",
+        "name": "sd-master-1236-da52b0f-linux-rocm-gfx90a.tar.gz",
+        "size": 304398562
+      },
+      {
+        "digest": "sha256:17d4d08fc7775cf95842ad62a3b0e6b1e3fca56bfbd4bae8f12a9f2261a52e74",
+        "name": "sd-master-1236-da52b0f-linux-vulkan-x86_64.tar.gz",
+        "size": 39458370
+      },
+      {
+        "digest": "sha256:ebd7d1b047a55546fae8ffc3bafb6d51dd80c9afee9a612534331258641be14e",
+        "name": "SHA256SUMS",
+        "size": 1939
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1236-da52b0f",
+    "prerelease": false,
+    "published_at": "2026-12-12T21:09:24Z",
+    "tag_name": "stable-diffusion.cpp-master-1236-da52b0f"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:6c3a29ebd670b1df3f8d5e3c308bba153c24027fd309f46d6a3ef6978803749e",
         "name": "SHA256SUMS",
         "size": 928
