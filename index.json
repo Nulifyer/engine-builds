@@ -2,6 +2,30 @@
   {
     "assets": [
       {
+        "digest": "sha256:84fb349604eef0eb73f6eebad7ae168cf109f8e14b1dfb4fa44bd6fdd012b1d9",
+        "name": "fastflowlm_1.0.16_linux.tar.gz",
+        "size": 63685268
+      },
+      {
+        "digest": "sha256:17061033c2173a9132e0e0c1a5660adfd1aca8eacb50a1a6777aa99530cfce42",
+        "name": "HRX_fastflowlm_1.0.16_linux.tar.gz",
+        "size": 42325663
+      },
+      {
+        "digest": "sha256:307868289476ba17fdff54ae28ceec0b0e07addda3ede49f308a20d3b66a5d3b",
+        "name": "SHA256SUMS",
+        "size": 198
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/fastflowlm-v1.0.16",
+    "prerelease": false,
+    "published_at": "2026-12-12T20:26:05Z",
+    "tag_name": "fastflowlm-v1.0.16"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:44de3783d032a43d76476ebd37d1669886bc3f2223b9d3768a32025686f235a9",
         "name": "sd-master-1226-8dfbec8-linux-cpu-x86_64.tar.gz",
         "size": 28820820
