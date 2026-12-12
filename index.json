@@ -2,6 +2,70 @@
   {
     "assets": [
       {
+        "digest": "sha256:5bcdb1e6926fceef2f6fd6f8d99ada8cf78a634f3597af93d251778a47a17f85",
+        "name": "ik-llama-b5421-linux-cpu-avx2.tar.gz",
+        "size": 18667715
+      },
+      {
+        "digest": "sha256:b9c496f3d146b6b5142b747e594e105abc302b1cfffbf6c8bb6efd16d733f05a",
+        "name": "ik-llama-b5421-linux-cpu-avx512.tar.gz",
+        "size": 19575690
+      },
+      {
+        "digest": "sha256:27a141ced8aa46f881f71254182ece3d66f29210cb4b9a88884654c673a131d8",
+        "name": "ik-llama-b5421-linux-cuda-sm_100.tar.gz",
+        "size": 754214859
+      },
+      {
+        "digest": "sha256:3aac8c54a0efc51ad0c95b92c9fd2ff75b471bc3361293400cfdfdfd2bec86f7",
+        "name": "ik-llama-b5421-linux-cuda-sm_120.tar.gz",
+        "size": 749101317
+      },
+      {
+        "digest": "sha256:e2cfc2bb38384b03d79c73d20eaeedaeba8637980604d1fdb245f0661f2307c9",
+        "name": "ik-llama-b5421-linux-cuda-sm_121.tar.gz",
+        "size": 749124144
+      },
+      {
+        "digest": "sha256:b3c54c35ca544128b4f5a67c7aa961528f02107edb7e20bb8d7bcc70ae4a575d",
+        "name": "ik-llama-b5421-linux-cuda-sm_75.tar.gz",
+        "size": 725609172
+      },
+      {
+        "digest": "sha256:4797bd766625547f4ee9913b0b7c0c46cb00063deaec60eb2072fea2479f1ce3",
+        "name": "ik-llama-b5421-linux-cuda-sm_80.tar.gz",
+        "size": 718371926
+      },
+      {
+        "digest": "sha256:4e1aebf13bbe62cf898e5e5742ab0ad780d32bcdfcb8576c2b9cf9831f2d5cb6",
+        "name": "ik-llama-b5421-linux-cuda-sm_86.tar.gz",
+        "size": 704304323
+      },
+      {
+        "digest": "sha256:494dfb155d7851706ee4b31745f218ccf76bcc568a5b194bb3b10ac88a0dd63c",
+        "name": "ik-llama-b5421-linux-cuda-sm_89.tar.gz",
+        "size": 703851768
+      },
+      {
+        "digest": "sha256:799273ae1980a76c4b6ab5fc99557a338ae7eb21199c56d48899d2032cf2bc79",
+        "name": "ik-llama-b5421-linux-cuda-sm_90.tar.gz",
+        "size": 717221190
+      },
+      {
+        "digest": "sha256:6f3dc1368ed62ef62755420ca8b2feea67889ec3aec3754715afd2fd5807f607",
+        "name": "SHA256SUMS",
+        "size": 1051
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ik_llama.cpp-b5421",
+    "prerelease": false,
+    "published_at": "2026-12-12T21:28:18Z",
+    "tag_name": "ik_llama.cpp-b5421"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:abd0928a45879b9fe736cda7aadd94759972980cbdb1efac039921027ec49da7",
         "name": "sd-master-1236-da52b0f-linux-cpu-x86_64.tar.gz",
         "size": 28839997
