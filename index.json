@@ -2,6 +2,60 @@
   {
     "assets": [
       {
+        "digest": "sha256:4e64ca609fb414cec0bd578914d3625c758eec4a08b421473c9df204ed0215b0",
+        "name": "SHA256SUMS",
+        "size": 928
+      },
+      {
+        "digest": "sha256:3a10b3950841a2cee7ac68306800225d0998bb2e80418929f0db58f047f2b3fa",
+        "name": "strata-control-0.1.82-linux-x86_64.tar.gz",
+        "size": 96800748
+      },
+      {
+        "digest": "sha256:d7281ecc6abe1bc9848e3e70ce24a363dd494f2381f9d880dbc40779cab9c7a6",
+        "name": "strata-engine-0.1.81-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 854008125
+      },
+      {
+        "digest": "sha256:c1089cb0d2a724dd8a3dbcb30b6873efdf6e6c6b758c59ce7e3cd8863886434c",
+        "name": "strata-engine-0.1.81-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 637455636
+      },
+      {
+        "digest": "sha256:d1a0fd264febb8038d82de2ac1f3c5c01f05954a806fe04fd127ffd07026659f",
+        "name": "strata-engine-0.1.81-linux-x86_64-hip-halo.tar.gz",
+        "size": 295630697
+      },
+      {
+        "digest": "sha256:b27866486c81dd0deeabd520cd52b3c7b2829c5a8749edc60a271561ba167797",
+        "name": "strata-engine-0.1.81-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 210214792
+      },
+      {
+        "digest": "sha256:74cb38584469ed7bf3a715a6940c344a95e4374f92e8b28d4c1d377c0020376d",
+        "name": "strata-engine-0.1.81-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 314521278
+      },
+      {
+        "digest": "sha256:222e93defa6098fb824338858e0c550e74e2ba82eedbbc05074c433629bdaebb",
+        "name": "strata-engine-0.1.81-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 672793221
+      },
+      {
+        "digest": "sha256:bcd088e2119584efa5df7ec1fe0b9c058e3617b12dd0cdd0d33c9fd6b457c77a",
+        "name": "strata-engine-0.1.81-linux-x86_64-sycl.tar.gz",
+        "size": 193861641
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/strata-v0.2.32",
+    "prerelease": false,
+    "published_at": "2026-12-16T01:45:23Z",
+    "tag_name": "strata-v0.2.32"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:67ef18de98c8beb24753faa7fb3c1fc85b5023fff1d624ed745f7135c2855560",
         "name": "llama-b13358-bin-ubuntu-vulkan-x64.tar.gz",
         "size": 28896804
