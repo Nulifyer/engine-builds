@@ -2,20 +2,34 @@
   {
     "assets": [
       {
-        "digest": "sha256:fec233116cc1e6bffcd3de520accd5fb09a29bdba86ce06ed779d0b6c2df30e1",
-        "name": "strata-engine-0.1.83-linux-x86_64-cuda-cuda12.tar.gz",
-        "size": 854169762
+        "digest": "sha256:952d1fa1f1a7eb8ef34ceae7656b8ccd0a10f1e2fa2c8865b7574113c304d0df",
+        "name": "SHA256SUMS",
+        "size": 336
       },
       {
-        "digest": "sha256:fff3f2e160cd050d1b4751e00e3ca3bfc80097a1198f5d789291068e99612dbd",
-        "name": "strata-engine-0.1.83-linux-x86_64-hip-halo.tar.gz",
-        "size": 295630432
+        "digest": "sha256:66396aef148ccf972b12393e4eae86cd5eb3f042442e0e9ea115a65b58b45c3f",
+        "name": "thenoise-0.20.1-rocm10.3.0-gfx1150-x64.tar.gz",
+        "size": 1714171481
       },
       {
-        "digest": "sha256:332dbde31aa521422351eeb2a8eda3c977c063928b5bb4d52c7cf8d0226aedc0",
-        "name": "strata-engine-0.1.83-linux-x86_64-cuda-cuda13.tar.gz",
-        "size": 637608286
+        "digest": "sha256:896f5b526e64e392de12b92c259a1040be50be8a90cc810b66bb3ea097c249f2",
+        "name": "thenoise-0.20.1-rocm10.3.0-gfx1151-x64.tar.gz",
+        "size": 1736862048
       },
+      {
+        "digest": "sha256:e9914119c893b1983bf2006c872ef9477aa7e25d6cd9ca6582e6fe164e641a7c",
+        "name": "thenoise-0.20.1-rocm10.3.0-gfx1152-x64.tar.gz",
+        "size": 1711944335
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/thenoise-thenoise-0.20.1-rocm10.3.0",
+    "prerelease": false,
+    "published_at": "2026-12-16T16:05:52Z",
+    "tag_name": "thenoise-thenoise-0.20.1-rocm10.3.0"
+  },
+  {
+    "assets": [
       {
         "digest": "sha256:67b7c88717e21d77a7cfa79bfda470cc2555c0081b0ff6a8b5d2bec9b2bc5ad5",
         "name": "SHA256SUMS",
@@ -25,6 +39,21 @@
         "digest": "sha256:128fef84f3cf8ea335133f93b7aaf44882514ae5e1cd0e4db8dc14459ba8c2dd",
         "name": "strata-control-0.1.83-linux-x86_64.tar.gz",
         "size": 96812207
+      },
+      {
+        "digest": "sha256:fec233116cc1e6bffcd3de520accd5fb09a29bdba86ce06ed779d0b6c2df30e1",
+        "name": "strata-engine-0.1.83-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 854169762
+      },
+      {
+        "digest": "sha256:332dbde31aa521422351eeb2a8eda3c977c063928b5bb4d52c7cf8d0226aedc0",
+        "name": "strata-engine-0.1.83-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 637608286
+      },
+      {
+        "digest": "sha256:fff3f2e160cd050d1b4751e00e3ca3bfc80097a1198f5d789291068e99612dbd",
+        "name": "strata-engine-0.1.83-linux-x86_64-hip-halo.tar.gz",
+        "size": 295630432
       },
       {
         "digest": "sha256:e7ff8f72d23b6e4a8b231211bd7197448e756c4d81636dedde36b4a4f1c4c269",
@@ -56,19 +85,14 @@
   {
     "assets": [
       {
+        "digest": "sha256:bcba5e41ecb0abdaa371af22cfcef9bc30cde66779d6b96298da75ea31d4dd2b",
+        "name": "ik-llama-b5444-linux-cpu-avx2.tar.gz",
+        "size": 18720539
+      },
+      {
         "digest": "sha256:9286df0fe6b313a3a4410f2bf052359a5009a0a0efb8d09afa90882a674811bf",
         "name": "ik-llama-b5444-linux-cpu-avx512.tar.gz",
         "size": 19625634
-      },
-      {
-        "digest": "sha256:5aa505624fe2e9c8530ca3ceca5e0b9ccdc377767ceb077999d8fbf7fd1fa327",
-        "name": "ik-llama-b5444-linux-cuda-sm_120.tar.gz",
-        "size": 750923863
-      },
-      {
-        "digest": "sha256:b5c409930f9b3a1ea8b2cbe28f0b321270e407de0577f2d4fc916f9a697f32c8",
-        "name": "SHA256SUMS",
-        "size": 1051
       },
       {
         "digest": "sha256:d48109b9a26383650d6f292ff35f2067c2db6d99d6be78444853ae8f1ecf87ad",
@@ -76,9 +100,9 @@
         "size": 756131075
       },
       {
-        "digest": "sha256:bcba5e41ecb0abdaa371af22cfcef9bc30cde66779d6b96298da75ea31d4dd2b",
-        "name": "ik-llama-b5444-linux-cpu-avx2.tar.gz",
-        "size": 18720539
+        "digest": "sha256:5aa505624fe2e9c8530ca3ceca5e0b9ccdc377767ceb077999d8fbf7fd1fa327",
+        "name": "ik-llama-b5444-linux-cuda-sm_120.tar.gz",
+        "size": 750923863
       },
       {
         "digest": "sha256:87e600a1b64dedc41581506db082e3faf4ad5542c4c09f56d31ee75d06d660aa",
@@ -109,6 +133,11 @@
         "digest": "sha256:61f2c3f3bc783d8f4b0323536e24f2106e8062d1d0ed341a792339e0dfbee845",
         "name": "ik-llama-b5444-linux-cuda-sm_90.tar.gz",
         "size": 718935276
+      },
+      {
+        "digest": "sha256:b5c409930f9b3a1ea8b2cbe28f0b321270e407de0577f2d4fc916f9a697f32c8",
+        "name": "SHA256SUMS",
+        "size": 1051
       }
     ],
     "draft": false,
@@ -125,24 +154,19 @@
         "size": 28869046
       },
       {
-        "digest": "sha256:fc1e85bb4e2275501f13e6b4e4631c16c9c7054a56152f7b92c0f3c501e09588",
-        "name": "sd-master-1248-c48ce01-linux-cuda-sm_121.tar.gz",
-        "size": 458774421
-      },
-      {
         "digest": "sha256:58de100cc8021eaea2423dcdbb6f84fa39d3e85a6411b356d1b49cf2d44160c7",
         "name": "sd-master-1248-c48ce01-linux-cuda-sm_100.tar.gz",
         "size": 459171410
       },
       {
-        "digest": "sha256:4028d64a02b4d3dbc83552c6e6d980179e38c96e36399c80659e4cb8b92728be",
-        "name": "SHA256SUMS",
-        "size": 1939
-      },
-      {
         "digest": "sha256:c7a9a7e6be6a869a42c160f0a1b9a3a1db1ea204bccc9678387b8503e39eb80b",
         "name": "sd-master-1248-c48ce01-linux-cuda-sm_120.tar.gz",
         "size": 458811239
+      },
+      {
+        "digest": "sha256:fc1e85bb4e2275501f13e6b4e4631c16c9c7054a56152f7b92c0f3c501e09588",
+        "name": "sd-master-1248-c48ce01-linux-cuda-sm_121.tar.gz",
+        "size": 458774421
       },
       {
         "digest": "sha256:89f12d646a9a30227f1b082d753c535af86d4fa382b078ccf58ddab801318888",
@@ -208,6 +232,11 @@
         "digest": "sha256:a4232b40282e5d688d79e64d9e6318cbd226e1aaea22efed258dda464d96cbb7",
         "name": "sd-master-1248-c48ce01-linux-vulkan-x86_64.tar.gz",
         "size": 39485594
+      },
+      {
+        "digest": "sha256:4028d64a02b4d3dbc83552c6e6d980179e38c96e36399c80659e4cb8b92728be",
+        "name": "SHA256SUMS",
+        "size": 1939
       }
     ],
     "draft": false,
@@ -219,14 +248,14 @@
   {
     "assets": [
       {
+        "digest": "sha256:4e64ca609fb414cec0bd578914d3625c758eec4a08b421473c9df204ed0215b0",
+        "name": "SHA256SUMS",
+        "size": 928
+      },
+      {
         "digest": "sha256:3a10b3950841a2cee7ac68306800225d0998bb2e80418929f0db58f047f2b3fa",
         "name": "strata-control-0.1.82-linux-x86_64.tar.gz",
         "size": 96800748
-      },
-      {
-        "digest": "sha256:c1089cb0d2a724dd8a3dbcb30b6873efdf6e6c6b758c59ce7e3cd8863886434c",
-        "name": "strata-engine-0.1.81-linux-x86_64-cuda-cuda13.tar.gz",
-        "size": 637455636
       },
       {
         "digest": "sha256:d7281ecc6abe1bc9848e3e70ce24a363dd494f2381f9d880dbc40779cab9c7a6",
@@ -234,9 +263,9 @@
         "size": 854008125
       },
       {
-        "digest": "sha256:4e64ca609fb414cec0bd578914d3625c758eec4a08b421473c9df204ed0215b0",
-        "name": "SHA256SUMS",
-        "size": 928
+        "digest": "sha256:c1089cb0d2a724dd8a3dbcb30b6873efdf6e6c6b758c59ce7e3cd8863886434c",
+        "name": "strata-engine-0.1.81-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 637455636
       },
       {
         "digest": "sha256:d1a0fd264febb8038d82de2ac1f3c5c01f05954a806fe04fd127ffd07026659f",
@@ -273,29 +302,24 @@
   {
     "assets": [
       {
-        "digest": "sha256:ac97406113e0873a4d74eca2281ec3915c3055c3de03502e292db72653173821",
-        "name": "llama-b13358-bin-ubuntu-x64.tar.gz",
-        "size": 24399188
-      },
-      {
-        "digest": "sha256:46b146a5ae7ad3715858d9d30e521578300d4a87e010a55695d83c4b9983bab6",
-        "name": "SHA256SUMS",
-        "size": 1769
-      },
-      {
-        "digest": "sha256:43abb92e348fa2b8b494a23c4922beb9ba796c9c86cdfddb0b6b1f79597e6a6e",
-        "name": "llama-b13358-linux-cuda-sm_120.tar.gz",
-        "size": 449450655
-      },
-      {
         "digest": "sha256:67ef18de98c8beb24753faa7fb3c1fc85b5023fff1d624ed745f7135c2855560",
         "name": "llama-b13358-bin-ubuntu-vulkan-x64.tar.gz",
         "size": 28896804
       },
       {
+        "digest": "sha256:ac97406113e0873a4d74eca2281ec3915c3055c3de03502e292db72653173821",
+        "name": "llama-b13358-bin-ubuntu-x64.tar.gz",
+        "size": 24399188
+      },
+      {
         "digest": "sha256:b7a3c0afabde28c3d3b482dad27a2013d35dd2374a371d3cc5521b4cdd995745",
         "name": "llama-b13358-linux-cuda-sm_100.tar.gz",
         "size": 449493827
+      },
+      {
+        "digest": "sha256:43abb92e348fa2b8b494a23c4922beb9ba796c9c86cdfddb0b6b1f79597e6a6e",
+        "name": "llama-b13358-linux-cuda-sm_120.tar.gz",
+        "size": 449450655
       },
       {
         "digest": "sha256:0c572a3331cf90df0f25c99b09ba22770e103a22add19cb855b130b2038234e3",
@@ -323,14 +347,14 @@
         "size": 445865982
       },
       {
-        "digest": "sha256:6c38ebd56e64c54cf4cc057421698d9887134b0473a00dc9487bbdc0751eed0c",
-        "name": "llama-b13358-linux-rocm-gfx103X.tar.gz",
-        "size": 360703829
-      },
-      {
         "digest": "sha256:6b82e1b9f2ec836d18310dc955df8c2b274bad0a7d8676ed46bc5d2c1832bfba",
         "name": "llama-b13358-linux-cuda-sm_90.tar.gz",
         "size": 447607309
+      },
+      {
+        "digest": "sha256:6c38ebd56e64c54cf4cc057421698d9887134b0473a00dc9487bbdc0751eed0c",
+        "name": "llama-b13358-linux-rocm-gfx103X.tar.gz",
+        "size": 360703829
       },
       {
         "digest": "sha256:a62346ea5e01821432bc955fea5aa7480e41b585513d7208720ee5d5fa622927",
@@ -361,6 +385,11 @@
         "digest": "sha256:afdb6f261e41d448276cc092fd3b091bdcdc7659cbd74c0e397cc346975e61cc",
         "name": "llama-b13358-linux-rocm-gfx90a.tar.gz",
         "size": 300779976
+      },
+      {
+        "digest": "sha256:46b146a5ae7ad3715858d9d30e521578300d4a87e010a55695d83c4b9983bab6",
+        "name": "SHA256SUMS",
+        "size": 1769
       }
     ],
     "draft": false,
@@ -372,19 +401,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:d53797de843081f4b8177158ec240be1b1dd7c1f10b697491992d7c62060c899",
-        "name": "sd-master-1247-bb5af6a-linux-cuda-sm_121.tar.gz",
-        "size": 458774551
-      },
-      {
         "digest": "sha256:0f30fa9e2226b8eaf6bf937f65b22dc08f06d8a9a33c59969817f83d8f232a8c",
         "name": "sd-master-1247-bb5af6a-linux-cpu-x86_64.tar.gz",
         "size": 28865952
       },
       {
-        "digest": "sha256:67b9587e0be1523c982793241e5f17450a0eda82eb51e657ad620ca746d06de8",
-        "name": "SHA256SUMS",
-        "size": 1939
+        "digest": "sha256:da5323401202660a0972e35b9e62771abaab359e1bed0dfd32771b7015e8237a",
+        "name": "sd-master-1247-bb5af6a-linux-cuda-sm_100.tar.gz",
+        "size": 459168283
       },
       {
         "digest": "sha256:73fe65ab713cc9d1dd8d5b4ef8a65fee2d4fd77421c16848ae3641540178b588",
@@ -392,9 +416,9 @@
         "size": 458813100
       },
       {
-        "digest": "sha256:da5323401202660a0972e35b9e62771abaab359e1bed0dfd32771b7015e8237a",
-        "name": "sd-master-1247-bb5af6a-linux-cuda-sm_100.tar.gz",
-        "size": 459168283
+        "digest": "sha256:d53797de843081f4b8177158ec240be1b1dd7c1f10b697491992d7c62060c899",
+        "name": "sd-master-1247-bb5af6a-linux-cuda-sm_121.tar.gz",
+        "size": 458774551
       },
       {
         "digest": "sha256:1393e4a441fb20aceaee4a90e4e5a2a0e1e3361bfb1ce28d0f26ee1e49cb738a",
@@ -460,6 +484,11 @@
         "digest": "sha256:be52821abb45939ad24dcb33954559372e3f2fba4bf09b1a57920bfbd69fbcc3",
         "name": "sd-master-1247-bb5af6a-linux-vulkan-x86_64.tar.gz",
         "size": 39486091
+      },
+      {
+        "digest": "sha256:67b9587e0be1523c982793241e5f17450a0eda82eb51e657ad620ca746d06de8",
+        "name": "SHA256SUMS",
+        "size": 1939
       }
     ],
     "draft": false,
@@ -471,6 +500,16 @@
   {
     "assets": [
       {
+        "digest": "sha256:462d6a7b0f6ab7010267c3f3add159e962ab1adaec7115f060531711b0018c41",
+        "name": "ik-llama-b5435-linux-cpu-avx2.tar.gz",
+        "size": 18712790
+      },
+      {
+        "digest": "sha256:1e238cb56cd8793e87a2e9c6fe1b7f29132e6bb8a7538dac587c4764eaffe495",
+        "name": "ik-llama-b5435-linux-cpu-avx512.tar.gz",
+        "size": 19621027
+      },
+      {
         "digest": "sha256:49012efacef1a4b9d08507e953aeaaa5c7be4faa75e9dcd474792cf43b18ef94",
         "name": "ik-llama-b5435-linux-cuda-sm_100.tar.gz",
         "size": 756066054
@@ -479,21 +518,6 @@
         "digest": "sha256:be2f8aa9cee0aa16fd56d75f9ccda07501bd8c26c0ad4484f2a679cf90d561e4",
         "name": "ik-llama-b5435-linux-cuda-sm_120.tar.gz",
         "size": 750904283
-      },
-      {
-        "digest": "sha256:6498fb446eebcf4dea0bda9319e4b31d04a498f7a1ce5e22c42abb2fe77c726a",
-        "name": "SHA256SUMS",
-        "size": 1051
-      },
-      {
-        "digest": "sha256:1e238cb56cd8793e87a2e9c6fe1b7f29132e6bb8a7538dac587c4764eaffe495",
-        "name": "ik-llama-b5435-linux-cpu-avx512.tar.gz",
-        "size": 19621027
-      },
-      {
-        "digest": "sha256:462d6a7b0f6ab7010267c3f3add159e962ab1adaec7115f060531711b0018c41",
-        "name": "ik-llama-b5435-linux-cpu-avx2.tar.gz",
-        "size": 18712790
       },
       {
         "digest": "sha256:4c6682539ab4af7aae9cd4cd4651ece170264a4d9caec2d01d3696b388dd548c",
@@ -524,6 +548,11 @@
         "digest": "sha256:75b4d9e167229b077a7ac4983638bc26c4f7656b17a7dc64632f163e03fe4874",
         "name": "ik-llama-b5435-linux-cuda-sm_90.tar.gz",
         "size": 718875027
+      },
+      {
+        "digest": "sha256:6498fb446eebcf4dea0bda9319e4b31d04a498f7a1ce5e22c42abb2fe77c726a",
+        "name": "SHA256SUMS",
+        "size": 1051
       }
     ],
     "draft": false,
@@ -535,9 +564,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
-        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
-        "size": 822941039
+        "digest": "sha256:07cdf98b243e76ff1be71ac94d1388b31d129cc14931a9b13a63b3e81f1cccdc",
+        "name": "SHA256SUMS",
+        "size": 928
       },
       {
         "digest": "sha256:e160ee6ae39d7129d6b1133fb38b2d298b609969a62ba7cd41ef3f4b9dfe4cf9",
@@ -545,19 +574,19 @@
         "size": 96744110
       },
       {
-        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
-        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
-        "size": 271278018
-      },
-      {
-        "digest": "sha256:07cdf98b243e76ff1be71ac94d1388b31d129cc14931a9b13a63b3e81f1cccdc",
-        "name": "SHA256SUMS",
-        "size": 928
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
       },
       {
         "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
         "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
         "size": 612551028
+      },
+      {
+        "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
+        "name": "strata-engine-0.1.73-linux-x86_64-hip-halo.tar.gz",
+        "size": 271278018
       },
       {
         "digest": "sha256:c1f8a2871c185d1dec88277ce48fff89ec87e4d2e2157b3b2a9acf93a73d679e",
@@ -589,14 +618,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:b152e7985d67ccb2cd51a62cfe7289655d98ba978b9e16cd064ab7b40d43f73c",
-        "name": "llama-b13269-linux-cuda-sm_100.tar.gz",
-        "size": 453379368
-      },
-      {
-        "digest": "sha256:ac9ae882007132901856c545648725b8e3f2569d5b8fcd44bc9aff138d70b770",
-        "name": "SHA256SUMS",
-        "size": 1769
+        "digest": "sha256:465c994ed7210f3ed7ab4d79e7469e60dca1adb2bb48bbdb3cc7605629699ebc",
+        "name": "llama-b13269-bin-ubuntu-vulkan-x64.tar.gz",
+        "size": 28712795
       },
       {
         "digest": "sha256:b959b714177c61bd86e0bb227c930513e592ca2d27b84b35dbc81bf879e02bd4",
@@ -604,9 +628,9 @@
         "size": 24235618
       },
       {
-        "digest": "sha256:465c994ed7210f3ed7ab4d79e7469e60dca1adb2bb48bbdb3cc7605629699ebc",
-        "name": "llama-b13269-bin-ubuntu-vulkan-x64.tar.gz",
-        "size": 28712795
+        "digest": "sha256:b152e7985d67ccb2cd51a62cfe7289655d98ba978b9e16cd064ab7b40d43f73c",
+        "name": "llama-b13269-linux-cuda-sm_100.tar.gz",
+        "size": 453379368
       },
       {
         "digest": "sha256:1ac2b6cf37d510da5d1ea63ca05dbeb46cf30bb7b273bd0002d2625ba4a5970f",
@@ -677,6 +701,11 @@
         "digest": "sha256:046061be9326cc7b4f9e3fbd1ac7e9980dc0afe24b5a922941535fa7c0f89e9a",
         "name": "llama-b13269-linux-rocm-gfx90a.tar.gz",
         "size": 299550108
+      },
+      {
+        "digest": "sha256:ac9ae882007132901856c545648725b8e3f2569d5b8fcd44bc9aff138d70b770",
+        "name": "SHA256SUMS",
+        "size": 1769
       }
     ],
     "draft": false,
@@ -693,11 +722,6 @@
         "size": 18687995
       },
       {
-        "digest": "sha256:dbc948a1d9134bc629e6258d4132b594768aa36ed48e0cdf60a5572e1b20a1ef",
-        "name": "ik-llama-b5427-linux-cuda-sm_120.tar.gz",
-        "size": 749014489
-      },
-      {
         "digest": "sha256:2ac993235723558e3b0a98956812ed3a90d7f199d6144a93d8facdcaa82ca5ad",
         "name": "ik-llama-b5427-linux-cpu-avx512.tar.gz",
         "size": 19597497
@@ -708,9 +732,9 @@
         "size": 754179480
       },
       {
-        "digest": "sha256:5abd5c570f95610f6c6e2a0e6c85f14a38964aac06de318e77d4e3a285b17afd",
-        "name": "SHA256SUMS",
-        "size": 1051
+        "digest": "sha256:dbc948a1d9134bc629e6258d4132b594768aa36ed48e0cdf60a5572e1b20a1ef",
+        "name": "ik-llama-b5427-linux-cuda-sm_120.tar.gz",
+        "size": 749014489
       },
       {
         "digest": "sha256:e18db782e2b89f04a4b54ca94cf25f902d823378a659d790f3428fcdbe7ca087",
@@ -741,6 +765,11 @@
         "digest": "sha256:1479892e736849f0bbf94637f3fa8ba12770588f5c8c75263bf645dd4b4ee4ca",
         "name": "ik-llama-b5427-linux-cuda-sm_90.tar.gz",
         "size": 717346651
+      },
+      {
+        "digest": "sha256:5abd5c570f95610f6c6e2a0e6c85f14a38964aac06de318e77d4e3a285b17afd",
+        "name": "SHA256SUMS",
+        "size": 1051
       }
     ],
     "draft": false,
@@ -752,9 +781,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:2ec64dfa288f957cf4c30b4ff2a6cb76bfee3301ca172a1baccd4fda4e459053",
-        "name": "SHA256SUMS",
-        "size": 1939
+        "digest": "sha256:8da74685b99598969d26e231109ecc2c58eb5910b7f78627e300da8cb8224f2c",
+        "name": "sd-master-1239-786ac39-linux-cpu-x86_64.tar.gz",
+        "size": 28842802
       },
       {
         "digest": "sha256:438d2f338b129bf012306448f895d5cd2bf0e35372043c1b1d0ece901c0d608e",
@@ -765,11 +794,6 @@
         "digest": "sha256:6a8f1e632ec40595360a9e5fd07166cc0c44ac9c1dee362eb22b455626174a18",
         "name": "sd-master-1239-786ac39-linux-cuda-sm_120.tar.gz",
         "size": 458781730
-      },
-      {
-        "digest": "sha256:8da74685b99598969d26e231109ecc2c58eb5910b7f78627e300da8cb8224f2c",
-        "name": "sd-master-1239-786ac39-linux-cpu-x86_64.tar.gz",
-        "size": 28842802
       },
       {
         "digest": "sha256:b2708c24f40a4a97bfc8f703e08ae0b0f456d0f01a2ef2273d952773ee4c7c58",
@@ -840,6 +864,11 @@
         "digest": "sha256:8a28dd83005b0265d6740fa68b57ae0ac42ec9be60fa84a5b8973557fe561615",
         "name": "sd-master-1239-786ac39-linux-vulkan-x86_64.tar.gz",
         "size": 39460627
+      },
+      {
+        "digest": "sha256:2ec64dfa288f957cf4c30b4ff2a6cb76bfee3301ca172a1baccd4fda4e459053",
+        "name": "SHA256SUMS",
+        "size": 1939
       }
     ],
     "draft": false,
@@ -851,11 +880,6 @@
   {
     "assets": [
       {
-        "digest": "sha256:27a141ced8aa46f881f71254182ece3d66f29210cb4b9a88884654c673a131d8",
-        "name": "ik-llama-b5421-linux-cuda-sm_100.tar.gz",
-        "size": 754214859
-      },
-      {
         "digest": "sha256:5bcdb1e6926fceef2f6fd6f8d99ada8cf78a634f3597af93d251778a47a17f85",
         "name": "ik-llama-b5421-linux-cpu-avx2.tar.gz",
         "size": 18667715
@@ -866,14 +890,14 @@
         "size": 19575690
       },
       {
+        "digest": "sha256:27a141ced8aa46f881f71254182ece3d66f29210cb4b9a88884654c673a131d8",
+        "name": "ik-llama-b5421-linux-cuda-sm_100.tar.gz",
+        "size": 754214859
+      },
+      {
         "digest": "sha256:3aac8c54a0efc51ad0c95b92c9fd2ff75b471bc3361293400cfdfdfd2bec86f7",
         "name": "ik-llama-b5421-linux-cuda-sm_120.tar.gz",
         "size": 749101317
-      },
-      {
-        "digest": "sha256:6f3dc1368ed62ef62755420ca8b2feea67889ec3aec3754715afd2fd5807f607",
-        "name": "SHA256SUMS",
-        "size": 1051
       },
       {
         "digest": "sha256:e2cfc2bb38384b03d79c73d20eaeedaeba8637980604d1fdb245f0661f2307c9",
@@ -904,6 +928,11 @@
         "digest": "sha256:799273ae1980a76c4b6ab5fc99557a338ae7eb21199c56d48899d2032cf2bc79",
         "name": "ik-llama-b5421-linux-cuda-sm_90.tar.gz",
         "size": 717221190
+      },
+      {
+        "digest": "sha256:6f3dc1368ed62ef62755420ca8b2feea67889ec3aec3754715afd2fd5807f607",
+        "name": "SHA256SUMS",
+        "size": 1051
       }
     ],
     "draft": false,
@@ -914,16 +943,6 @@
   },
   {
     "assets": [
-      {
-        "digest": "sha256:38d0b277e1441b7bfc85fcb2111d5d88b1975e9114d9ef545947fecd72bc33ef",
-        "name": "sd-master-1236-da52b0f-linux-cuda-sm_121.tar.gz",
-        "size": 458741583
-      },
-      {
-        "digest": "sha256:ebd7d1b047a55546fae8ffc3bafb6d51dd80c9afee9a612534331258641be14e",
-        "name": "SHA256SUMS",
-        "size": 1939
-      },
       {
         "digest": "sha256:abd0928a45879b9fe736cda7aadd94759972980cbdb1efac039921027ec49da7",
         "name": "sd-master-1236-da52b0f-linux-cpu-x86_64.tar.gz",
@@ -938,6 +957,11 @@
         "digest": "sha256:536147f34c07ea1216fa9e608d459a374e530ae24dbe15ad3c9c309d1387dd81",
         "name": "sd-master-1236-da52b0f-linux-cuda-sm_120.tar.gz",
         "size": 458783525
+      },
+      {
+        "digest": "sha256:38d0b277e1441b7bfc85fcb2111d5d88b1975e9114d9ef545947fecd72bc33ef",
+        "name": "sd-master-1236-da52b0f-linux-cuda-sm_121.tar.gz",
+        "size": 458741583
       },
       {
         "digest": "sha256:01263c3d87e051c1a4f927ecdd11b03a8a3943b4157deaf7ab66c0d75da29b7a",
@@ -1003,6 +1027,11 @@
         "digest": "sha256:17d4d08fc7775cf95842ad62a3b0e6b1e3fca56bfbd4bae8f12a9f2261a52e74",
         "name": "sd-master-1236-da52b0f-linux-vulkan-x86_64.tar.gz",
         "size": 39458370
+      },
+      {
+        "digest": "sha256:ebd7d1b047a55546fae8ffc3bafb6d51dd80c9afee9a612534331258641be14e",
+        "name": "SHA256SUMS",
+        "size": 1939
       }
     ],
     "draft": false,
@@ -1014,9 +1043,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
-        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
-        "size": 612551028
+        "digest": "sha256:6c3a29ebd670b1df3f8d5e3c308bba153c24027fd309f46d6a3ef6978803749e",
+        "name": "SHA256SUMS",
+        "size": 928
       },
       {
         "digest": "sha256:f64712d2f998e2bbc224d7958eeff73ce8992126d00ec9a64d43a5da8b424997",
@@ -1024,14 +1053,14 @@
         "size": 96727700
       },
       {
-        "digest": "sha256:6c3a29ebd670b1df3f8d5e3c308bba153c24027fd309f46d6a3ef6978803749e",
-        "name": "SHA256SUMS",
-        "size": 928
-      },
-      {
         "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
         "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
         "size": 822941039
+      },
+      {
+        "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
+        "size": 612551028
       },
       {
         "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
@@ -1068,9 +1097,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:307868289476ba17fdff54ae28ceec0b0e07addda3ede49f308a20d3b66a5d3b",
-        "name": "SHA256SUMS",
-        "size": 198
+        "digest": "sha256:84fb349604eef0eb73f6eebad7ae168cf109f8e14b1dfb4fa44bd6fdd012b1d9",
+        "name": "fastflowlm_1.0.16_linux.tar.gz",
+        "size": 63685268
       },
       {
         "digest": "sha256:17061033c2173a9132e0e0c1a5660adfd1aca8eacb50a1a6777aa99530cfce42",
@@ -1078,9 +1107,9 @@
         "size": 42325663
       },
       {
-        "digest": "sha256:84fb349604eef0eb73f6eebad7ae168cf109f8e14b1dfb4fa44bd6fdd012b1d9",
-        "name": "fastflowlm_1.0.16_linux.tar.gz",
-        "size": 63685268
+        "digest": "sha256:307868289476ba17fdff54ae28ceec0b0e07addda3ede49f308a20d3b66a5d3b",
+        "name": "SHA256SUMS",
+        "size": 198
       }
     ],
     "draft": false,
@@ -1092,11 +1121,6 @@
   {
     "assets": [
       {
-        "digest": "sha256:667ca47b1cb15a7b723e7dae64d54db972687e313d5dd3bd80d32d867cb5960f",
-        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_120.tar.gz",
-        "size": 458618874
-      },
-      {
         "digest": "sha256:44de3783d032a43d76476ebd37d1669886bc3f2223b9d3768a32025686f235a9",
         "name": "sd-master-1226-8dfbec8-linux-cpu-x86_64.tar.gz",
         "size": 28820820
@@ -1107,14 +1131,14 @@
         "size": 458976959
       },
       {
+        "digest": "sha256:667ca47b1cb15a7b723e7dae64d54db972687e313d5dd3bd80d32d867cb5960f",
+        "name": "sd-master-1226-8dfbec8-linux-cuda-sm_120.tar.gz",
+        "size": 458618874
+      },
+      {
         "digest": "sha256:dffb19eb27203ba0db8dc635b4d6ac3c027a72f7b7a2ebb7a13f4262b774624d",
         "name": "sd-master-1226-8dfbec8-linux-cuda-sm_121.tar.gz",
         "size": 458577594
-      },
-      {
-        "digest": "sha256:1f6f07e27f2d7601665455057e3693cdab308f7080d4096497fad134a06ddebb",
-        "name": "SHA256SUMS",
-        "size": 1939
       },
       {
         "digest": "sha256:9d2d282a2d2d6c704727f26f4ab243ee76f84dd7482cb701360b1bce6382e5f5",
@@ -1180,6 +1204,11 @@
         "digest": "sha256:7bd39166db7fe69abe6dc9e8471fa156f0f36723d92e69e0a2a7f2a9a406b749",
         "name": "sd-master-1226-8dfbec8-linux-vulkan-x86_64.tar.gz",
         "size": 39437379
+      },
+      {
+        "digest": "sha256:1f6f07e27f2d7601665455057e3693cdab308f7080d4096497fad134a06ddebb",
+        "name": "SHA256SUMS",
+        "size": 1939
       }
     ],
     "draft": false,
@@ -1191,9 +1220,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:bceaf63ef377d9969b59e87fe08f206221e05a4e6896688bb43a8661697677e0",
-        "name": "ik-llama-b5413-linux-cuda-sm_120.tar.gz",
-        "size": 749083024
+        "digest": "sha256:40d8cf0cec62ade947131f2a90c7ea28947f23cedf9733125e0b08de7ed7d20a",
+        "name": "ik-llama-b5413-linux-cpu-avx2.tar.gz",
+        "size": 18650923
       },
       {
         "digest": "sha256:5cf740289e9d0eec9eb32c7cfc538ac4dfc6773d000800822b1028ddbbe19631",
@@ -1206,14 +1235,9 @@
         "size": 754166846
       },
       {
-        "digest": "sha256:170da250972dc279d66d7bc33de47e55e61e561060d2b4b8cae910323144e853",
-        "name": "SHA256SUMS",
-        "size": 1051
-      },
-      {
-        "digest": "sha256:40d8cf0cec62ade947131f2a90c7ea28947f23cedf9733125e0b08de7ed7d20a",
-        "name": "ik-llama-b5413-linux-cpu-avx2.tar.gz",
-        "size": 18650923
+        "digest": "sha256:bceaf63ef377d9969b59e87fe08f206221e05a4e6896688bb43a8661697677e0",
+        "name": "ik-llama-b5413-linux-cuda-sm_120.tar.gz",
+        "size": 749083024
       },
       {
         "digest": "sha256:cd38ffd1161eca9b8a6cc68c0cc3254dadf3f91991a36b35f07ce0477eeb8973",
@@ -1236,14 +1260,19 @@
         "size": 704270488
       },
       {
+        "digest": "sha256:08442e1ecb0bdef1dd892c68bfb2c293e3da1872beca15597756dbc760d6953d",
+        "name": "ik-llama-b5413-linux-cuda-sm_89.tar.gz",
+        "size": 703824228
+      },
+      {
         "digest": "sha256:15c76cda9de91e5002066c513806969009d8430c02f951d7868c9be6a2212f78",
         "name": "ik-llama-b5413-linux-cuda-sm_90.tar.gz",
         "size": 717198360
       },
       {
-        "digest": "sha256:08442e1ecb0bdef1dd892c68bfb2c293e3da1872beca15597756dbc760d6953d",
-        "name": "ik-llama-b5413-linux-cuda-sm_89.tar.gz",
-        "size": 703824228
+        "digest": "sha256:170da250972dc279d66d7bc33de47e55e61e561060d2b4b8cae910323144e853",
+        "name": "SHA256SUMS",
+        "size": 1051
       }
     ],
     "draft": false,
@@ -1260,19 +1289,14 @@
         "size": 36947787
       },
       {
-        "digest": "sha256:d80237bac7f364b5f14a7b7eea113464e5e3efdd2609de7e12f199fe9af4eedf",
-        "name": "llama-b13171-linux-cuda-sm_100.tar.gz",
-        "size": 450808505
-      },
-      {
         "digest": "sha256:9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b",
         "name": "llama-b13171-bin-ubuntu-x64.tar.gz",
         "size": 23947989
       },
       {
-        "digest": "sha256:685b4052595c9a1c78b39c11593a3e9ad796d1bb900fd9d2c01b20e504271f9e",
-        "name": "SHA256SUMS",
-        "size": 1769
+        "digest": "sha256:d80237bac7f364b5f14a7b7eea113464e5e3efdd2609de7e12f199fe9af4eedf",
+        "name": "llama-b13171-linux-cuda-sm_100.tar.gz",
+        "size": 450808505
       },
       {
         "digest": "sha256:55ac5dde92935a12d3285177b417f81fbc5e1464f28234c3dd92ba3cd2e993f3",
@@ -1343,6 +1367,11 @@
         "digest": "sha256:5f69565421d37cd68be90129585c4b8655dd0a0b96b0f1e3d29881a8097c4d62",
         "name": "llama-b13171-linux-rocm-gfx90a.tar.gz",
         "size": 295575365
+      },
+      {
+        "digest": "sha256:685b4052595c9a1c78b39c11593a3e9ad796d1bb900fd9d2c01b20e504271f9e",
+        "name": "SHA256SUMS",
+        "size": 1769
       }
     ],
     "draft": false,
@@ -1354,16 +1383,6 @@
   {
     "assets": [
       {
-        "digest": "sha256:3492e7342d2e97723a76296ff23072865b347657caf14e12e3440130df66ed48",
-        "name": "thenoise-0.20.0-rocm10.3.0-gfx1151-x64.tar.gz",
-        "size": 1784044413
-      },
-      {
-        "digest": "sha256:04284e41b93f58646675ed4a42c509d35f92e74599c899661bd06529e9869eb5",
-        "name": "thenoise-0.20.0-rocm10.3.0-gfx1152-x64.tar.gz",
-        "size": 1759127119
-      },
-      {
         "digest": "sha256:2a16a99a32870061ad3fe036287d7ef195725f0697ebe042e3270a1c8d5d967c",
         "name": "SHA256SUMS",
         "size": 336
@@ -1372,6 +1391,16 @@
         "digest": "sha256:75bd0a39f3146829963ef63eaf678b62b42a2c5356ef01d0782f47abc304ec0e",
         "name": "thenoise-0.20.0-rocm10.3.0-gfx1150-x64.tar.gz",
         "size": 1761356558
+      },
+      {
+        "digest": "sha256:3492e7342d2e97723a76296ff23072865b347657caf14e12e3440130df66ed48",
+        "name": "thenoise-0.20.0-rocm10.3.0-gfx1151-x64.tar.gz",
+        "size": 1784044413
+      },
+      {
+        "digest": "sha256:04284e41b93f58646675ed4a42c509d35f92e74599c899661bd06529e9869eb5",
+        "name": "thenoise-0.20.0-rocm10.3.0-gfx1152-x64.tar.gz",
+        "size": 1759127119
       }
     ],
     "draft": false,
@@ -1383,6 +1412,11 @@
   {
     "assets": [
       {
+        "digest": "sha256:e174f46abd298b40513553d096f60f122cf6aaed66cae7dadf02ea512d0804ca",
+        "name": "SHA256SUMS",
+        "size": 1036
+      },
+      {
         "digest": "sha256:211d41214fe31399e2e84acf320ce56c974bf5eb5c000853a5e55165f6c9bc82",
         "name": "strata-control-0.1.77-linux-x86_64.tar.gz",
         "size": 96666553
@@ -1393,19 +1427,14 @@
         "size": 96682154
       },
       {
-        "digest": "sha256:e174f46abd298b40513553d096f60f122cf6aaed66cae7dadf02ea512d0804ca",
-        "name": "SHA256SUMS",
-        "size": 1036
+        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
+        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
+        "size": 822941039
       },
       {
         "digest": "sha256:cb26b74a4e62b0f820e600e3dad0d30d33bb69f8de0f2ad3916f9c882cee41a2",
         "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda13.tar.gz",
         "size": 612551028
-      },
-      {
-        "digest": "sha256:cd273b6d354f6e0cc96fe71fde543b5b18e484b7e407b964c2151d6b76de9676",
-        "name": "strata-engine-0.1.73-linux-x86_64-cuda-cuda12.tar.gz",
-        "size": 822941039
       },
       {
         "digest": "sha256:0f23bf7e320f691dd4f4ddeaebee827f9d7fa456da57318da94502a2ebb18454",
@@ -1471,9 +1500,9 @@
         "size": 1803
       },
       {
-        "digest": "sha256:5a58a2bdf9ac54c7ab4c6125805e02215ed217451e13d6a13b27f74916cc5dfa",
-        "name": "whisper-v1.9.6-linux-cuda-sm_120.tar.gz",
-        "size": 434687419
+        "digest": "sha256:6675032670f7d45de970b62f293f266ff9784d03364379556abaa53416c7b8ee",
+        "name": "whisper-v1.9.6-linux-cpu-x86_64.tar.gz",
+        "size": 8263738
       },
       {
         "digest": "sha256:ad13c7d83e1990665fa48d27f34f8386ef476ab4dfb5f295e5f3477a141dd85a",
@@ -1481,14 +1510,14 @@
         "size": 434856110
       },
       {
+        "digest": "sha256:5a58a2bdf9ac54c7ab4c6125805e02215ed217451e13d6a13b27f74916cc5dfa",
+        "name": "whisper-v1.9.6-linux-cuda-sm_120.tar.gz",
+        "size": 434687419
+      },
+      {
         "digest": "sha256:c3db542e42675573732a3acd7f397d680873112f65e5982efe4cf5b9fe1c1292",
         "name": "whisper-v1.9.6-linux-cuda-sm_121.tar.gz",
         "size": 434670646
-      },
-      {
-        "digest": "sha256:6675032670f7d45de970b62f293f266ff9784d03364379556abaa53416c7b8ee",
-        "name": "whisper-v1.9.6-linux-cpu-x86_64.tar.gz",
-        "size": 8263738
       },
       {
         "digest": "sha256:e7bb302349544f5f4fcb1f0875d8e31bf41b8fdba03c97022af7ade85d7b7cb0",
@@ -1565,14 +1594,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:dcb922ce93b868c405c8e9b607f9ecae7c34bc7bce41221f47e27ea653c17560",
-        "name": "SHA256SUMS",
-        "size": 1769
-      },
-      {
-        "digest": "sha256:3f9680bffee34ee28242397113af271005bcd7a131cf32dc75c0c87846f87ed4",
-        "name": "llama-b13046-linux-cuda-sm_120.tar.gz",
-        "size": 450545794
+        "digest": "sha256:7fc9ba213d93dabd4f5d353f684e01c4f8fb0818978e29a8fd42760ed9bb09c0",
+        "name": "llama-b13046-bin-ubuntu-vulkan-x64.tar.gz",
+        "size": 36596231
       },
       {
         "digest": "sha256:a54bf0b79e28349f5a4e4bbe35b5ac8eb172823583cb96fce0eb9d04e3bbedef",
@@ -1585,9 +1609,9 @@
         "size": 450523043
       },
       {
-        "digest": "sha256:7fc9ba213d93dabd4f5d353f684e01c4f8fb0818978e29a8fd42760ed9bb09c0",
-        "name": "llama-b13046-bin-ubuntu-vulkan-x64.tar.gz",
-        "size": 36596231
+        "digest": "sha256:3f9680bffee34ee28242397113af271005bcd7a131cf32dc75c0c87846f87ed4",
+        "name": "llama-b13046-linux-cuda-sm_120.tar.gz",
+        "size": 450545794
       },
       {
         "digest": "sha256:eb17affa48524608b59c7d9c83d8c6163397f5cf746dcbed1ca17060477a7c52",
@@ -1653,6 +1677,11 @@
         "digest": "sha256:3be57dc671a470e8a1b7ef0c1fd9df4bbbb9720b5264425b1ec9206c067838f6",
         "name": "llama-b13046-linux-rocm-gfx90a.tar.gz",
         "size": 295204322
+      },
+      {
+        "digest": "sha256:dcb922ce93b868c405c8e9b607f9ecae7c34bc7bce41221f47e27ea653c17560",
+        "name": "SHA256SUMS",
+        "size": 1769
       }
     ],
     "draft": false,
@@ -1663,11 +1692,6 @@
   },
   {
     "assets": [
-      {
-        "digest": "sha256:3c296b449ca53e6a37034ee8e789b84c0ff27f0485661557008f6425a44142fe",
-        "name": "SHA256SUMS",
-        "size": 435
-      },
       {
         "digest": "sha256:cce60d122ab72e1068cd0d164e54a21655a0b83f1b9c21befc20124f5a972c10",
         "name": "parakeet-v0.6.1-bin-linux-cpu-x64.tar.gz",
@@ -1687,6 +1711,11 @@
         "digest": "sha256:881fd99d531a4dcfc26119a4969aec61b8390ba84e9d641716411d4c1db2de3a",
         "name": "parakeet-v0.6.1-bin-linux-vulkan-x64.tar.gz",
         "size": 37493205
+      },
+      {
+        "digest": "sha256:3c296b449ca53e6a37034ee8e789b84c0ff27f0485661557008f6425a44142fe",
+        "name": "SHA256SUMS",
+        "size": 435
       }
     ],
     "draft": false,
@@ -1698,29 +1727,24 @@
   {
     "assets": [
       {
-        "digest": "sha256:e3f586d701e641ff3c61fd1efb4059e3bb2bdf7af108976f7a88354b883d7aa6",
-        "name": "mistralrs-cuda130-sm120-x86_64-unknown-linux-gnu.tar.gz",
-        "size": 825680799
-      },
-      {
-        "digest": "sha256:8fc6cb9d950836df0edff459a7fe4d8068bddf6ae2d62e05b06e1703b98f5245",
-        "name": "SHA256SUMS",
-        "size": 840
-      },
-      {
         "digest": "sha256:9b542da90b6541abd599ff275e3246fa6e144885bdcd67d1f0aefdba1729f7b5",
         "name": "mistralrs-cpu-x86_64-unknown-linux-gnu.tar.gz",
         "size": 36346799
       },
       {
-        "digest": "sha256:9b3e92a2478ca203cd3627ac5e2822cf58016729b0d9da1aebb81a09afbd95fe",
-        "name": "mistralrs-cuda130-sm80-x86_64-unknown-linux-gnu.tar.gz",
-        "size": 814620413
-      },
-      {
         "digest": "sha256:0922184bca65267282c533df8e3ca084cec6e7e61853f9ad7d2b0cbfe2a4fb07",
         "name": "mistralrs-cuda130-sm100-x86_64-unknown-linux-gnu.tar.gz",
         "size": 827524794
+      },
+      {
+        "digest": "sha256:e3f586d701e641ff3c61fd1efb4059e3bb2bdf7af108976f7a88354b883d7aa6",
+        "name": "mistralrs-cuda130-sm120-x86_64-unknown-linux-gnu.tar.gz",
+        "size": 825680799
+      },
+      {
+        "digest": "sha256:9b3e92a2478ca203cd3627ac5e2822cf58016729b0d9da1aebb81a09afbd95fe",
+        "name": "mistralrs-cuda130-sm80-x86_64-unknown-linux-gnu.tar.gz",
+        "size": 814620413
       },
       {
         "digest": "sha256:457f64d7f6f346a3c6f306ac6b46f7abde90818e327a5319a2a18bd5883c8892",
@@ -1736,6 +1760,11 @@
         "digest": "sha256:84a4314967e6101bd303c80994650b73cb909ff0229acd8de8e5a56b10dc2a44",
         "name": "mistralrs-cuda130-sm90-x86_64-unknown-linux-gnu.tar.gz",
         "size": 814271937
+      },
+      {
+        "digest": "sha256:8fc6cb9d950836df0edff459a7fe4d8068bddf6ae2d62e05b06e1703b98f5245",
+        "name": "SHA256SUMS",
+        "size": 840
       }
     ],
     "draft": false,
@@ -1752,14 +1781,14 @@
         "size": 336
       },
       {
-        "digest": "sha256:fc2896d622f89174a931996765a39a222678c4705fb6d0a73f00e0616fb2963f",
-        "name": "thenoise-0.18.0-rocm10.1.0-gfx1151-x64.tar.gz",
-        "size": 1861830718
-      },
-      {
         "digest": "sha256:0e1747a91155d467f075ab97852c34012424ba47de1ac40f4034b2488b39e1f5",
         "name": "thenoise-0.18.0-rocm10.1.0-gfx1150-x64.tar.gz",
         "size": 1839322901
+      },
+      {
+        "digest": "sha256:fc2896d622f89174a931996765a39a222678c4705fb6d0a73f00e0616fb2963f",
+        "name": "thenoise-0.18.0-rocm10.1.0-gfx1151-x64.tar.gz",
+        "size": 1861830718
       },
       {
         "digest": "sha256:02f1e1808c287e152ba37f809679419d700d5d1baf0755c5f09a09df08f70a5e",
@@ -1776,6 +1805,11 @@
   {
     "assets": [
       {
+        "digest": "sha256:2f06f56d5fb0ab1a5eaa59f02133d5b9f83205cb4d36db11cc66fa2367c2d33d",
+        "name": "acestep-cuda-linux-x64.tar.gz",
+        "size": 633239878
+      },
+      {
         "digest": "sha256:38598b95652c1999ff3c36cc1dd858a71c3549375f0b411579285b85f517a1bf",
         "name": "acestep-rocm-linux-x64.tar.gz",
         "size": 132766618
@@ -1784,11 +1818,6 @@
         "digest": "sha256:fc9c4e4b6c9a31cf4844d1e05ee56bd68655fb3f70b8fe65049a5926a09672ff",
         "name": "acestep-vulkan-linux-x64.tar.gz",
         "size": 14530999
-      },
-      {
-        "digest": "sha256:2f06f56d5fb0ab1a5eaa59f02133d5b9f83205cb4d36db11cc66fa2367c2d33d",
-        "name": "acestep-cuda-linux-x64.tar.gz",
-        "size": 633239878
       },
       {
         "digest": "sha256:ac0a233f5189f6247ad63bd0583c24162d09e8debce9745aac217b8b7aa20402",
@@ -1805,19 +1834,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:128ec2abd7364186ca9b079855f3f4564d7589cef88ee0f62c380c644b4be884",
-        "name": "trellis-rocm-linux-x64.tar.gz",
-        "size": 194792838
-      },
-      {
         "digest": "sha256:f7faf6bded2a7556d658f95e426638203aa440f53facf80ba717754b0eb4be2a",
         "name": "SHA256SUMS",
         "size": 388
-      },
-      {
-        "digest": "sha256:8c2ed7f76ab9f09d3e24dae82b1a52a75d308e853bdfd289e26d57b1f422f33b",
-        "name": "trellis-vulkan-linux-x64.tar.gz",
-        "size": 16128213
       },
       {
         "digest": "sha256:5257d222a7a4becb9a125aa80b24328f91da22987777d86b312bad4ab237edae",
@@ -1828,6 +1847,16 @@
         "digest": "sha256:00e7e459284af23bb529794d2fadffacb5905cd6400f2db43380c0f99f727656",
         "name": "trellis-cuda12-linux-x64.tar.gz",
         "size": 675920748
+      },
+      {
+        "digest": "sha256:128ec2abd7364186ca9b079855f3f4564d7589cef88ee0f62c380c644b4be884",
+        "name": "trellis-rocm-linux-x64.tar.gz",
+        "size": 194792838
+      },
+      {
+        "digest": "sha256:8c2ed7f76ab9f09d3e24dae82b1a52a75d308e853bdfd289e26d57b1f422f33b",
+        "name": "trellis-vulkan-linux-x64.tar.gz",
+        "size": 16128213
       }
     ],
     "draft": false,
@@ -1839,9 +1868,9 @@
   {
     "assets": [
       {
-        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
-        "name": "SHA256SUMS",
-        "size": 293
+        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
+        "name": "moss-tts-cuda-linux-x64.tar.gz",
+        "size": 650053528
       },
       {
         "digest": "sha256:0126df034ea8d18cb895ef39e639bf36a29c7a024a87ab9eaeadf1126ccfe80d",
@@ -1854,9 +1883,9 @@
         "size": 17810759
       },
       {
-        "digest": "sha256:3a7a61852bd9fe16a14f262ff99e055739e7bc52c2727749d05f0b4664facb37",
-        "name": "moss-tts-cuda-linux-x64.tar.gz",
-        "size": 650053528
+        "digest": "sha256:dce46a77c8e384958ab9891ebece7e215cc4a710fc6e0c703add0b7bfb664f21",
+        "name": "SHA256SUMS",
+        "size": 293
       }
     ],
     "draft": false,
@@ -1868,14 +1897,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:ac3875c6bba8cf0753708e749bdb606006ac6e001f7d78649ede78c5e96bd36a",
-        "name": "thinksound-cuda-linux-x64.tar.gz",
-        "size": 648136275
-      },
-      {
         "digest": "sha256:6aa77ef4886f9ef24bc88cc1207ad2ae5d530a7dfa7679930c926dd76197b87e",
         "name": "SHA256SUMS",
         "size": 299
+      },
+      {
+        "digest": "sha256:ac3875c6bba8cf0753708e749bdb606006ac6e001f7d78649ede78c5e96bd36a",
+        "name": "thinksound-cuda-linux-x64.tar.gz",
+        "size": 648136275
       },
       {
         "digest": "sha256:46379f969b4c097a357a0717077c41272eb3290494bd2acec08ce6591a2d778a",
@@ -1897,14 +1926,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
-        "name": "ort-server-0.4.0-linux-x64.tar.gz",
-        "size": 13038564
-      },
-      {
         "digest": "sha256:55a8bde25623109393f16a9eebd6fff257fc28a53f2b16edd52346dc0b20ad82",
         "name": "ort-server-0.4.0-linux-arm64.tar.gz",
         "size": 11863258
+      },
+      {
+        "digest": "sha256:2480ad34c130c5260fa9e80f22d70a5e309a00ce40e85a9f5a1ee85cf1972c27",
+        "name": "ort-server-0.4.0-linux-x64.tar.gz",
+        "size": 13038564
       },
       {
         "digest": "sha256:c41553a2b956a20a273c5ce97eacc3a46043ffa4c4494270711b4be80a6319ca",
@@ -1921,14 +1950,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:61608ed3fd24f50d189387d072336d9a48e5d0b0798d691d3779e328fe592a52",
-        "name": "SHA256SUMS",
-        "size": 94
-      },
-      {
         "digest": "sha256:7dc102345a7b6fd2ac58a4296101996521970857e634353f78bf1861fdc1c996",
         "name": "kokoros-linux-x86_64.tar.gz",
         "size": 21310353
+      },
+      {
+        "digest": "sha256:61608ed3fd24f50d189387d072336d9a48e5d0b0798d691d3779e328fe592a52",
+        "name": "SHA256SUMS",
+        "size": 94
       }
     ],
     "draft": false,
@@ -1978,14 +2007,14 @@
   {
     "assets": [
       {
-        "digest": "sha256:973422abfde2a78853baef5b096bcc3cb2e7775df87ab8cbc602e4954c437dac",
-        "name": "SHA256SUMS",
-        "size": 115
-      },
-      {
         "digest": "sha256:21d1657317cc81e4503cc6aaf44d75b627bdbf75cb847484fa8049c8d915d9d5",
         "name": "moonshine-server-moonshine0.1.5-linux-x64.tar.gz",
         "size": 63011055
+      },
+      {
+        "digest": "sha256:973422abfde2a78853baef5b096bcc3cb2e7775df87ab8cbc602e4954c437dac",
+        "name": "SHA256SUMS",
+        "size": 115
       }
     ],
     "draft": false,
@@ -2002,14 +2031,14 @@
         "size": 50608062
       },
       {
-        "digest": "sha256:ddba6258b4b93b4d08b213524b269a3556310e58e76be0ea46ceaf641509132b",
-        "name": "SHA256SUMS",
-        "size": 198
-      },
-      {
         "digest": "sha256:144fb36c1228bb27e73b5e37e284b50582e306df3b11666b51e84ddc3506bbd7",
         "name": "HRX_fastflowlm_1.0.14_linux.tar.gz",
         "size": 32393606
+      },
+      {
+        "digest": "sha256:ddba6258b4b93b4d08b213524b269a3556310e58e76be0ea46ceaf641509132b",
+        "name": "SHA256SUMS",
+        "size": 198
       }
     ],
     "draft": false,
