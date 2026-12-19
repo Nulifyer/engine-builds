@@ -2,6 +2,105 @@
   {
     "assets": [
       {
+        "digest": "sha256:89120db184499e860bee608c8d9f4a92b9b46751051380691b79312ded8865a7",
+        "name": "sd-master-1264-83a4084-linux-cpu-x86_64.tar.gz",
+        "size": 28940568
+      },
+      {
+        "digest": "sha256:ba1355e8e572e156884bd73c5cf49867c4ad590dd3fbd634667b4f412ab2d987",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_100.tar.gz",
+        "size": 459265071
+      },
+      {
+        "digest": "sha256:ab8deb9d1fb76ba1b8f6573a61abb74c37a6ddbd38de197bceb19c3f6573cd4d",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_120.tar.gz",
+        "size": 458901186
+      },
+      {
+        "digest": "sha256:8855dd1772ce443dfd327c07b42f31c01dc03e0efc6d0b5a9a759135f19ccfc0",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_121.tar.gz",
+        "size": 458867034
+      },
+      {
+        "digest": "sha256:041cd2a9d076d60cf189b495311819a626565240f0f06bd6abb8cd231cb79db3",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_75.tar.gz",
+        "size": 456020951
+      },
+      {
+        "digest": "sha256:ad95952261885d349844f5a719bfbfcdcdae3a0ecf68dea8a6a17bc146eac7f8",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_80.tar.gz",
+        "size": 455975690
+      },
+      {
+        "digest": "sha256:bfea8eb100015dc5731066a51e3787e61caf8f22160f7243aa05835c30692f7a",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_86.tar.gz",
+        "size": 454767306
+      },
+      {
+        "digest": "sha256:a4880943873948f3388ba4d4ef094d0576dc949201479813f2ef10fb96367e90",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_89.tar.gz",
+        "size": 455118254
+      },
+      {
+        "digest": "sha256:0883992471fbc668ebbaee6c1c30422b6dbd9eec08690f0bb7801ec1d237d467",
+        "name": "sd-master-1264-83a4084-linux-cuda-sm_90.tar.gz",
+        "size": 456580545
+      },
+      {
+        "digest": "sha256:e3c47c105ba6d908920aaedefbd4866fa5c93dcc456e9b42c944f5085f28a8b9",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx103X.tar.gz",
+        "size": 343142211
+      },
+      {
+        "digest": "sha256:03ae09b5704b031257a9eee79f9921ebe157ab5bfaf651d7716f767f0a89a4ea",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx110X.tar.gz",
+        "size": 312920682
+      },
+      {
+        "digest": "sha256:48f1d3c7102f1f255cc1fa95e368b6fc58eb84cd290025395fa7a511b469d308",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx1150.tar.gz",
+        "size": 185791098
+      },
+      {
+        "digest": "sha256:1e6eb2c591cb1d6a6b0aaef866d2c2a5a613964b7f21603f127f2184630e0754",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx1151.tar.gz",
+        "size": 189456455
+      },
+      {
+        "digest": "sha256:1b2d0c7ebf38cd220077c37cde2acbe682895321b8b09b552544fe9147f3b691",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx120X.tar.gz",
+        "size": 614048842
+      },
+      {
+        "digest": "sha256:26897bb46d2c0847a82e947be4a3e60419d9810a214e7cb7b92fedbc89b0d442",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx908.tar.gz",
+        "size": 189195157
+      },
+      {
+        "digest": "sha256:51807be8c0168435677b4ace6f8b8e05d0493f7487e67c454ef89d1bf7b379e3",
+        "name": "sd-master-1264-83a4084-linux-rocm-gfx90a.tar.gz",
+        "size": 304523581
+      },
+      {
+        "digest": "sha256:98d56a3df89f4caafd4ba60f80ceed057ac55af9a86372562913cf82a167f02a",
+        "name": "sd-master-1264-83a4084-linux-vulkan-x86_64.tar.gz",
+        "size": 39583041
+      },
+      {
+        "digest": "sha256:392b463f287f3553c08e5f5ec09c54905bfd200b66265821ddabb2166f12c99b",
+        "name": "SHA256SUMS",
+        "size": 1939
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1264-83a4084",
+    "prerelease": false,
+    "published_at": "2026-12-19T11:54:09Z",
+    "tag_name": "stable-diffusion.cpp-master-1264-83a4084"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:58aae686a5782b51140bd51b4a56dea001911d1dfa1c00f6d5f200ca0523ce29",
         "name": "ik-llama-b5474-linux-cpu-avx2.tar.gz",
         "size": 17468742
@@ -1454,105 +1553,6 @@
     "prerelease": false,
     "published_at": "2026-12-14T22:31:21Z",
     "tag_name": "strata-v0.2.31"
-  },
-  {
-    "assets": [
-      {
-        "digest": "sha256:8da74685b99598969d26e231109ecc2c58eb5910b7f78627e300da8cb8224f2c",
-        "name": "sd-master-1239-786ac39-linux-cpu-x86_64.tar.gz",
-        "size": 28842802
-      },
-      {
-        "digest": "sha256:438d2f338b129bf012306448f895d5cd2bf0e35372043c1b1d0ece901c0d608e",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_100.tar.gz",
-        "size": 459143552
-      },
-      {
-        "digest": "sha256:6a8f1e632ec40595360a9e5fd07166cc0c44ac9c1dee362eb22b455626174a18",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_120.tar.gz",
-        "size": 458781730
-      },
-      {
-        "digest": "sha256:b2708c24f40a4a97bfc8f703e08ae0b0f456d0f01a2ef2273d952773ee4c7c58",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_121.tar.gz",
-        "size": 458748105
-      },
-      {
-        "digest": "sha256:07399bab55fcc2b540e5f8fc4ae08ce7303330dc38df17ebcc28be5aa8eea912",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_75.tar.gz",
-        "size": 455906280
-      },
-      {
-        "digest": "sha256:f5615bd42c78ce22691fae5f25d2956f911c29973510d1a6173472b0fb9e7655",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_80.tar.gz",
-        "size": 455860863
-      },
-      {
-        "digest": "sha256:93bdde7abc927b5f7de5dc2fd1cffb63503041987e1c70bd0aaf459288b5ff98",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_86.tar.gz",
-        "size": 454648451
-      },
-      {
-        "digest": "sha256:ec10b65930c8fdd4110b39d0b6b0b247836fac6d06f9444cad5e9d3d7a591858",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_89.tar.gz",
-        "size": 454998954
-      },
-      {
-        "digest": "sha256:975200c1c07f2fd54383b649060ca35d91114ffe852c4a1f0c761eb4e03817eb",
-        "name": "sd-master-1239-786ac39-linux-cuda-sm_90.tar.gz",
-        "size": 456464105
-      },
-      {
-        "digest": "sha256:51d871d6233c06cfacde569c89b7e640c5d36c7e809ea8cab452a4ed700a928c",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx103X.tar.gz",
-        "size": 343022930
-      },
-      {
-        "digest": "sha256:8115f5e0a4a41a21f63208e1828587e34b709ebc7cf719b3f187c51833cdfeed",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx110X.tar.gz",
-        "size": 312805190
-      },
-      {
-        "digest": "sha256:1f45b44d6002e84a3af68a44c908b76cb7f6b2b4aaa85a0ea5caf4e79cb81923",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx1150.tar.gz",
-        "size": 185679731
-      },
-      {
-        "digest": "sha256:9b7dd578a5f199e84b00cb885ef6e47899bd9d4d703ff427b751c7c98e930160",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx1151.tar.gz",
-        "size": 189335540
-      },
-      {
-        "digest": "sha256:13354f8846d8368ffced7097a171d53c357ce24225b6a470a73f87e76c869831",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx120X.tar.gz",
-        "size": 613947175
-      },
-      {
-        "digest": "sha256:a19146a0f7b119cd67d83db7392efdfae6815c555ae0291141dab410fcf69531",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx908.tar.gz",
-        "size": 189060013
-      },
-      {
-        "digest": "sha256:272d68b26eede93a3853130ee68faa7d14cc2a0a0ffd1bc0bccebe7979118f75",
-        "name": "sd-master-1239-786ac39-linux-rocm-gfx90a.tar.gz",
-        "size": 304400748
-      },
-      {
-        "digest": "sha256:8a28dd83005b0265d6740fa68b57ae0ac42ec9be60fa84a5b8973557fe561615",
-        "name": "sd-master-1239-786ac39-linux-vulkan-x86_64.tar.gz",
-        "size": 39460627
-      },
-      {
-        "digest": "sha256:2ec64dfa288f957cf4c30b4ff2a6cb76bfee3301ca172a1baccd4fda4e459053",
-        "name": "SHA256SUMS",
-        "size": 1939
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1239-786ac39",
-    "prerelease": false,
-    "published_at": "2026-12-13T20:31:38Z",
-    "tag_name": "stable-diffusion.cpp-master-1239-786ac39"
   },
   {
     "assets": [
