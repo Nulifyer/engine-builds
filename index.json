@@ -2,6 +2,35 @@
   {
     "assets": [
       {
+        "digest": "sha256:1f15d22ac34d3251a8f881c38d74d8cdbbc817bb9c75f7fb0e9d0b87f75c85cd",
+        "name": "SHA256SUMS",
+        "size": 336
+      },
+      {
+        "digest": "sha256:89e090d5c4f83e26980e388654c23c938bde9a585cfc2ed55524efc6caee9d8a",
+        "name": "thenoise-0.21.0-rocm10.3.0-gfx1150-x64.tar.gz",
+        "size": 1716170012
+      },
+      {
+        "digest": "sha256:15fb4fc13ff68511f8450ef9a62228230bd721a91f2ccedc90429506c4195dc2",
+        "name": "thenoise-0.21.0-rocm10.3.0-gfx1151-x64.tar.gz",
+        "size": 1738869878
+      },
+      {
+        "digest": "sha256:5b61112d8c0ef7093349f07bac03bd756ec105ef94c2af9f77bf2ca40434b6b3",
+        "name": "thenoise-0.21.0-rocm10.3.0-gfx1152-x64.tar.gz",
+        "size": 1713939264
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/thenoise-thenoise-0.21.0-rocm10.3.0",
+    "prerelease": false,
+    "published_at": "2026-12-21T13:24:23Z",
+    "tag_name": "thenoise-thenoise-0.21.0-rocm10.3.0"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:4de3121ac88b37051ff862a3f62e604f2cbbdc7a39fb4b356f47b03c128bdb88",
         "name": "SHA256SUMS",
         "size": 928
