@@ -2,6 +2,169 @@
   {
     "assets": [
       {
+        "digest": "sha256:ad5910b4bf422914de559ee3b1ca95fc582124c9f2f5deb655d469be8450228d",
+        "name": "ik-llama-b5525-linux-cpu-avx2.tar.gz",
+        "size": 17679605
+      },
+      {
+        "digest": "sha256:195ab04f6d24c2bfd519abaed872a02edf2d51614a521fd8c716d40c9a6ea2e6",
+        "name": "ik-llama-b5525-linux-cpu-avx512.tar.gz",
+        "size": 19413802
+      },
+      {
+        "digest": "sha256:0da129f6b64116da001a40905b8b61d85e8be27c8d73313ccb7e892c293ccfdd",
+        "name": "ik-llama-b5525-linux-cuda-sm_100.tar.gz",
+        "size": 759585644
+      },
+      {
+        "digest": "sha256:5c589e01868bfd413efb2f4d25862e0fe543edc22d15021d12cbda1f39de7ff3",
+        "name": "ik-llama-b5525-linux-cuda-sm_120.tar.gz",
+        "size": 754103333
+      },
+      {
+        "digest": "sha256:e65b71183513c4e207f0a89cd4ad55fa6c9dd9c3025c8f3a549012b0760ca722",
+        "name": "ik-llama-b5525-linux-cuda-sm_121.tar.gz",
+        "size": 754096202
+      },
+      {
+        "digest": "sha256:d84de7e1271adbcee466afcb89ab883a8de5bff17231714639eac6b82de745f4",
+        "name": "ik-llama-b5525-linux-cuda-sm_75.tar.gz",
+        "size": 728933708
+      },
+      {
+        "digest": "sha256:1b432695dca19f35cbe1c1ac80bc846a7f269dff0c8c3f42f7c6118bc881e923",
+        "name": "ik-llama-b5525-linux-cuda-sm_80.tar.gz",
+        "size": 724082067
+      },
+      {
+        "digest": "sha256:f24df6987e634fbd6b993728bfe90a9e2514987cd54ba66e7379d8f3575a703f",
+        "name": "ik-llama-b5525-linux-cuda-sm_86.tar.gz",
+        "size": 709749327
+      },
+      {
+        "digest": "sha256:2ad495942cff71d24bb4831c2e24bcaa4a5fdcd738dc1b84a9271731a84763d1",
+        "name": "ik-llama-b5525-linux-cuda-sm_89.tar.gz",
+        "size": 709303401
+      },
+      {
+        "digest": "sha256:963073feacbb5ab7723b7c6410bfaef13240453c72e58b7f920121c9f6e89d1c",
+        "name": "ik-llama-b5525-linux-cuda-sm_90.tar.gz",
+        "size": 722856720
+      },
+      {
+        "digest": "sha256:76dbd11f159c7a739eafcf047daba5083e94d985d7fa8e7ae6ec3654106fb540",
+        "name": "SHA256SUMS",
+        "size": 1051
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ik_llama.cpp-b5525",
+    "prerelease": false,
+    "published_at": "2026-12-24T13:19:27Z",
+    "tag_name": "ik_llama.cpp-b5525"
+  },
+  {
+    "assets": [
+      {
+        "digest": "sha256:6f133004b530121c1305fae1a0743f8c59d136b6eb1607d86951600e1d4fbb19",
+        "name": "sd-master-1300-43c763e-linux-cpu-x86_64.tar.gz",
+        "size": 29009027
+      },
+      {
+        "digest": "sha256:be17c2d5777d8c3eb96b5f77d19023669cb562cb9dba6217354cff2ff8f03955",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_100.tar.gz",
+        "size": 459832481
+      },
+      {
+        "digest": "sha256:63cef6043190b29803bd78268416598b6fe35680737c916530edf17270ea02b5",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_120.tar.gz",
+        "size": 459446785
+      },
+      {
+        "digest": "sha256:8b086006094330916ae56ededaaa432de0e4e2a57a21081326e5accf3d9e163f",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_121.tar.gz",
+        "size": 459404133
+      },
+      {
+        "digest": "sha256:979d6907f9485dd378d57cf02349c2b7745591b31b39db3760da625711bfe54c",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_75.tar.gz",
+        "size": 456306144
+      },
+      {
+        "digest": "sha256:21d8fc0b2a650bf12a89cf016bc6d3acde9901912613a9d453affcff5ae34e31",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_80.tar.gz",
+        "size": 456246473
+      },
+      {
+        "digest": "sha256:1e4e5625447692f6ffdc2e63f2d205e03f924904290f9161150410fe2ef143ac",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_86.tar.gz",
+        "size": 455046415
+      },
+      {
+        "digest": "sha256:12cf312f778d30ccae1c38276aaaf9a477edf562e082205a090a7e7b5c6a3864",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_89.tar.gz",
+        "size": 455549263
+      },
+      {
+        "digest": "sha256:6fa95a1a3bebe3aa2b029e100a515095bbbd318da294f93bed12e0c6f630a3c4",
+        "name": "sd-master-1300-43c763e-linux-cuda-sm_90.tar.gz",
+        "size": 457061778
+      },
+      {
+        "digest": "sha256:95a391d582f8af95579c186268f11513bc40b7a7a309607a8d2ac6526545821b",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx103X.tar.gz",
+        "size": 343375360
+      },
+      {
+        "digest": "sha256:1a7939d71f0dc663829812cc6328ed3d9184c275c0826702940c1bcc20f3b984",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx110X.tar.gz",
+        "size": 313215586
+      },
+      {
+        "digest": "sha256:7af0d864b4f9dc65fcd2e9fcf6c889f0ca5373635c709750d01007e676258c36",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx1150.tar.gz",
+        "size": 185942482
+      },
+      {
+        "digest": "sha256:2ce5bbd894b8aa28e90b279b363e61a9926e079c001bdc526d9e325e03db8424",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx1151.tar.gz",
+        "size": 189600667
+      },
+      {
+        "digest": "sha256:58b648dcffda542e6ac53ff36e6e1f11474fc1b0112c0bbbe426311acb50335b",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx120X.tar.gz",
+        "size": 614316197
+      },
+      {
+        "digest": "sha256:9a0c2c93f86e7f6960a929d5841beec2979c781a97eec385a5e8930cdb42e696",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx908.tar.gz",
+        "size": 189299590
+      },
+      {
+        "digest": "sha256:a9e3cfc6f6190e6f6483ffee67c0341484839be870ea10022105ad3e0cc7404e",
+        "name": "sd-master-1300-43c763e-linux-rocm-gfx90a.tar.gz",
+        "size": 304643571
+      },
+      {
+        "digest": "sha256:b1b4468868d13bedcabf70d009c8b816a82f98336f69d6fce0fa4029c1fb57d1",
+        "name": "sd-master-1300-43c763e-linux-vulkan-x86_64.tar.gz",
+        "size": 39772535
+      },
+      {
+        "digest": "sha256:d2f22b23709c68707efb48935ffd743a264d515f6241925f2bc09927cb5cdfd2",
+        "name": "SHA256SUMS",
+        "size": 1939
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1300-43c763e",
+    "prerelease": false,
+    "published_at": "2026-12-24T13:19:25Z",
+    "tag_name": "stable-diffusion.cpp-master-1300-43c763e"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:73d78f3a5e5808b915a7e66f33e19a928196e54f0a74067049f5a9d4e27aaacc",
         "name": "llama-b13683-bin-ubuntu-vulkan-x64.tar.gz",
         "size": 29504928
@@ -1299,105 +1462,6 @@
   {
     "assets": [
       {
-        "digest": "sha256:89120db184499e860bee608c8d9f4a92b9b46751051380691b79312ded8865a7",
-        "name": "sd-master-1264-83a4084-linux-cpu-x86_64.tar.gz",
-        "size": 28940568
-      },
-      {
-        "digest": "sha256:ba1355e8e572e156884bd73c5cf49867c4ad590dd3fbd634667b4f412ab2d987",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_100.tar.gz",
-        "size": 459265071
-      },
-      {
-        "digest": "sha256:ab8deb9d1fb76ba1b8f6573a61abb74c37a6ddbd38de197bceb19c3f6573cd4d",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_120.tar.gz",
-        "size": 458901186
-      },
-      {
-        "digest": "sha256:8855dd1772ce443dfd327c07b42f31c01dc03e0efc6d0b5a9a759135f19ccfc0",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_121.tar.gz",
-        "size": 458867034
-      },
-      {
-        "digest": "sha256:041cd2a9d076d60cf189b495311819a626565240f0f06bd6abb8cd231cb79db3",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_75.tar.gz",
-        "size": 456020951
-      },
-      {
-        "digest": "sha256:ad95952261885d349844f5a719bfbfcdcdae3a0ecf68dea8a6a17bc146eac7f8",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_80.tar.gz",
-        "size": 455975690
-      },
-      {
-        "digest": "sha256:bfea8eb100015dc5731066a51e3787e61caf8f22160f7243aa05835c30692f7a",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_86.tar.gz",
-        "size": 454767306
-      },
-      {
-        "digest": "sha256:a4880943873948f3388ba4d4ef094d0576dc949201479813f2ef10fb96367e90",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_89.tar.gz",
-        "size": 455118254
-      },
-      {
-        "digest": "sha256:0883992471fbc668ebbaee6c1c30422b6dbd9eec08690f0bb7801ec1d237d467",
-        "name": "sd-master-1264-83a4084-linux-cuda-sm_90.tar.gz",
-        "size": 456580545
-      },
-      {
-        "digest": "sha256:e3c47c105ba6d908920aaedefbd4866fa5c93dcc456e9b42c944f5085f28a8b9",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx103X.tar.gz",
-        "size": 343142211
-      },
-      {
-        "digest": "sha256:03ae09b5704b031257a9eee79f9921ebe157ab5bfaf651d7716f767f0a89a4ea",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx110X.tar.gz",
-        "size": 312920682
-      },
-      {
-        "digest": "sha256:48f1d3c7102f1f255cc1fa95e368b6fc58eb84cd290025395fa7a511b469d308",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx1150.tar.gz",
-        "size": 185791098
-      },
-      {
-        "digest": "sha256:1e6eb2c591cb1d6a6b0aaef866d2c2a5a613964b7f21603f127f2184630e0754",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx1151.tar.gz",
-        "size": 189456455
-      },
-      {
-        "digest": "sha256:1b2d0c7ebf38cd220077c37cde2acbe682895321b8b09b552544fe9147f3b691",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx120X.tar.gz",
-        "size": 614048842
-      },
-      {
-        "digest": "sha256:26897bb46d2c0847a82e947be4a3e60419d9810a214e7cb7b92fedbc89b0d442",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx908.tar.gz",
-        "size": 189195157
-      },
-      {
-        "digest": "sha256:51807be8c0168435677b4ace6f8b8e05d0493f7487e67c454ef89d1bf7b379e3",
-        "name": "sd-master-1264-83a4084-linux-rocm-gfx90a.tar.gz",
-        "size": 304523581
-      },
-      {
-        "digest": "sha256:98d56a3df89f4caafd4ba60f80ceed057ac55af9a86372562913cf82a167f02a",
-        "name": "sd-master-1264-83a4084-linux-vulkan-x86_64.tar.gz",
-        "size": 39583041
-      },
-      {
-        "digest": "sha256:392b463f287f3553c08e5f5ec09c54905bfd200b66265821ddabb2166f12c99b",
-        "name": "SHA256SUMS",
-        "size": 1939
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/stable-diffusion.cpp-master-1264-83a4084",
-    "prerelease": false,
-    "published_at": "2026-12-19T11:54:09Z",
-    "tag_name": "stable-diffusion.cpp-master-1264-83a4084"
-  },
-  {
-    "assets": [
-      {
         "digest": "sha256:58aae686a5782b51140bd51b4a56dea001911d1dfa1c00f6d5f200ca0523ce29",
         "name": "ik-llama-b5474-linux-cpu-avx2.tar.gz",
         "size": 17468742
@@ -1557,70 +1621,6 @@
     "prerelease": false,
     "published_at": "2026-12-19T11:17:14Z",
     "tag_name": "llama.cpp-b13504"
-  },
-  {
-    "assets": [
-      {
-        "digest": "sha256:2134ca2ccb3a0fe9e85d4f2a33e1fd10f9c2c93b53e36348192b3f92256acea0",
-        "name": "ik-llama-b5470-linux-cpu-avx2.tar.gz",
-        "size": 17470020
-      },
-      {
-        "digest": "sha256:c3c78a7914140f0a0c1867e4ce15e755213bd571cb36ee7fa84b0d10c6d94f14",
-        "name": "ik-llama-b5470-linux-cpu-avx512.tar.gz",
-        "size": 19196501
-      },
-      {
-        "digest": "sha256:e57bd732d3bb6ffb5be05a430ea4f9daca253e47ead86acade52368253f0b186",
-        "name": "ik-llama-b5470-linux-cuda-sm_100.tar.gz",
-        "size": 754906206
-      },
-      {
-        "digest": "sha256:6520a3601e19e295a7997ee54e23d392057c79ac2ee95cf596fce99d51793afe",
-        "name": "ik-llama-b5470-linux-cuda-sm_120.tar.gz",
-        "size": 749696210
-      },
-      {
-        "digest": "sha256:a01478ea49c2dc34835db04d747d06c2d86668d53d4f2d924329d85e6d448a23",
-        "name": "ik-llama-b5470-linux-cuda-sm_121.tar.gz",
-        "size": 749711187
-      },
-      {
-        "digest": "sha256:4657971519abf21c3cd1512772e9066c263142ddd46f6501a0c601c3418da371",
-        "name": "ik-llama-b5470-linux-cuda-sm_75.tar.gz",
-        "size": 726339881
-      },
-      {
-        "digest": "sha256:7df77364c898268526e14950961b3da3c002ac56894642b95be6b0b652f8e63f",
-        "name": "ik-llama-b5470-linux-cuda-sm_80.tar.gz",
-        "size": 718884448
-      },
-      {
-        "digest": "sha256:1a40cf31cec87ab295ba442cbec2511f5fe004f60ccebed0c018f53695b00bdd",
-        "name": "ik-llama-b5470-linux-cuda-sm_86.tar.gz",
-        "size": 704703243
-      },
-      {
-        "digest": "sha256:6a5c19974b8e917756435abed6ee2368b18f2180d87828385f8d306b7a476805",
-        "name": "ik-llama-b5470-linux-cuda-sm_89.tar.gz",
-        "size": 704271646
-      },
-      {
-        "digest": "sha256:0482bf4e0a71ad7e1f2640af3d5dfa12246db1ca55e6c1c46328ab1055323f5a",
-        "name": "ik-llama-b5470-linux-cuda-sm_90.tar.gz",
-        "size": 717717202
-      },
-      {
-        "digest": "sha256:c6fd031ba9c4b9766187f09ae49c50512eef748a4c717bf4696863988ecc31db",
-        "name": "SHA256SUMS",
-        "size": 1051
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ik_llama.cpp-b5470",
-    "prerelease": false,
-    "published_at": "2026-12-18T12:00:44Z",
-    "tag_name": "ik_llama.cpp-b5470"
   },
   {
     "assets": [
