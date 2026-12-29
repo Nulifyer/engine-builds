@@ -2,6 +2,105 @@
   {
     "assets": [
       {
+        "digest": "sha256:2833d67e7b3ab068c9188d0713b8882784367c6ac7e8c2a515598755a0abdc35",
+        "name": "llama-b13800-bin-ubuntu-vulkan-x64.tar.gz",
+        "size": 33063504
+      },
+      {
+        "digest": "sha256:7c3d012802bdb004a4b0a07fdd750e6aff465504d827337c91697bec0888aa08",
+        "name": "llama-b13800-bin-ubuntu-x64.tar.gz",
+        "size": 24876252
+      },
+      {
+        "digest": "sha256:794221d1858c9e5cc23dc29532f29d3ecdf36388ab416f6053166d8a57cdcc69",
+        "name": "llama-b13800-linux-cuda-sm_100.tar.gz",
+        "size": 450167450
+      },
+      {
+        "digest": "sha256:7f464e5ab82df1479f38e3043d32b25ea00b3072c86b3550ff73545e07cd809d",
+        "name": "llama-b13800-linux-cuda-sm_120.tar.gz",
+        "size": 450284081
+      },
+      {
+        "digest": "sha256:8de80a068a612525c3be8ccd1f9e6b10bf0f641bc412d324f4cd5101d0bcd29b",
+        "name": "llama-b13800-linux-cuda-sm_121.tar.gz",
+        "size": 450431930
+      },
+      {
+        "digest": "sha256:be4ececb9081dce763213fc0fd44503b03fca54d3a40d1f007d4c5383a244750",
+        "name": "llama-b13800-linux-cuda-sm_75.tar.gz",
+        "size": 448040451
+      },
+      {
+        "digest": "sha256:1d4236e430b463e40c87c6df408f349d2ed417d23ceef87fbe8fcc39124d4348",
+        "name": "llama-b13800-linux-cuda-sm_80.tar.gz",
+        "size": 447656199
+      },
+      {
+        "digest": "sha256:5d8fd1950e17e92c8b9850cb635288dd2088dae3b047ccefc138e50abd35e87d",
+        "name": "llama-b13800-linux-cuda-sm_86.tar.gz",
+        "size": 446464306
+      },
+      {
+        "digest": "sha256:62b927631161b67355c7a9765224d0501e3ea127190d0740c3aa65d3dfa04022",
+        "name": "llama-b13800-linux-cuda-sm_89.tar.gz",
+        "size": 446625241
+      },
+      {
+        "digest": "sha256:3969a3059cd940d15698894aabebcd9b2c58af87270db1effaa050de4d408119",
+        "name": "llama-b13800-linux-cuda-sm_90.tar.gz",
+        "size": 448400486
+      },
+      {
+        "digest": "sha256:9c43ec3d00f20330be13fabd3dc7ef4cf7e50ac553960a5d27e18e7ebbf3a525",
+        "name": "llama-b13800-linux-rocm-gfx103X.tar.gz",
+        "size": 360099019
+      },
+      {
+        "digest": "sha256:72ec5883538fbfdc376bddebd94b6ac85a447676112516f425c35e78319ff997",
+        "name": "llama-b13800-linux-rocm-gfx110X.tar.gz",
+        "size": 326652238
+      },
+      {
+        "digest": "sha256:3c9f5c9a22d810785ecb515879104ca20436f8ab702dd36927ca3e5f12b630c7",
+        "name": "llama-b13800-linux-rocm-gfx1150.tar.gz",
+        "size": 185204512
+      },
+      {
+        "digest": "sha256:7c24e23b734574c7516b32b53265e3dfa646fa1df2d763e8c4857baca39dcd3f",
+        "name": "llama-b13800-linux-rocm-gfx1151.tar.gz",
+        "size": 188826182
+      },
+      {
+        "digest": "sha256:89c181d85a86902f2a6dc287127aff87b3d465991eba7735a0bc55083b8d6c00",
+        "name": "llama-b13800-linux-rocm-gfx120X.tar.gz",
+        "size": 622823069
+      },
+      {
+        "digest": "sha256:36a57ff4f337132d155bf1649a9128d0cc810fbeee86b5116bb93c8ba2870c97",
+        "name": "llama-b13800-linux-rocm-gfx908.tar.gz",
+        "size": 185719463
+      },
+      {
+        "digest": "sha256:bedf932073fc545322dbf36462745ffeff5a7881a59bbbeb2e5a889908533549",
+        "name": "llama-b13800-linux-rocm-gfx90a.tar.gz",
+        "size": 301099879
+      },
+      {
+        "digest": "sha256:86b8a11f41615165143beae361821c17e7f28d9a13eeb7b2a7c531bd61ab7bba",
+        "name": "SHA256SUMS",
+        "size": 1769
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/llama.cpp-b13800",
+    "prerelease": false,
+    "published_at": "2026-12-29T13:43:59Z",
+    "tag_name": "llama.cpp-b13800"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:b664159ca824b1056c53fab5f084281b292347d28f6b05a8c5f9629bdb241309",
         "name": "SHA256SUMS",
         "size": 928
@@ -1498,105 +1597,6 @@
     "prerelease": false,
     "published_at": "2026-12-23T12:42:23Z",
     "tag_name": "strata-v0.2.40"
-  },
-  {
-    "assets": [
-      {
-        "digest": "sha256:ca16e37f13ef9aa99fc2bfc5cddf6ff9fc69f0168c45d0fbb97624de1733b205",
-        "name": "llama-b13604-bin-ubuntu-vulkan-x64.tar.gz",
-        "size": 29464858
-      },
-      {
-        "digest": "sha256:67a0d80fd05b0deaaf26825eeae23508dc96aef8083047dd6e8029b0a859fd49",
-        "name": "llama-b13604-bin-ubuntu-x64.tar.gz",
-        "size": 24796188
-      },
-      {
-        "digest": "sha256:ca6f5937f56191a4f77a6b110a7f67e0c0644d5a3fcf7a2909d0ddaeb3e6dfdd",
-        "name": "llama-b13604-linux-cuda-sm_100.tar.gz",
-        "size": 451406729
-      },
-      {
-        "digest": "sha256:531de4222c50806a715a9e5299c46acfa4624420646539884feb7deff45096ee",
-        "name": "llama-b13604-linux-cuda-sm_120.tar.gz",
-        "size": 451295877
-      },
-      {
-        "digest": "sha256:366f4c9637365d15aed581623ba6c0a750e88552f169960ad71b55991b5f7021",
-        "name": "llama-b13604-linux-cuda-sm_121.tar.gz",
-        "size": 451512705
-      },
-      {
-        "digest": "sha256:e7addc8f5f1293bd3fe2081fda97f295c3b7d9663f492851a513b5f0137ce4b2",
-        "name": "llama-b13604-linux-cuda-sm_75.tar.gz",
-        "size": 448862308
-      },
-      {
-        "digest": "sha256:a4480c85fa87a19e84bf40eb3f23ddc01942a867aedad90a619a4e13a7176573",
-        "name": "llama-b13604-linux-cuda-sm_80.tar.gz",
-        "size": 448678349
-      },
-      {
-        "digest": "sha256:a316c5f4c02e10a5af622535545e2b1a0683af1cca187153587f07c74c3e4ec8",
-        "name": "llama-b13604-linux-cuda-sm_86.tar.gz",
-        "size": 447469760
-      },
-      {
-        "digest": "sha256:800c5122861fb7b6b5bee291a25718a879330e7da08ab6acde7bfc4a7a6e12ab",
-        "name": "llama-b13604-linux-cuda-sm_89.tar.gz",
-        "size": 447667414
-      },
-      {
-        "digest": "sha256:2d55668dad47c75c29a7eb1d7970b141a79ba6e09ccc43bf863ded0c985f0c3b",
-        "name": "llama-b13604-linux-cuda-sm_90.tar.gz",
-        "size": 449554648
-      },
-      {
-        "digest": "sha256:c266887307c8711e0be8cd277e7a14938294564ffe75220bd7c53844d0243805",
-        "name": "llama-b13604-linux-rocm-gfx103X.tar.gz",
-        "size": 363405601
-      },
-      {
-        "digest": "sha256:c4208e21838976035d45ab1219893fb0509634df4bc16142cf68c6c9999805e5",
-        "name": "llama-b13604-linux-rocm-gfx110X.tar.gz",
-        "size": 332381698
-      },
-      {
-        "digest": "sha256:693d67b015f2ceffd4d65384ac525920a86d1f2a4c9ee279919f38a7025d9133",
-        "name": "llama-b13604-linux-rocm-gfx1150.tar.gz",
-        "size": 187148145
-      },
-      {
-        "digest": "sha256:a78890d27386cef7f720c1f756b379f27d407098e9b042ea06f489a8e5be27d2",
-        "name": "llama-b13604-linux-rocm-gfx1151.tar.gz",
-        "size": 190788451
-      },
-      {
-        "digest": "sha256:429fab082272cca96c2e8fb07c96482693835372d47dfc23c1045593415bf815",
-        "name": "llama-b13604-linux-rocm-gfx120X.tar.gz",
-        "size": 626329921
-      },
-      {
-        "digest": "sha256:b33c0afb9b3885a8d10908abb2f2150dab2066865049e072f4dc4c16cfd71c37",
-        "name": "llama-b13604-linux-rocm-gfx908.tar.gz",
-        "size": 187077922
-      },
-      {
-        "digest": "sha256:d73cc812b4de1bcac65bff53f1b978636b0d1226af8e6a5f96ff71c4133ec70c",
-        "name": "llama-b13604-linux-rocm-gfx90a.tar.gz",
-        "size": 302373158
-      },
-      {
-        "digest": "sha256:e917fd98f145605d1136cdf0126288832022146773a6ed6627efb948f8a9d1e7",
-        "name": "SHA256SUMS",
-        "size": 1769
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/llama.cpp-b13604",
-    "prerelease": false,
-    "published_at": "2026-12-22T12:55:07Z",
-    "tag_name": "llama.cpp-b13604"
   },
   {
     "assets": [
