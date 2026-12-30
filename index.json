@@ -2,6 +2,30 @@
   {
     "assets": [
       {
+        "digest": "sha256:f6a43f6047a003065cf258d9aa8b6a2daedfdf941dfa1fe0e95ee33a5e5468c8",
+        "name": "fastflowlm_1.0.18_linux.tar.gz",
+        "size": 89492642
+      },
+      {
+        "digest": "sha256:52afa8913f40f3271e8ec454a05f5f824c251f10bda0d316aba556cee2d6c3fd",
+        "name": "HRX_fastflowlm_1.0.18_linux.tar.gz",
+        "size": 60384878
+      },
+      {
+        "digest": "sha256:b80468894901c4ab574b992aed87c3ea05edb0fb9ede712ec915fc70124d801a",
+        "name": "SHA256SUMS",
+        "size": 198
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/fastflowlm-v1.0.18",
+    "prerelease": false,
+    "published_at": "2026-12-30T12:23:03Z",
+    "tag_name": "fastflowlm-v1.0.18"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:f2b54335d5ab21dd2e21a6dd53b494b61f4b7ab6f72b9445ac02766ab6b8a1c7",
         "name": "ik-llama-b5591-linux-cpu-avx2.tar.gz",
         "size": 17711779
