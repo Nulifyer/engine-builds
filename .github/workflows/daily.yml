@@ -25,3 +25,16 @@ jobs:
     uses: ./.github/workflows/build.yml
     with:
       engine: ${{ matrix.engine }}
+  prune:
+    needs: release
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete builds no Juiced release uses
+        env:
+          APPLY: 1
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --quiet --filter=blob:none --no-checkout https://github.com/Nulifyer/Juiced "$RUNNER_TEMP/juiced"
+          scripts/prune.sh "$GITHUB_REPOSITORY" "$RUNNER_TEMP/juiced"

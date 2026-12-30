@@ -29,6 +29,10 @@ it to find updates, because the API's first page would hold only the busiest eng
 https://raw.githubusercontent.com/Nulifyer/engine-builds/index/index.json
 ```
 
+The `Daily` workflow then runs `scripts/prune.sh`. It keeps the newest five releases of each
+engine and every release that a version of Juiced installs, and deletes the rest. Without
+`APPLY=1` the script only lists what it would delete.
+
 ## Adding an engine
 
 Add `engines/<name>.json`. No engine name may be another's name followed by `-`, because
