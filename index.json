@@ -2,6 +2,45 @@
   {
     "assets": [
       {
+        "digest": "sha256:9274359afc28cab42275568654e471b913d98027cab6f22987b69998653d17ab",
+        "name": "SHA256SUMS",
+        "size": 578
+      },
+      {
+        "digest": "sha256:504921c9c8ca5d14fdffc2a4e6e9547a57ae09312ceca32c1c6e05c40e5c2fd5",
+        "name": "strata-control-0.1.99-linux-x86_64.tar.gz",
+        "size": 97434847
+      },
+      {
+        "digest": "sha256:0d609344c424aa6f3ee4f499bb625ff8e3a3a8beb03b56f021bd43fad4da0df0",
+        "name": "strata-engine-0.1.98-linux-x86_64-hip-halo.tar.gz",
+        "size": 206995019
+      },
+      {
+        "digest": "sha256:adfc9a5a92ea715f115e31b8b6cd521c4c355d2b6ace5e51ed02f906b8e4d2ae",
+        "name": "strata-engine-0.1.98-linux-x86_64-hip-rx6000.tar.gz",
+        "size": 323598941
+      },
+      {
+        "digest": "sha256:e5c650ee29155d2522339ed3259ae110b0be9857644aaac344593f6b7925b969",
+        "name": "strata-engine-0.1.98-linux-x86_64-hip-rx7900.tar.gz",
+        "size": 491410249
+      },
+      {
+        "digest": "sha256:88cc43938bb835012b5d6531d4ee55b95f6d15a08d4cc892c24e7721b5af2ae3",
+        "name": "strata-engine-0.1.98-linux-x86_64-hip-rx9070.tar.gz",
+        "size": 660192117
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/strata-v0.2.47",
+    "prerelease": false,
+    "published_at": "2026-12-31T13:01:27Z",
+    "tag_name": "strata-v0.2.47"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:b20b3b97ed463ba8f56978827d7b0df8bdb5c80bcdd21a01231d32f4ce149621",
         "name": "ik-llama-b5604-linux-cpu-avx2.tar.gz",
         "size": 17717366
@@ -1463,55 +1502,6 @@
     "prerelease": false,
     "published_at": "2026-12-24T13:19:25Z",
     "tag_name": "stable-diffusion.cpp-master-1300-43c763e"
-  },
-  {
-    "assets": [
-      {
-        "digest": "sha256:5c50b4bb10defe8eb2c23ec0f21119dfd43d9e0a50b06fbd4e319e6cddc63650",
-        "name": "SHA256SUMS",
-        "size": 816
-      },
-      {
-        "digest": "sha256:eb37a1659b203476f105cb4e023d47969affa92e31d10fe1b9c85b37beecaf59",
-        "name": "strata-control-0.1.93-linux-x86_64.tar.gz",
-        "size": 97170233
-      },
-      {
-        "digest": "sha256:de70c188affac0ca9fe46ef0e4d894af19fc945ed0ecbf43f3c61703d04f324e",
-        "name": "strata-engine-0.1.93-linux-x86_64-cuda-cuda12.tar.gz",
-        "size": 932819433
-      },
-      {
-        "digest": "sha256:2f2a9242e6253c483e08f4e93eb78cb2af4a7caa1ade82642ac75a9b829bc9a8",
-        "name": "strata-engine-0.1.93-linux-x86_64-cuda-cuda13.tar.gz",
-        "size": 627624764
-      },
-      {
-        "digest": "sha256:1e7ac7a2e6a224e10564e696dfb001ec606ddf873d99b55139b30d1f9d9b590c",
-        "name": "strata-engine-0.1.93-linux-x86_64-hip-halo.tar.gz",
-        "size": 163503689
-      },
-      {
-        "digest": "sha256:91ff7d498d7d4dd1ba8df3e6853e9b0843202f77888124c63c9d9847f202b1bd",
-        "name": "strata-engine-0.1.93-linux-x86_64-hip-rx6000.tar.gz",
-        "size": 219097234
-      },
-      {
-        "digest": "sha256:079ed5dd9e8c870bf01dbbeef10c24ffc158c469e66a2d70aef40b36471881f7",
-        "name": "strata-engine-0.1.93-linux-x86_64-hip-rx7900.tar.gz",
-        "size": 231293596
-      },
-      {
-        "digest": "sha256:cc8308f79873d4691cf79105cadcb25be79dd3205e9a69113d20be5f6e2403ed",
-        "name": "strata-engine-0.1.93-linux-x86_64-hip-rx9070.tar.gz",
-        "size": 398136082
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/strata-v0.2.41",
-    "prerelease": false,
-    "published_at": "2026-12-24T12:47:31Z",
-    "tag_name": "strata-v0.2.41"
   },
   {
     "assets": [
