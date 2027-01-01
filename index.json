@@ -2,6 +2,70 @@
   {
     "assets": [
       {
+        "digest": "sha256:c95dcb5ec23595599300ef8c22c7233e306ac9d058a26118578972a1e717dea8",
+        "name": "ik-llama-b5620-linux-cpu-avx2.tar.gz",
+        "size": 17731999
+      },
+      {
+        "digest": "sha256:67d0d6b3b1c6cb57ebe121f716f547f32a17912ed6c1f85b21a6670bd6c1a50d",
+        "name": "ik-llama-b5620-linux-cpu-avx512.tar.gz",
+        "size": 19468015
+      },
+      {
+        "digest": "sha256:832084c65df21fde23b3e7d2c20f64783321774e1833d9d38a630f0845512b7f",
+        "name": "ik-llama-b5620-linux-cuda-sm_100.tar.gz",
+        "size": 759881049
+      },
+      {
+        "digest": "sha256:f266c8f604b0be22767084810deccf46520d94aa74d3013fb1676d7415abc16e",
+        "name": "ik-llama-b5620-linux-cuda-sm_120.tar.gz",
+        "size": 754371636
+      },
+      {
+        "digest": "sha256:37369a9485dc2588e62b097549290b64ee12f4da50bc056c5b4e0e1bdd9340b1",
+        "name": "ik-llama-b5620-linux-cuda-sm_121.tar.gz",
+        "size": 754369448
+      },
+      {
+        "digest": "sha256:e1798a8ffe47fde6c4d8d6cd9a2e0b9b376ac9453456768c4af6d28bc74cb7e1",
+        "name": "ik-llama-b5620-linux-cuda-sm_75.tar.gz",
+        "size": 729070987
+      },
+      {
+        "digest": "sha256:961e0c80f8f2962dac8abaed172932d79c6ba42c24da915cb8e3d2f7dc4b4e0d",
+        "name": "ik-llama-b5620-linux-cuda-sm_80.tar.gz",
+        "size": 724356176
+      },
+      {
+        "digest": "sha256:3f1171388a285abb1ff0217e83c2399717bb3d17f0d73981a23adcc93d747ec2",
+        "name": "ik-llama-b5620-linux-cuda-sm_86.tar.gz",
+        "size": 709984778
+      },
+      {
+        "digest": "sha256:cdfdb56be363b24ed2ab76ab7a234d8f1ae105af1abc9a11f75a68323bae0591",
+        "name": "ik-llama-b5620-linux-cuda-sm_89.tar.gz",
+        "size": 709533890
+      },
+      {
+        "digest": "sha256:02e3498342182aff036bd177f83547a42859e0cba48e865d95a66156bd392e44",
+        "name": "ik-llama-b5620-linux-cuda-sm_90.tar.gz",
+        "size": 723137086
+      },
+      {
+        "digest": "sha256:431dc7488f6c39d34f0af5efb7a79d3bfe23b906812e740baeb2efe7d0a5e444",
+        "name": "SHA256SUMS",
+        "size": 1051
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ik_llama.cpp-b5620",
+    "prerelease": false,
+    "published_at": "2027-01-01T14:42:39Z",
+    "tag_name": "ik_llama.cpp-b5620"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:de8998146335e3b1b3a05833e465219c067ff10b4794c3b100fe20b45f6ddb35",
         "name": "llama-b13880-bin-ubuntu-vulkan-x64.tar.gz",
         "size": 33153923
@@ -845,70 +909,6 @@
     "prerelease": false,
     "published_at": "2026-12-28T15:09:09Z",
     "tag_name": "stable-diffusion.cpp-master-1352-400a530"
-  },
-  {
-    "assets": [
-      {
-        "digest": "sha256:961b859d5d6e3e317fa517f2fb423f6b6f0e10526d2869a543d87e719011146a",
-        "name": "ik-llama-b5560-linux-cpu-avx2.tar.gz",
-        "size": 17681176
-      },
-      {
-        "digest": "sha256:ee6aec30b566a1e4b7a4c9306d4d62760cdd1b33e151d4fca82bc69e37e0a976",
-        "name": "ik-llama-b5560-linux-cpu-avx512.tar.gz",
-        "size": 19423935
-      },
-      {
-        "digest": "sha256:5ca6176c56d136a514a67b8548e6ec087487895ee8cff50da3d7e6c2be13164f",
-        "name": "ik-llama-b5560-linux-cuda-sm_100.tar.gz",
-        "size": 759662663
-      },
-      {
-        "digest": "sha256:053ccf6097a6379f551b1f0c14c02efc346ab68ba152f8ea205f46d63235af11",
-        "name": "ik-llama-b5560-linux-cuda-sm_120.tar.gz",
-        "size": 754184880
-      },
-      {
-        "digest": "sha256:b85248b38aee2120e589be586527bc76a2be6b906c8ca6e5d280b0e3a265561a",
-        "name": "ik-llama-b5560-linux-cuda-sm_121.tar.gz",
-        "size": 754167565
-      },
-      {
-        "digest": "sha256:a7e701bd046af5966c31b61ba6fcc4f00939790d9604ffaab2ba3832acc8e995",
-        "name": "ik-llama-b5560-linux-cuda-sm_75.tar.gz",
-        "size": 728990308
-      },
-      {
-        "digest": "sha256:40170f3ffaad646d56da2b6eec5b3bab2ca93b1e709f45f3be595de629814b0f",
-        "name": "ik-llama-b5560-linux-cuda-sm_80.tar.gz",
-        "size": 724157868
-      },
-      {
-        "digest": "sha256:c25174e0f524011908cf886e2c5ce4fa57fb7c86e312da6bbf978b9059af7a84",
-        "name": "ik-llama-b5560-linux-cuda-sm_86.tar.gz",
-        "size": 709788797
-      },
-      {
-        "digest": "sha256:0ce813a262cdb59ff95cdf2848728602576c145044422615989e7c02ac01131d",
-        "name": "ik-llama-b5560-linux-cuda-sm_89.tar.gz",
-        "size": 709362417
-      },
-      {
-        "digest": "sha256:50a0ba272983ae668870ecdea252fe4bc6dfc6c0c8be3f60ad99714e77078ce4",
-        "name": "ik-llama-b5560-linux-cuda-sm_90.tar.gz",
-        "size": 722906582
-      },
-      {
-        "digest": "sha256:9c9c310e3f3b0d0c46d7db0acdb1ba8314218778ca9cdf9ac416d7540afdeed7",
-        "name": "SHA256SUMS",
-        "size": 1051
-      }
-    ],
-    "draft": false,
-    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/ik_llama.cpp-b5560",
-    "prerelease": false,
-    "published_at": "2026-12-27T12:56:23Z",
-    "tag_name": "ik_llama.cpp-b5560"
   },
   {
     "assets": [
