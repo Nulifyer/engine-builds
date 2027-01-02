@@ -2,6 +2,40 @@
   {
     "assets": [
       {
+        "digest": "sha256:3624fdd3c7cc517814ae65721870caae3ad493175bae3cf35869b42a6b98b01d",
+        "name": "SHA256SUMS",
+        "size": 388
+      },
+      {
+        "digest": "sha256:5f02e2d5992dfd6fa4731ef6c9384c2cc17bcf9fc575e769f46e25880427bd1e",
+        "name": "trellis-cuda-linux-x64.tar.gz",
+        "size": 717426919
+      },
+      {
+        "digest": "sha256:e5e61b8a8e16faafd369d3858a35363b49a26533e1b2a07dbc98be10e46c37b6",
+        "name": "trellis-cuda12-linux-x64.tar.gz",
+        "size": 677942021
+      },
+      {
+        "digest": "sha256:3845e49cdfe327fcce2c08d33675a0734a485992d17eed5182062d6fa6094e97",
+        "name": "trellis-rocm-linux-x64.tar.gz",
+        "size": 196598411
+      },
+      {
+        "digest": "sha256:4126ec4a287036b21b3392f6dd3c5aa62ebf7c217f65554dc86059f80d942410",
+        "name": "trellis-vulkan-linux-x64.tar.gz",
+        "size": 18182796
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/Nulifyer/engine-builds/releases/tag/trellis.cpp-v0.9.1",
+    "prerelease": false,
+    "published_at": "2027-01-02T12:49:55Z",
+    "tag_name": "trellis.cpp-v0.9.1"
+  },
+  {
+    "assets": [
+      {
         "digest": "sha256:f17b1e82308365ed0a097a7737816b80e0fde820843edd4412f9ae25b11dee75",
         "name": "llama-b13895-bin-ubuntu-vulkan-x64.tar.gz",
         "size": 33147330
